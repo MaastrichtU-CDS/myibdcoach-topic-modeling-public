@@ -48,7 +48,7 @@ C46,72,Clinical,False,COVID-19 risk group and measures,188,0.38,157
 C47,59,Clinical,False,Fever,187,0.38,163
 C48,52,Clinical,False,Purinethol prescription,181,0.37,180
 C49,89,Clinical,False,Hoping for improvement,179,0.36,175
-C50,153,Clinical,False,Bowel complaints and diarrhoea,178,0.36,168
+C50,153,Clinical,False,Bowel complaints and diarrhea,178,0.36,168
 C51,160,Clinical,False,Night-time symptoms and sleep,178,0.36,163
 C52,161,Clinical,False,Stopping medication,178,0.36,170
 C53,97,Clinical,False,Pentasa/mesalazine,164,0.33,151
@@ -72,7 +72,7 @@ C70,114,Clinical,False,Stool frequency,135,0.27,129
 C71,118,Clinical,False,"Ultrasound, chest X-ray and CT",133,0.27,121
 C72,119,Clinical,False,Urine and bladder infection,128,0.26,99
 C73,171,Clinical,False,Recent outpatient visit,128,0.26,128
-C74,136,Clinical,False,"Perianal abscess, fistula and haemorrhoids",123,0.25,105
+C74,136,Clinical,False,"Perianal abscess, fistula and hemorrhoids",123,0.25,105
 C75,144,Clinical,False,Collecting medication,122,0.25,118
 C76,137,Clinical,False,COVID vaccine and immunosuppression,116,0.23,97
 C77,93,Clinical,False,COVID-19 infection and testing,115,0.23,104

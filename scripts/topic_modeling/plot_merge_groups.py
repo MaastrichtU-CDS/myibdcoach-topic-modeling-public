@@ -9,14 +9,14 @@ A group that is split over several places in the tree shows up as several bands
 with the same name; those are the manual decisions to check.
 
 Outputs (results/robbert_merged/review/):
-  merge_groups_dendrogram.png / .pdf   the coloured tree
+  merge_groups_dendrogram.png / .pdf   the colored tree
   merge_groups_review.pdf              tree + one table per theme (printable)
   merge_groups_review.xlsx             one row per topic, with columns for the reviewer
   merged_topics_overview.csv / .xlsx   the topics of the merged model: theme, group,
-                                       base topics, size, Dutch and draft English words
+                                       base topics, size, Dutch top words
 
 Topic words are those of the final (outlier-reduced) model, the same as in the
-labelling sheets; English words are draft translations. No sentence text is used.
+labelling sheets. No sentence text is used.
 
   python scripts/topic_modeling/plot_merge_groups.py
 """
@@ -196,8 +196,6 @@ def load(args):
         "n_sentences": topics["Count"],
         "n_messages": topics.get("Messages"),
         "words_nl": words_nl.map(lambda w: ", ".join(w)),          # all top words (10)
-        "words_en": topics.get("Top_words_EN_draft", pd.Series(index=topics.index, dtype=str))
-                          .fillna("").map(lambda s: ", ".join(s.split(", ")[:6])),
     })
     group_of = {t: g for g, ts in groups.items() for t in ts}
     theme_of = {g: th for th, gs in THEMES.items() for g in gs}
@@ -222,7 +220,7 @@ def draw_tree(info, hier, groups, tree_note=""):
     theme_color = {**dict(zip(THEMES, THEME_COLORS)), **EXTRA_THEMES}
     leaf_color = {t: theme_color[th] for t, th in info["theme"].items()}
 
-    # colour a branch when all topics below it are in the same group
+    # color a branch when all topics below it are in the same group
     members = {i: {i} for i in range(n)}
     for k, (a, b, _, _) in enumerate(Z):
         members[n + k] = members[int(a)] | members[int(b)]
@@ -297,7 +295,7 @@ def draw_tree(info, hier, groups, tree_note=""):
         ax.text(group_x - 0.015, y, f"{int(r['n_sentences']):,}", transform=trans,
                 va="center", ha="right", fontsize=7.4, color=INK2)
         if not isinstance(r["group"], str):
-            ax.text(group_x + 0.02, y, textwrap.shorten(r["description"], 52, placeholder="…"),
+            ax.text(group_x + 0.02, y, textwrap.shorten(r["description"], 90, placeholder="…"),
                     transform=trans, va="center", ha="left", fontsize=7.4, color=INK2,
                     style="italic")
     top = 10 * n + 4
@@ -313,7 +311,7 @@ def draw_tree(info, hier, groups, tree_note=""):
                bbox_to_anchor=(0.005, 1 - 0.85 / fig_h), handletextpad=0.3, columnspacing=1.6)
     n_merged = sum(len(v) for v in groups.values())
     fig.suptitle(f"Merging of the {n} RobBERT topics into {n - n_merged + len(groups)}: "
-                 f"{n_merged} topics in {len(groups)} groups{tree_note}\n(colour = theme, band = "
+                 f"{n_merged} topics in {len(groups)} groups{tree_note}\n(color = theme, band = "
                  f"one merged group, no band = single topic; {REVIEW_NOTE})", x=0.01,
                  ha="left",
                  va="top", y=1 - 0.15 / fig_h, fontsize=13, color=INK, fontweight="bold",
@@ -347,8 +345,7 @@ def table_pages(info, groups, split_groups):
             for t in sorted(groups[g], key=lambda t: -info.at[t, "n_sentences"]):
                 r = info.loc[t]
                 rows.append(["", str(t), f"{int(r['n_sentences']):,}",
-                             textwrap.shorten(r["words_nl"], 54, placeholder="…"),
-                             textwrap.shorten(r["words_en"], 54, placeholder="…")])
+                             textwrap.shorten(r["words_nl"], 72, placeholder="…"), ""])
                 styles.append("topic")
         if len(single):
             rows.append(["Single topics (not merged)", "", "", "", ""])
@@ -356,15 +353,14 @@ def table_pages(info, groups, split_groups):
             for t, r in single.iterrows():
                 rows.append([textwrap.shorten(r["description"], 34, placeholder="…"), str(t),
                              f"{int(r['n_sentences']):,}",
-                             textwrap.shorten(r["words_nl"], 54, placeholder="…"),
-                             textwrap.shorten(r["words_en"], 54, placeholder="…")])
+                             textwrap.shorten(r["words_nl"], 72, placeholder="…"), ""])
                 styles.append("single")
         h = 0.26 * len(rows) + 1.3
         fig, ax = plt.subplots(figsize=(14, max(h, 3)))
         ax.axis("off")
         tb = ax.table(cellText=rows, colLabels=["Merged group / description", "Topic", "Sentences",
-                                                "Dutch top words", "English (draft) / note"],
-                      colWidths=[0.22, 0.05, 0.07, 0.33, 0.33], loc="upper left",
+                                                "Dutch top words", "Note"],
+                      colWidths=[0.22, 0.05, 0.07, 0.40, 0.26], loc="upper left",
                       cellLoc="left")
         tb.auto_set_font_size(False)
         tb.set_fontsize(8)
@@ -412,7 +408,7 @@ def write_excel(info, groups, order, split_groups, path):
     ws = wb.active
     ws.title = "Merge review"
     head = ["Theme", "Merged group", "Group note", "Topic", "Sentences", "Messages",
-            "Dutch top words", "English (draft)",
+            "Dutch top words",
             "Agree? (yes / no / unsure)", "Better group (name) or 'own topic'", "Comment"]
     ws.append(head)
     for theme, g, t in rows:
@@ -422,22 +418,22 @@ def write_excel(info, groups, order, split_groups, path):
             note = ("split over the tree; " + note).rstrip("; ")
         ws.append([theme, pretty(g) if g else f"— ({info.at[t, 'description']})", note, int(t), int(r["n_sentences"]),
                    int(r["n_messages"]) if pd.notna(r["n_messages"]) else None,
-                   r["words_nl"], r["words_en"], "", "", ""])
+                   r["words_nl"], "", "", ""])
         fill_col = theme_color.get(theme, GREY)
         light = "".join(f"{int(255 * c):02X}" for c in tint(fill_col, 0.18))
-        for c in ws[ws.max_row][:8]:
+        for c in ws[ws.max_row][:7]:
             c.fill = PatternFill("solid", fgColor=light)
     for c in ws[1]:
         c.font = Font(bold=True)
         c.fill = PatternFill("solid", fgColor="EDEDED")
         c.alignment = Alignment(wrap_text=True, vertical="top")
-    for col, w in zip("ABCDEFGHIJK", [20, 24, 34, 7, 10, 10, 48, 48, 14, 26, 40]):
+    for col, w in zip("ABCDEFGHIJ", [20, 24, 34, 7, 10, 10, 48, 14, 26, 40]):
         ws.column_dimensions[col].width = w
     ws.freeze_panes = "E2"
     ws.auto_filter.ref = ws.dimensions
     dv = DataValidation(type="list", formula1='"yes,no,unsure"', allow_blank=True)
     ws.add_data_validation(dv)
-    dv.add(f"I2:I{ws.max_row}")
+    dv.add(f"H2:H{ws.max_row}")
 
     gs = wb.create_sheet("Groups")
     gs.append(["Theme", "Merged group", "Topics", "Sentences", "Note",
@@ -465,33 +461,12 @@ def write_excel(info, groups, order, split_groups, path):
         "Sheet 'Groups': your overall verdict per group.",
         "Rows marked 'split over the tree' were grouped manually although the algorithm",
         "placed them apart; please look at these first, and at the notes in column C.",
-        "English words are draft machine/dictionary translations; the Dutch words are leading.",
         "The figure merge_groups_dendrogram.pdf shows the same groups in the topic tree.",
     ]:
         hs.append([line])
     hs.column_dimensions["A"].width = 100
     wb.move_sheet(hs, offset=-2)
     wb.save(path)
-
-
-def word_dictionary(paths):
-    """Dutch -> English word dictionary from the draft translations in the labelling sheets."""
-    d = {}
-    for path in paths:
-        if not os.path.exists(path):
-            continue
-        df = pd.read_csv(path)
-        if "Top_words_EN_draft" not in df:
-            continue
-        for rep, en in zip(df["Representation"], df["Top_words_EN_draft"].fillna("")):
-            nl = literal_eval(rep) if isinstance(rep, str) else []
-            en = en.split(", ")
-            if len(en) != len(nl):      # a translation contained a comma: alignment unknown
-                continue
-            for w_nl, w_en in zip(nl, en):
-                if w_en and not w_en.startswith("<"):
-                    d.setdefault(w_nl, w_en)
-    return d
 
 
 def write_overview(info, groups, args):
@@ -503,7 +478,6 @@ def write_overview(info, groups, args):
     members = mapping.groupby("merged_topic")["base_topic"].apply(sorted)
     group_of = {t: g for g, ts in groups.items() for t in ts}
     theme_of = {g: th for th, gs in THEMES.items() for g in gs}
-    dictionary = word_dictionary([args.topics, args.topics.replace("robbert_", "qwen3_")])
     total = final["Count"].sum()
     rows = []
     for _, r in final.iterrows():
@@ -533,7 +507,6 @@ def write_overview(info, groups, args):
             "Sentences_pct": round(100 * r["Count"] / total, 2),
             "Messages": int(r["Messages"]) if "Messages" in r and pd.notna(r["Messages"]) else None,
             "Dutch_top_words": ", ".join(words),
-            "English_draft": ", ".join(dictionary.get(w, f"<{w}>") for w in words),
             "Base_topic_words": " | ".join(f"{t}: " + ", ".join(info.at[t, "words_nl"].split(", ")[:4])
                                          for t in base) if len(base) > 1 else "",
         })
@@ -577,7 +550,7 @@ def write_overview(info, groups, args):
         widths = {"Merged_topic": 8, "Theme": 20, "Topic_description": 30, "Type": 14,
                   "Description_source": 18,
                   "Merged_group": 22, "N_base_topics": 8, "Base_topics": 16, "Sentences": 10,
-                  "Sentences_pct": 9, "Messages": 9, "Dutch_top_words": 44, "English_draft": 44,
+                  "Sentences_pct": 9, "Messages": 9, "Dutch_top_words": 44,
                   "Base_topic_words": 60}
         from openpyxl.utils import get_column_letter
         for i, name in enumerate(ov.columns, start=1):
@@ -597,8 +570,6 @@ def write_overview(info, groups, args):
             "Description_source = 'clinician': description proposed by the clinician.",
             f"Theme '{NO_THEME}': single topics the clinician did not place in a theme.",
             "",
-            "The Dutch words are leading: the English words are draft word-for-word",
-            "translations (words in <...> are untranslated).",
             "Sheet 'By theme' gives the number of topics and sentences per theme.",
         ]:
             hs.append([line])
@@ -629,7 +600,7 @@ def main():
     p.add_argument("--groups", default="results/robbert_merged/robbert_merge_groups.json")
     p.add_argument("--hierarchy", default="results/robbert_merged/robbert_hierarchy.csv")
     p.add_argument("--topics", default="results/robbert/robbert_final_topic_info_labeled.csv",
-                   help="Topic table with Representation (and Top_words_EN_draft, Messages).")
+                   help="Topic table with Representation (and Messages).")
     p.add_argument("--merged-topics", default="results/robbert_merged/robbert_final_topic_info.csv")
     p.add_argument("--mapping", default="results/robbert_merged/robbert_topic_mapping.csv")
     p.add_argument("--output-dir", default="results/robbert_merged/review")

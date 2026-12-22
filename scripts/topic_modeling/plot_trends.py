@@ -2,35 +2,38 @@
 """
 Plot how the grid-search metrics change with each BERTopic hyperparameter.
 
-  plot_per_model()          one 3x4 figure per embedding model: C_v, topic
-                            diversity, document assignment and NPMI against
+  plot_per_model()          one 3x4 figure per embedding model: C_V, topic
+                            diversity, assignment rate and NPMI against
                             min_cluster_size, n_components and n_neighbors
   plot_average_trends_all() mean of each metric per parameter value, all models
                             in one figure per parameter
 
 Input: results/model_comparison/model_comparison_revision.csv
        (combine_checkpoint_results.py).
-Usage: python scripts/topic_modeling/plot_trends.py \
-           --input results/model_comparison/model_comparison_revision.csv \
-           --outdir results/model_comparison/plots
+Usage: python scripts/topic_modeling/plot_trends.py   (defaults: the file above and
+       results/model_comparison/{plots_per_model,plots_comparison_model_average})
 """
 
 import argparse
 import os
 import pandas as pd
+import matplotlib
+matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-from sklearn.preprocessing import MinMaxScaler
+from matplotlib.lines import Line2D
 
-# Standardize display names
+# Display names (C_V written as in Roeder et al. 2015)
 DISPLAY_NAMES = {
-    "c_v_score": "C_V Coherence Score",
-    "diversity_score": "Topic Diversity Score",
-    "doc_assignment_pct": "Document Assignment %",
+    "c_v_score": r"$C_V$ coherence",
+    "diversity_score": "Topic diversity",
+    "doc_assignment_pct": "Assignment rate (%)",
+    "number_of_topics": "Number of topics",
     "npmi": "NPMI",
-    "min_cluster_size": "HDBSCAN Min_Cluster_Size",
-    "n_components": "UMAP N_Components",
-    "n_neighbors": "UMAP N_Neighbors",
+    "min_cluster_size": "HDBSCAN min_cluster_size",
+    "n_components": "UMAP n_components",
+    "n_neighbors": "UMAP n_neighbors",
 }
+MODEL_NAMES = {"robbert": "RobBERT", "qwen3": "Qwen3", "mpnet": "mpnet"}
 
 # Parameters and metrics
 PARAMETERS = ["min_cluster_size", "n_components", "n_neighbors"]
@@ -43,9 +46,6 @@ MODEL_COLORS = {
     "qwen3": "orchid",
 }
 
-# =============================================
-# Column validator
-# =============================================
 
 def check_columns(df):
     required = set(["model_name", "number_of_topics"] + PARAMETERS + METRICS)
@@ -53,178 +53,91 @@ def check_columns(df):
     if missing:
         raise ValueError(f"Missing required columns: {missing}")
 
+
+def as_plotted(df):
+    """Assignment rate is stored as a fraction; plot it as a percentage."""
+    df = df.copy()
+    df["doc_assignment_pct"] = 100 * df["doc_assignment_pct"]
+    return df
+
+
 # =============================================
-# Per-model plot
+# Per-model plot (Appendix Figure A2)
 # =============================================
 
 def plot_per_model(df, model_name, outdir):
-    """
-    For each parameter (min_cluster_size, n_components, n_neighbors):
-        Create a row of 4 subplots:
-            1. C_v Coherence (raw)
-            2. Topic Diversity (raw)
-            3. Document Assignment % (raw)
-            4. Normalized Pointwise Mutual Information (NPMI) Score (raw)
-    """
-
+    """One row per parameter, one column per metric. Points are configurations; thin lines
+    join configurations that differ only in the parameter on the x-axis; the dashed line is
+    the mean per parameter value."""
     df_model = df[df["model_name"] == model_name].copy()
     check_columns(df_model)
     main_color = MODEL_COLORS.get(model_name, "steelblue")
 
     fig, axes = plt.subplots(nrows=3, ncols=4, figsize=(24, 18))
-
     for r, parameter in enumerate(PARAMETERS):
         group_params = [p for p in PARAMETERS if p != parameter]
-        
-
         for c, metric in enumerate(METRICS):
             ax = axes[r][c]
-            
-
-
-            # Scatter points
-            ax.scatter(
-                df_model.loc[:, parameter],
-                df_model.loc[:, metric],
-                color=main_color, alpha=0.4)
-
-            # Grey connecting lines
-            grouped = df_model.groupby(group_params)
-            for _, group in grouped:
-                group_sorted = group.sort_values(parameter)
-                ax.plot(
-                    group_sorted[parameter],
-                    group_sorted[metric],
-                    color=main_color, alpha=0.2, linewidth=1,
-                )
-
-            # Mean (all)
+            ax.scatter(df_model[parameter], df_model[metric], color=main_color, alpha=0.4)
+            for _, group in df_model.groupby(group_params):
+                g = group.sort_values(parameter)
+                ax.plot(g[parameter], g[metric], color=main_color, alpha=0.2, linewidth=1)
             mean_all = df_model.groupby(parameter)[metric].mean().sort_index()
-            ax.plot(
-                mean_all.index, mean_all.values,
-                color=main_color, linestyle="--", marker="o",
-                label=f"Mean {DISPLAY_NAMES[metric]}" if (r == 0 and c == 0) else None,
-            )
-
-            if parameter == "n_components":
-                ax.set_xticks([5, 7, 10, 12, 15])
-
-            # Labels
-            ax.set_title(f"{DISPLAY_NAMES[metric]} vs {DISPLAY_NAMES[parameter]}")
+            ax.plot(mean_all.index, mean_all.values, color=main_color, linestyle="--", marker="o")
+            ax.set_xticks(sorted(df_model[parameter].unique()))
+            ax.set_title(f"{DISPLAY_NAMES[metric]} vs {DISPLAY_NAMES[parameter]}", fontsize=13)
             ax.set_xlabel(DISPLAY_NAMES[parameter])
             ax.set_ylabel(DISPLAY_NAMES[metric])
             ax.grid(True)
 
-
-    handles, labels = axes[0][0].get_legend_handles_labels()
-    fig.legend(handles, labels, loc="upper right")
-
-
-    fig.suptitle(f"Trends for Model: {model_name}", fontsize=20)
-    plt.tight_layout(rect=[0, 0, 1, 0.96])
-
-
-    outpath = os.path.join(outdir, f"trends_{model_name}.png")
-    plt.savefig(outpath, dpi=150)
-    plt.show()
+    handles = [
+        Line2D([], [], color=main_color, marker="o", linestyle="", alpha=0.4,
+               label="One configuration"),
+        Line2D([], [], color=main_color, alpha=0.4, linewidth=1,
+               label="Configurations that differ only in the parameter on the x-axis"),
+        Line2D([], [], color=main_color, linestyle="--", marker="o",
+               label="Mean per parameter value"),
+    ]
+    fig.legend(handles=handles, loc="upper center", ncol=3, fontsize=13,
+               bbox_to_anchor=(0.5, 0.965), frameon=False)
+    fig.suptitle(f"{MODEL_NAMES.get(model_name, model_name)}: grid-search measures per hyperparameter",
+                 fontsize=20, y=0.995)
+    plt.tight_layout(rect=[0, 0, 1, 0.94])
+    plt.savefig(os.path.join(outdir, f"trends_{model_name}.png"), dpi=150)
     plt.close()
 
 
 # =============================================
-# Average trends comparison between models (1×3 per parameter)
+# Mean per parameter value, both models (Appendix Figure A3)
 # =============================================
 
 def plot_average_trends_all(df, outdir):
-    metrics = [
-        "c_v_score",
-        "diversity_score",
-        "doc_assignment_pct",
-        "number_of_topics",
-        "npmi",
-    ]
-
-    metric_display = {
-        "c_v_score": "C_v Coherence",
-        "diversity_score": "Topic Diversity",
-        "doc_assignment_pct": "Document Assignment %",
-        "number_of_topics": "Number of Topics",
-        "npmi": "Normalized Pointwise Mutual Information (NPMI) Score",
-    }
-
-    metric_ylims = {}
-    for metric in metrics:
-        ymin = df[metric].min()
-        ymax = df[metric].max()
-        metric_ylims[metric] = (ymin, ymax)
-
+    metrics = ["c_v_score", "diversity_score", "doc_assignment_pct", "number_of_topics", "npmi"]
+    ylims = {m: (df[m].min(), df[m].max()) for m in metrics}
     for parameter in PARAMETERS:
-        fig, axes = plt.subplots(nrows=1, ncols=5, figsize=(30, 6))
-        axes = axes.flatten()
-
-        handles_for_legend = []
-        labels_for_legend = []
-
+        fig, axes = plt.subplots(nrows=1, ncols=len(metrics), figsize=(30, 6.5))
+        handles = []
         for model_name in df["model_name"].unique():
-            df_model = df[df["model_name"] == model_name].copy()
-            color = MODEL_COLORS.get(model_name, "black")
-
-            grouped = (
-                df_model.groupby(parameter)[metrics]
-                .mean()
-                .sort_index()
-            )
-
+            means = df[df["model_name"] == model_name].groupby(parameter)[metrics].mean().sort_index()
             for i, metric in enumerate(metrics):
-                ax = axes[i]
-
-                line = ax.plot(
-                    grouped.index,
-                    grouped[metric],
-                    marker="o",
-                    linestyle="-",
-                    linewidth=2,
-                    alpha=0.9,
-                    color=color,
-                    label=model_name,
-                )
-
-                if model_name not in labels_for_legend:
-                    handles_for_legend.append(line[0])
-                    labels_for_legend.append(model_name)
-
+                line, = axes[i].plot(means.index, means[metric], marker="o", linewidth=2, alpha=0.9,
+                                     color=MODEL_COLORS.get(model_name, "black"),
+                                     label=MODEL_NAMES.get(model_name, model_name))
+            handles.append(line)
         for i, metric in enumerate(metrics):
             ax = axes[i]
-            ymin, ymax = metric_ylims[metric]
-
-            ax.set_title(
-                f"{metric_display[metric]} vs {DISPLAY_NAMES[parameter]}",
-                fontsize=14,
-            )
-            ax.set_xlabel(DISPLAY_NAMES[parameter])
-            ax.set_ylabel(metric_display[metric])
-            ax.set_ylim(ymin, ymax)
-            ax.grid(True)
+            ax.set_title(DISPLAY_NAMES[metric], fontsize=15)
+            ax.set_xlabel(DISPLAY_NAMES[parameter], fontsize=12)
+            ax.set_ylabel(DISPLAY_NAMES[metric], fontsize=12)
+            ax.set_ylim(*ylims[metric])
             ax.set_xticks(sorted(df[parameter].unique()))
-
-        fig.legend(
-            handles_for_legend,
-            labels_for_legend,
-            loc="upper right",
-            ncol=len(labels_for_legend),
-            bbox_to_anchor=(0.5, 1.12),
-            fontsize=12,
-        )
-
-        fig.suptitle(
-            f"Mean Trends Across Models — Parameter: {DISPLAY_NAMES[parameter]}",
-            fontsize=18,
-        )
-
-        plt.tight_layout(rect=[0, 0, 1, 0.95])
-
-        outpath = os.path.join(outdir, f"average_trends_{parameter}.png")
-        plt.savefig(outpath, dpi=150)
-        plt.show()
+            ax.grid(True)
+        fig.legend(handles=handles, loc="upper right", ncol=len(handles), fontsize=14,
+                   bbox_to_anchor=(0.995, 0.99), frameon=False)
+        fig.suptitle(f"Mean of each measure per value of {DISPLAY_NAMES[parameter]}",
+                     fontsize=18, x=0.01, ha="left", y=0.98)
+        plt.tight_layout(rect=[0, 0, 1, 0.9])
+        plt.savefig(os.path.join(outdir, f"average_trends_{parameter}.png"), dpi=150)
         plt.close()
 
 # =============================================
@@ -243,8 +156,7 @@ def main():
     average = os.path.join(args.outdir, "plots_comparison_model_average")
     os.makedirs(per_model, exist_ok=True)
     os.makedirs(average, exist_ok=True)
-    df = pd.read_csv(args.input)
-    print(df.head())
+    df = as_plotted(pd.read_csv(args.input))
 
     for model_name in df["model_name"].unique():
         plot_per_model(df, model_name, per_model)

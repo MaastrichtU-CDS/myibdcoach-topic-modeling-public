@@ -386,7 +386,7 @@ C16,22,Toilet frequency and urgency,Clinical,C25,111,Flatulence and urgency,Clin
 C12,41,Duration and intervals,Clinical,C31,71,Feeling well or unwell,Clinical,26
 C17,42,Abdominal pain,Clinical,C25,111,Flatulence and urgency,Clinical,26
 C20,52,"Abdominal pain, bloating and nausea",Clinical,C23,68,How it is going,Clinical,26
-C20,52,"Abdominal pain, bloating and nausea",Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,26
+C20,52,"Abdominal pain, bloating and nausea",Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,26
 N1,0,Blood test procedures and results,Non-Clinical,C29,40,Antibiotics and infections,Clinical,25
 N1,0,Blood test procedures and results,Non-Clinical,C71,94,"Urinary tract, kidneys, gallbladder and liver",Clinical,25
 N2,1,Submitting stool samples and blood tests,Non-Clinical,N18,29,Travel and holidays,Non-Clinical,25
@@ -511,7 +511,7 @@ N5,9,Checking a problem or arrangement,Non-Clinical,C28,49,Bowel examination,Cli
 N5,9,Checking a problem or arrangement,Non-Clinical,C36,87,Psychologist and social work,Clinical,22
 N5,9,Checking a problem or arrangement,Non-Clinical,C41,104,Hospital admission and emergency care,Clinical,22
 C10,12,Prednisone,Clinical,C20,52,"Abdominal pain, bloating and nausea",Clinical,22
-C6,13,Stool consistency,Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,22
+C6,13,Stool consistency,Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,22
 C9,15,Changes in complaints,Clinical,C15,24,Bowel activity and appetite,Clinical,22
 N11,16,Inquiry about results,Non-Clinical,C38,47,MRI and CT scans,Clinical,22
 C14,17,Crohn's disease and rheumatic disease,Clinical,N22,63,Asking a question,Non-Clinical,22
@@ -520,7 +520,7 @@ C15,24,Bowel activity and appetite,Clinical,C47,79,Mucus and blood in stool,Clin
 N13,25,What can be done about this,Non-Clinical,C18,33,"Eating, nutrition and dietitian",Clinical,22
 N13,25,What can be done about this,Non-Clinical,C12,41,Duration and intervals,Clinical,22
 N13,25,What can be done about this,Non-Clinical,C35,59,Joint pain,Clinical,22
-N13,25,What can be done about this,Non-Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,22
+N13,25,What can be done about this,Non-Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,22
 N13,25,What can be done about this,Non-Clinical,C49,92,Skin complaints,Clinical,22
 N18,29,Travel and holidays,Non-Clinical,N7,31,Keeping informed,Non-Clinical,22
 N7,31,Keeping informed,Non-Clinical,C23,68,How it is going,Clinical,22
@@ -570,7 +570,7 @@ C6,13,Stool consistency,Clinical,C43,67,Inflammation and flares,Clinical,21
 C6,13,Stool consistency,Clinical,C48,103,Supplements and laxatives,Clinical,21
 C9,15,Changes in complaints,Clinical,C18,33,"Eating, nutrition and dietitian",Clinical,21
 C9,15,Changes in complaints,Clinical,C17,42,Abdominal pain,Clinical,21
-C15,24,Bowel activity and appetite,Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,21
+C15,24,Bowel activity and appetite,Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,21
 N13,25,What can be done about this,Non-Clinical,C22,43,Injection pens and fluid,Clinical,21
 N13,25,What can be done about this,Non-Clinical,N22,63,Asking a question,Non-Clinical,21
 N13,25,What can be done about this,Non-Clinical,C32,74,How it is going,Clinical,21
@@ -615,7 +615,7 @@ N5,9,Checking a problem or arrangement,Non-Clinical,N27,73,Telephone conversatio
 N5,9,Checking a problem or arrangement,Non-Clinical,C65,97,Insurance and applications,Clinical,20
 C8,10,Biological infusions (scheduling),Clinical,N23,61,Advice,Non-Clinical,20
 C7,11,Fatigue and sleep,Clinical,C46,60,Vitamins and supplements,Clinical,20
-C7,11,Fatigue and sleep,Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,20
+C7,11,Fatigue and sleep,Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,20
 C10,12,Prednisone,Clinical,N13,25,What can be done about this,Non-Clinical,20
 C9,15,Changes in complaints,Clinical,C57,70,Enemas,Clinical,20
 C14,17,Crohn's disease and rheumatic disease,Clinical,C34,65,"Fever, flu and cold",Clinical,20
@@ -643,7 +643,7 @@ N1,0,Blood test procedures and results,Non-Clinical,C52,83,Weight and exercise,C
 N1,0,Blood test procedures and results,Non-Clinical,C55,124,"Injections (Hyrimoz, Simponi, MTX)",Clinical,19
 N1,0,Blood test procedures and results,Non-Clinical,N32,133,Having heard news,Non-Clinical,19
 N2,1,Submitting stool samples and blood tests,Non-Clinical,C14,17,Crohn's disease and rheumatic disease,Clinical,19
-N2,1,Submitting stool samples and blood tests,Non-Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,19
+N2,1,Submitting stool samples and blood tests,Non-Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,19
 N2,1,Submitting stool samples and blood tests,Non-Clinical,C68,96,Contact with gastroenterologist/IBD nurse or GP,Clinical,19
 C1,2,Pharmacy and prescriptions,Clinical,C6,13,Stool consistency,Clinical,19
 C1,2,Pharmacy and prescriptions,Clinical,C13,14,Calprotectin home test values,Clinical,19
@@ -658,7 +658,7 @@ C2,4,GP or doctor consultation,Clinical,C23,68,How it is going,Clinical,19
 C2,4,GP or doctor consultation,Clinical,C32,74,How it is going,Clinical,19
 C3,5,Medication and side effects,Clinical,N8,8,Home tests / self-tests,Non-Clinical,19
 C3,5,Medication and side effects,Clinical,C50,77,Mucus and blood in stool,Clinical,19
-C3,5,Medication and side effects,Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,19
+C3,5,Medication and side effects,Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,19
 C3,5,Medication and side effects,Clinical,C59,84,Heart and lungs,Clinical,19
 N4,7,Appointment scheduling,Non-Clinical,N13,25,What can be done about this,Non-Clinical,19
 N4,7,Appointment scheduling,Non-Clinical,N21,36,Periodic check (IBD coach),Non-Clinical,19
@@ -704,7 +704,7 @@ C42,56,Analgesics,Clinical,C25,111,Flatulence and urgency,Clinical,19
 C35,59,Joint pain,Clinical,C60,149,"Red, itchy or swollen spot",Clinical,19
 C23,68,How it is going,Clinical,C47,79,Mucus and blood in stool,Clinical,19
 N1,0,Blood test procedures and results,Non-Clinical,C35,59,Joint pain,Clinical,18
-N1,0,Blood test procedures and results,Non-Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,18
+N1,0,Blood test procedures and results,Non-Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,18
 N1,0,Blood test procedures and results,Non-Clinical,C59,84,Heart and lungs,Clinical,18
 N1,0,Blood test procedures and results,Non-Clinical,C36,87,Psychologist and social work,Clinical,18
 N1,0,Blood test procedures and results,Non-Clinical,C68,96,Contact with gastroenterologist/IBD nurse or GP,Clinical,18
@@ -723,7 +723,7 @@ N3,3,Mail sent or received,Non-Clinical,C45,72,Research or screening participati
 N3,3,Mail sent or received,Non-Clinical,N36,102,QuantOnCal app (calprotectin home test),Non-Clinical,18
 C2,4,GP or doctor consultation,Clinical,C19,34,Lab values,Clinical,18
 C2,4,GP or doctor consultation,Clinical,N25,58,"Lab forms (CRP, calprotectin)",Non-Clinical,18
-C2,4,GP or doctor consultation,Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,18
+C2,4,GP or doctor consultation,Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,18
 C3,5,Medication and side effects,Clinical,C13,14,Calprotectin home test values,Clinical,18
 C3,5,Medication and side effects,Clinical,C11,23,Vaccinations,Clinical,18
 C3,5,Medication and side effects,Clinical,N21,36,Periodic check (IBD coach),Non-Clinical,18
@@ -747,7 +747,7 @@ C10,12,Prednisone,Clinical,N6,44,Planning: date and time reachable,Non-Clinical,
 C6,13,Stool consistency,Clinical,N19,86,Questions to discuss,Non-Clinical,18
 C9,15,Changes in complaints,Clinical,C32,74,How it is going,Clinical,18
 C9,15,Changes in complaints,Clinical,C47,79,Mucus and blood in stool,Clinical,18
-C9,15,Changes in complaints,Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,18
+C9,15,Changes in complaints,Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,18
 N11,16,Inquiry about results,Non-Clinical,N7,31,Keeping informed,Non-Clinical,18
 C14,17,Crohn's disease and rheumatic disease,Clinical,N13,25,What can be done about this,Non-Clinical,18
 N15,18,Outpatient appointments,Non-Clinical,N9,38,Telephone contact,Non-Clinical,18
@@ -807,7 +807,7 @@ N8,8,Home tests / self-tests,Non-Clinical,C15,24,Bowel activity and appetite,Cli
 N8,8,Home tests / self-tests,Non-Clinical,N6,44,Planning: date and time reachable,Non-Clinical,17
 N5,9,Checking a problem or arrangement,Non-Clinical,C44,51,Endoscopy scheduling,Clinical,17
 N5,9,Checking a problem or arrangement,Non-Clinical,N20,57,Telephone appointments,Non-Clinical,17
-N5,9,Checking a problem or arrangement,Non-Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,17
+N5,9,Checking a problem or arrangement,Non-Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,17
 C8,10,Biological infusions (scheduling),Clinical,N18,29,Travel and holidays,Non-Clinical,17
 C8,10,Biological infusions (scheduling),Clinical,C31,71,Feeling well or unwell,Clinical,17
 C8,10,Biological infusions (scheduling),Clinical,N16,134,Things that happened / were (not) solved,Non-Clinical,17
@@ -824,7 +824,7 @@ C9,15,Changes in complaints,Clinical,C30,53,Severe pain,Clinical,17
 C9,15,Changes in complaints,Clinical,C58,100,"Toilet, mucus and blood",Clinical,17
 C14,17,Crohn's disease and rheumatic disease,Clinical,C35,59,Joint pain,Clinical,17
 C14,17,Crohn's disease and rheumatic disease,Clinical,N19,86,Questions to discuss,Non-Clinical,17
-C16,22,Toilet frequency and urgency,Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,17
+C16,22,Toilet frequency and urgency,Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,17
 C16,22,Toilet frequency and urgency,Clinical,C52,83,Weight and exercise,Clinical,17
 C11,23,Vaccinations,Clinical,N7,31,Keeping informed,Non-Clinical,17
 C15,24,Bowel activity and appetite,Clinical,C21,28,Surgery,Clinical,17
@@ -901,7 +901,7 @@ C9,15,Changes in complaints,Clinical,C34,65,"Fever, flu and cold",Clinical,16
 C9,15,Changes in complaints,Clinical,N16,134,Things that happened / were (not) solved,Non-Clinical,16
 N11,16,Inquiry about results,Non-Clinical,N15,18,Outpatient appointments,Non-Clinical,16
 C14,17,Crohn's disease and rheumatic disease,Clinical,C24,62,"Work, school and daycare",Clinical,16
-C14,17,Crohn's disease and rheumatic disease,Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,16
+C14,17,Crohn's disease and rheumatic disease,Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,16
 C14,17,Crohn's disease and rheumatic disease,Clinical,C25,111,Flatulence and urgency,Clinical,16
 C16,22,Toilet frequency and urgency,Clinical,C5,26,Tablets and dosage,Clinical,16
 C16,22,Toilet frequency and urgency,Clinical,C31,71,Feeling well or unwell,Clinical,16
@@ -921,14 +921,14 @@ N7,31,Keeping informed,Non-Clinical,N19,86,Questions to discuss,Non-Clinical,16
 N7,31,Keeping informed,Non-Clinical,N28,137,Follow-up (check-up) appointments,Non-Clinical,16
 C18,33,"Eating, nutrition and dietitian",Clinical,C33,55,Blood in stool,Clinical,16
 C18,33,"Eating, nutrition and dietitian",Clinical,C31,71,Feeling well or unwell,Clinical,16
-C18,33,"Eating, nutrition and dietitian",Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,16
+C18,33,"Eating, nutrition and dietitian",Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,16
 C19,34,Lab values,Clinical,C23,68,How it is going,Clinical,16
 N9,38,Telephone contact,Non-Clinical,C33,55,Blood in stool,Clinical,16
 N9,38,Telephone contact,Non-Clinical,N17,93,Earlier conversations,Non-Clinical,16
 C12,41,Duration and intervals,Clinical,N23,61,Advice,Non-Clinical,16
 C12,41,Duration and intervals,Clinical,C63,105,"Headache, dizziness and nausea",Clinical,16
 C17,42,Abdominal pain,Clinical,C47,79,Mucus and blood in stool,Clinical,16
-C17,42,Abdominal pain,Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,16
+C17,42,Abdominal pain,Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,16
 C17,42,Abdominal pain,Clinical,C58,100,"Toilet, mucus and blood",Clinical,16
 C22,43,Injection pens and fluid,Clinical,C60,149,"Red, itchy or swollen spot",Clinical,16
 N6,44,Planning: date and time reachable,Non-Clinical,N19,86,Questions to discuss,Non-Clinical,16
@@ -942,7 +942,7 @@ C33,55,Blood in stool,Clinical,C23,68,How it is going,Clinical,16
 C33,55,Blood in stool,Clinical,C57,70,Enemas,Clinical,16
 N20,57,Telephone appointments,Non-Clinical,C36,87,Psychologist and social work,Clinical,16
 C23,68,How it is going,Clinical,C31,71,Feeling well or unwell,Clinical,16
-C23,68,How it is going,Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,16
+C23,68,How it is going,Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,16
 C31,71,Feeling well or unwell,Clinical,N16,134,Things that happened / were (not) solved,Non-Clinical,16
 C50,77,Mucus and blood in stool,Clinical,C47,79,Mucus and blood in stool,Clinical,16
 C36,87,Psychologist and social work,Clinical,N17,93,Earlier conversations,Non-Clinical,16
@@ -1051,7 +1051,7 @@ N6,44,Planning: date and time reachable,Non-Clinical,N31,132,Telephone contact t
 C33,55,Blood in stool,Clinical,N23,61,Advice,Non-Clinical,15
 C33,55,Blood in stool,Clinical,C50,77,Mucus and blood in stool,Clinical,15
 C42,56,Analgesics,Clinical,N23,61,Advice,Non-Clinical,15
-N23,61,Advice,Non-Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,15
+N23,61,Advice,Non-Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,15
 N23,61,Advice,Non-Clinical,N17,93,Earlier conversations,Non-Clinical,15
 C43,67,Inflammation and flares,Clinical,C23,68,How it is going,Clinical,15
 C23,68,How it is going,Clinical,C58,100,"Toilet, mucus and blood",Clinical,15
@@ -1168,16 +1168,16 @@ N23,61,Advice,Non-Clinical,C23,68,How it is going,Clinical,14
 N23,61,Advice,Non-Clinical,C51,85,"Throat, cough and ear",Clinical,14
 N23,61,Advice,Non-Clinical,C69,145,Back pain,Clinical,14
 C24,62,"Work, school and daycare",Clinical,N22,63,Asking a question,Non-Clinical,14
-C34,65,"Fever, flu and cold",Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,14
+C34,65,"Fever, flu and cold",Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,14
 C23,68,How it is going,Clinical,C50,77,Mucus and blood in stool,Clinical,14
 C23,68,How it is going,Clinical,C64,112,Cramps,Clinical,14
-C31,71,Feeling well or unwell,Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,14
+C31,71,Feeling well or unwell,Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,14
 C31,71,Feeling well or unwell,Clinical,C63,105,"Headache, dizziness and nausea",Clinical,14
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,C64,112,Cramps,Clinical,14
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,C64,112,Cramps,Clinical,14
 N19,86,Questions to discuss,Non-Clinical,C36,87,Psychologist and social work,Clinical,14
 C36,87,Psychologist and social work,Clinical,N32,133,Having heard news,Non-Clinical,14
 C25,111,Flatulence and urgency,Clinical,C60,149,"Red, itchy or swollen spot",Clinical,14
-C70,113,"Perianal complaints (fistula, pain)",Clinical,C93,147,Haemorrhoids,Clinical,14
+C70,113,"Perianal complaints (fistula, pain)",Clinical,C93,147,Hemorrhoids,Clinical,14
 C66,136,"Ointments, creams and drops",Clinical,C60,149,"Red, itchy or swollen spot",Clinical,14
 N1,0,Blood test procedures and results,Non-Clinical,C56,69,Colonoscopy,Clinical,13
 N1,0,Blood test procedures and results,Non-Clinical,C89,119,Ustekinumab (English),Clinical,13
@@ -1286,7 +1286,7 @@ N9,38,Telephone contact,Non-Clinical,C30,53,Severe pain,Clinical,13
 C26,39,Pregnancy,Clinical,C12,41,Duration and intervals,Clinical,13
 C29,40,Antibiotics and infections,Clinical,N23,61,Advice,Non-Clinical,13
 C29,40,Antibiotics and infections,Clinical,C71,94,"Urinary tract, kidneys, gallbladder and liver",Clinical,13
-C12,41,Duration and intervals,Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,13
+C12,41,Duration and intervals,Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,13
 C12,41,Duration and intervals,Clinical,C59,84,Heart and lungs,Clinical,13
 C17,42,Abdominal pain,Clinical,C32,74,How it is going,Clinical,13
 C17,42,Abdominal pain,Clinical,N19,86,Questions to discuss,Non-Clinical,13
@@ -1421,7 +1421,7 @@ N18,29,Travel and holidays,Non-Clinical,N16,134,Things that happened / were (not
 C27,30,Purinethol prescription,Clinical,N22,63,Asking a question,Non-Clinical,12
 N7,31,Keeping informed,Non-Clinical,C42,56,Analgesics,Clinical,12
 N7,31,Keeping informed,Non-Clinical,N23,61,Advice,Non-Clinical,12
-N7,31,Keeping informed,Non-Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,12
+N7,31,Keeping informed,Non-Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,12
 N7,31,Keeping informed,Non-Clinical,C67,81,Dermatology referral,Clinical,12
 N7,31,Keeping informed,Non-Clinical,C39,90,"Medication names and doses (acid inhibitors, sulfasalazine, mesalazine)",Clinical,12
 N7,31,Keeping informed,Non-Clinical,C69,145,Back pain,Clinical,12
@@ -1471,7 +1471,7 @@ C49,92,Skin complaints,Clinical,C25,111,Flatulence and urgency,Clinical,12
 C25,111,Flatulence and urgency,Clinical,N16,134,Things that happened / were (not) solved,Non-Clinical,12
 C55,124,"Injections (Hyrimoz, Simponi, MTX)",Clinical,N16,134,Things that happened / were (not) solved,Non-Clinical,12
 N16,134,Things that happened / were (not) solved,Non-Clinical,C80,139,Attachments and photos,Clinical,12
-C66,136,"Ointments, creams and drops",Clinical,C93,147,Haemorrhoids,Clinical,12
+C66,136,"Ointments, creams and drops",Clinical,C93,147,Hemorrhoids,Clinical,12
 N1,0,Blood test procedures and results,Non-Clinical,C26,39,Pregnancy,Clinical,11
 N1,0,Blood test procedures and results,Non-Clinical,C37,46,Pentasa/mesalazine,Clinical,11
 N1,0,Blood test procedures and results,Non-Clinical,C82,127,Endoscopy scheduling,Clinical,11
@@ -1598,13 +1598,13 @@ N12,45,Waiting and hoping,Non-Clinical,C41,104,Hospital admission and emergency 
 C37,46,Pentasa/mesalazine,Clinical,C53,76,Suppositories,Clinical,11
 C28,49,Bowel examination,Clinical,C41,104,Hospital admission and emergency care,Clinical,11
 C28,49,Bowel examination,Clinical,N16,134,Things that happened / were (not) solved,Non-Clinical,11
-C30,53,Severe pain,Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,11
+C30,53,Severe pain,Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,11
 C30,53,Severe pain,Clinical,C41,104,Hospital admission and emergency care,Clinical,11
 C33,55,Blood in stool,Clinical,C34,65,"Fever, flu and cold",Clinical,11
 C33,55,Blood in stool,Clinical,C32,74,How it is going,Clinical,11
 C33,55,Blood in stool,Clinical,C70,113,"Perianal complaints (fistula, pain)",Clinical,11
 C33,55,Blood in stool,Clinical,N16,134,Things that happened / were (not) solved,Non-Clinical,11
-C42,56,Analgesics,Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,11
+C42,56,Analgesics,Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,11
 C42,56,Analgesics,Clinical,N19,86,Questions to discuss,Non-Clinical,11
 C42,56,Analgesics,Clinical,C64,112,Cramps,Clinical,11
 N20,57,Telephone appointments,Non-Clinical,C24,62,"Work, school and daycare",Clinical,11
@@ -1796,7 +1796,7 @@ C22,43,Injection pens and fluid,Clinical,C50,77,Mucus and blood in stool,Clinica
 N6,44,Planning: date and time reachable,Non-Clinical,C37,46,Pentasa/mesalazine,Clinical,10
 N6,44,Planning: date and time reachable,Non-Clinical,C30,53,Severe pain,Clinical,10
 N6,44,Planning: date and time reachable,Non-Clinical,C50,77,Mucus and blood in stool,Clinical,10
-N6,44,Planning: date and time reachable,Non-Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,10
+N6,44,Planning: date and time reachable,Non-Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,10
 N6,44,Planning: date and time reachable,Non-Clinical,C61,95,Worries and concerns,Clinical,10
 N12,45,Waiting and hoping,Non-Clinical,C30,53,Severe pain,Clinical,10
 N12,45,Waiting and hoping,Non-Clinical,N25,58,"Lab forms (CRP, calprotectin)",Non-Clinical,10
@@ -1820,7 +1820,7 @@ N20,57,Telephone appointments,Non-Clinical,N31,132,Telephone contact to discuss,
 N20,57,Telephone appointments,Non-Clinical,N16,134,Things that happened / were (not) solved,Non-Clinical,10
 N25,58,"Lab forms (CRP, calprotectin)",Non-Clinical,C23,68,How it is going,Clinical,10
 C24,62,"Work, school and daycare",Clinical,C43,67,Inflammation and flares,Clinical,10
-C24,62,"Work, school and daycare",Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,10
+C24,62,"Work, school and daycare",Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,10
 C24,62,"Work, school and daycare",Clinical,C25,111,Flatulence and urgency,Clinical,10
 N22,63,Asking a question,Non-Clinical,C56,69,Colonoscopy,Clinical,10
 N22,63,Asking a question,Non-Clinical,N19,86,Questions to discuss,Non-Clinical,10
@@ -1835,11 +1835,11 @@ C57,70,Enemas,Clinical,C50,77,Mucus and blood in stool,Clinical,10
 C31,71,Feeling well or unwell,Clinical,C61,95,Worries and concerns,Clinical,10
 N27,73,Telephone conversation,Non-Clinical,C36,87,Psychologist and social work,Clinical,10
 N27,73,Telephone conversation,Non-Clinical,N16,134,Things that happened / were (not) solved,Non-Clinical,10
-C32,74,How it is going,Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,10
+C32,74,How it is going,Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,10
 C32,74,How it is going,Clinical,C87,143,Drinking and fluids,Clinical,10
 C50,77,Mucus and blood in stool,Clinical,C52,83,Weight and exercise,Clinical,10
 C47,79,Mucus and blood in stool,Clinical,C64,112,Cramps,Clinical,10
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,C52,83,Weight and exercise,Clinical,10
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,C52,83,Weight and exercise,Clinical,10
 N19,86,Questions to discuss,Non-Clinical,C25,111,Flatulence and urgency,Clinical,10
 N19,86,Questions to discuss,Non-Clinical,N16,134,Things that happened / were (not) solved,Non-Clinical,10
 N17,93,Earlier conversations,Non-Clinical,C41,104,Hospital admission and emergency care,Clinical,10
@@ -1864,7 +1864,7 @@ C1,2,Pharmacy and prescriptions,Clinical,C45,72,Research or screening participat
 N3,3,Mail sent or received,Non-Clinical,C43,67,Inflammation and flares,Clinical,9
 N3,3,Mail sent or received,Non-Clinical,C57,70,Enemas,Clinical,9
 N3,3,Mail sent or received,Non-Clinical,C62,78,Thiosix and calcium prescription,Clinical,9
-N3,3,Mail sent or received,Non-Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,9
+N3,3,Mail sent or received,Non-Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,9
 N3,3,Mail sent or received,Non-Clinical,C67,81,Dermatology referral,Clinical,9
 N3,3,Mail sent or received,Non-Clinical,C39,90,"Medication names and doses (acid inhibitors, sulfasalazine, mesalazine)",Clinical,9
 N3,3,Mail sent or received,Non-Clinical,C61,95,Worries and concerns,Clinical,9
@@ -1894,19 +1894,19 @@ N4,7,Appointment scheduling,Non-Clinical,C33,55,Blood in stool,Clinical,9
 N4,7,Appointment scheduling,Non-Clinical,C43,67,Inflammation and flares,Clinical,9
 N4,7,Appointment scheduling,Non-Clinical,C23,68,How it is going,Clinical,9
 N4,7,Appointment scheduling,Non-Clinical,C53,76,Suppositories,Clinical,9
-N4,7,Appointment scheduling,Non-Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,9
+N4,7,Appointment scheduling,Non-Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,9
 N4,7,Appointment scheduling,Non-Clinical,C71,94,"Urinary tract, kidneys, gallbladder and liver",Clinical,9
 N4,7,Appointment scheduling,Non-Clinical,N37,150,Things that went wrong (communication),Non-Clinical,9
 N8,8,Home tests / self-tests,Non-Clinical,C38,47,MRI and CT scans,Clinical,9
 N8,8,Home tests / self-tests,Non-Clinical,N23,61,Advice,Non-Clinical,9
-N8,8,Home tests / self-tests,Non-Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,9
+N8,8,Home tests / self-tests,Non-Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,9
 N8,8,Home tests / self-tests,Non-Clinical,C25,111,Flatulence and urgency,Clinical,9
 N5,9,Checking a problem or arrangement,Non-Clinical,C57,70,Enemas,Clinical,9
 N5,9,Checking a problem or arrangement,Non-Clinical,C67,81,Dermatology referral,Clinical,9
 N5,9,Checking a problem or arrangement,Non-Clinical,C89,119,Ustekinumab (English),Clinical,9
 N5,9,Checking a problem or arrangement,Non-Clinical,C87,143,Drinking and fluids,Clinical,9
 C8,10,Biological infusions (scheduling),Clinical,C32,74,How it is going,Clinical,9
-C8,10,Biological infusions (scheduling),Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,9
+C8,10,Biological infusions (scheduling),Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,9
 C8,10,Biological infusions (scheduling),Clinical,C61,95,Worries and concerns,Clinical,9
 C7,11,Fatigue and sleep,Clinical,C27,30,Purinethol prescription,Clinical,9
 C7,11,Fatigue and sleep,Clinical,C38,47,MRI and CT scans,Clinical,9
@@ -1969,7 +1969,7 @@ N13,25,What can be done about this,Non-Clinical,C21,28,Surgery,Clinical,9
 N13,25,What can be done about this,Non-Clinical,C28,49,Bowel examination,Clinical,9
 N13,25,What can be done about this,Non-Clinical,C72,99,Budesonide tapering,Clinical,9
 N13,25,What can be done about this,Non-Clinical,N34,126,Home test app: download and phones,Non-Clinical,9
-N13,25,What can be done about this,Non-Clinical,C93,147,Haemorrhoids,Clinical,9
+N13,25,What can be done about this,Non-Clinical,C93,147,Hemorrhoids,Clinical,9
 C5,26,Tablets and dosage,Clinical,N21,36,Periodic check (IBD coach),Non-Clinical,9
 C5,26,Tablets and dosage,Clinical,C34,65,"Fever, flu and cold",Clinical,9
 C5,26,Tablets and dosage,Clinical,C58,100,"Toilet, mucus and blood",Clinical,9
@@ -2040,7 +2040,7 @@ C30,53,Severe pain,Clinical,C58,100,"Toilet, mucus and blood",Clinical,9
 C30,53,Severe pain,Clinical,C70,113,"Perianal complaints (fistula, pain)",Clinical,9
 C30,53,Severe pain,Clinical,C66,136,"Ointments, creams and drops",Clinical,9
 C33,55,Blood in stool,Clinical,C43,67,Inflammation and flares,Clinical,9
-C33,55,Blood in stool,Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,9
+C33,55,Blood in stool,Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,9
 C42,56,Analgesics,Clinical,C24,62,"Work, school and daycare",Clinical,9
 C42,56,Analgesics,Clinical,C61,95,Worries and concerns,Clinical,9
 C42,56,Analgesics,Clinical,N16,134,Things that happened / were (not) solved,Non-Clinical,9
@@ -2073,10 +2073,10 @@ C32,74,How it is going,Clinical,C49,92,Skin complaints,Clinical,9
 C32,74,How it is going,Clinical,N17,93,Earlier conversations,Non-Clinical,9
 C32,74,How it is going,Clinical,N16,134,Things that happened / were (not) solved,Non-Clinical,9
 C32,74,How it is going,Clinical,C66,136,"Ointments, creams and drops",Clinical,9
-C50,77,Mucus and blood in stool,Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,9
+C50,77,Mucus and blood in stool,Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,9
 C47,79,Mucus and blood in stool,Clinical,C61,95,Worries and concerns,Clinical,9
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,C63,105,"Headache, dizziness and nausea",Clinical,9
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,C25,111,Flatulence and urgency,Clinical,9
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,C63,105,"Headache, dizziness and nausea",Clinical,9
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,C25,111,Flatulence and urgency,Clinical,9
 C67,81,Dermatology referral,Clinical,C60,149,"Red, itchy or swollen spot",Clinical,9
 C52,83,Weight and exercise,Clinical,C63,105,"Headache, dizziness and nausea",Clinical,9
 C52,83,Weight and exercise,Clinical,C25,111,Flatulence and urgency,Clinical,9
@@ -2091,7 +2091,7 @@ N1,0,Blood test procedures and results,Non-Clinical,N33,107,"Log-in, account and
 N1,0,Blood test procedures and results,Non-Clinical,N35,121,Change of contact details,Non-Clinical,8
 N1,0,Blood test procedures and results,Non-Clinical,C79,128,Azathioprine,Clinical,8
 N1,0,Blood test procedures and results,Non-Clinical,C87,143,Drinking and fluids,Clinical,8
-N1,0,Blood test procedures and results,Non-Clinical,C93,147,Haemorrhoids,Clinical,8
+N1,0,Blood test procedures and results,Non-Clinical,C93,147,Hemorrhoids,Clinical,8
 N1,0,Blood test procedures and results,Non-Clinical,N38,148,Calprotectin stool sample,Non-Clinical,8
 N2,1,Submitting stool samples and blood tests,Non-Clinical,C51,85,"Throat, cough and ear",Clinical,8
 N2,1,Submitting stool samples and blood tests,Non-Clinical,C77,115,Ulcerative colitis symptoms,Clinical,8
@@ -2266,7 +2266,7 @@ C29,40,Antibiotics and infections,Clinical,C17,42,Abdominal pain,Clinical,8
 C29,40,Antibiotics and infections,Clinical,N6,44,Planning: date and time reachable,Non-Clinical,8
 C29,40,Antibiotics and infections,Clinical,N12,45,Waiting and hoping,Non-Clinical,8
 C29,40,Antibiotics and infections,Clinical,C43,67,Inflammation and flares,Clinical,8
-C29,40,Antibiotics and infections,Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,8
+C29,40,Antibiotics and infections,Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,8
 C29,40,Antibiotics and infections,Clinical,C67,81,Dermatology referral,Clinical,8
 C29,40,Antibiotics and infections,Clinical,C52,83,Weight and exercise,Clinical,8
 C29,40,Antibiotics and infections,Clinical,C51,85,"Throat, cough and ear",Clinical,8
@@ -2371,8 +2371,8 @@ C53,76,Suppositories,Clinical,C47,79,Mucus and blood in stool,Clinical,8
 C50,77,Mucus and blood in stool,Clinical,C70,113,"Perianal complaints (fistula, pain)",Clinical,8
 C50,77,Mucus and blood in stool,Clinical,C55,124,"Injections (Hyrimoz, Simponi, MTX)",Clinical,8
 C47,79,Mucus and blood in stool,Clinical,N16,134,Things that happened / were (not) solved,Non-Clinical,8
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,C61,95,Worries and concerns,Clinical,8
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,C58,100,"Toilet, mucus and blood",Clinical,8
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,C61,95,Worries and concerns,Clinical,8
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,C58,100,"Toilet, mucus and blood",Clinical,8
 C67,81,Dermatology referral,Clinical,N16,134,Things that happened / were (not) solved,Non-Clinical,8
 C52,83,Weight and exercise,Clinical,C58,100,"Toilet, mucus and blood",Clinical,8
 C52,83,Weight and exercise,Clinical,N16,134,Things that happened / were (not) solved,Non-Clinical,8
@@ -2425,7 +2425,7 @@ C3,5,Medication and side effects,Clinical,C90,131,Rheumatology,Clinical,7
 C4,6,Humira injections,Clinical,C8,10,Biological infusions (scheduling),Clinical,7
 C4,6,Humira injections,Clinical,C28,49,Bowel examination,Clinical,7
 C4,6,Humira injections,Clinical,C32,74,How it is going,Clinical,7
-C4,6,Humira injections,Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,7
+C4,6,Humira injections,Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,7
 C4,6,Humira injections,Clinical,C83,117,"Dentist, mouth and teeth",Clinical,7
 C4,6,Humira injections,Clinical,C66,136,"Ointments, creams and drops",Clinical,7
 N4,7,Appointment scheduling,Non-Clinical,C37,46,Pentasa/mesalazine,Clinical,7
@@ -2457,7 +2457,7 @@ C8,10,Biological infusions (scheduling),Clinical,C83,117,"Dentist, mouth and tee
 C7,11,Fatigue and sleep,Clinical,C37,46,Pentasa/mesalazine,Clinical,7
 C7,11,Fatigue and sleep,Clinical,C70,113,"Perianal complaints (fistula, pain)",Clinical,7
 C10,12,Prednisone,Clinical,C53,76,Suppositories,Clinical,7
-C10,12,Prednisone,Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,7
+C10,12,Prednisone,Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,7
 C10,12,Prednisone,Clinical,C51,85,"Throat, cough and ear",Clinical,7
 C10,12,Prednisone,Clinical,C39,90,"Medication names and doses (acid inhibitors, sulfasalazine, mesalazine)",Clinical,7
 C10,12,Prednisone,Clinical,C41,104,Hospital admission and emergency care,Clinical,7
@@ -2469,7 +2469,7 @@ C6,13,Stool consistency,Clinical,C74,109,Drug levels (trough levels),Clinical,7
 C6,13,Stool consistency,Clinical,C85,120,Vedolizumab infusions,Clinical,7
 C13,14,Calprotectin home test values,Clinical,N18,29,Travel and holidays,Non-Clinical,7
 C13,14,Calprotectin home test values,Clinical,C54,64,Iron deficiency and iron therapy,Clinical,7
-C13,14,Calprotectin home test values,Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,7
+C13,14,Calprotectin home test values,Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,7
 C13,14,Calprotectin home test values,Clinical,C36,87,Psychologist and social work,Clinical,7
 C13,14,Calprotectin home test values,Clinical,N17,93,Earlier conversations,Non-Clinical,7
 C13,14,Calprotectin home test values,Clinical,N34,126,Home test app: download and phones,Non-Clinical,7
@@ -2483,7 +2483,7 @@ C9,15,Changes in complaints,Clinical,C76,106,Infliximab,Clinical,7
 C9,15,Changes in complaints,Clinical,N26,110,Appointment invitations and confirmations,Non-Clinical,7
 C9,15,Changes in complaints,Clinical,C55,124,"Injections (Hyrimoz, Simponi, MTX)",Clinical,7
 C9,15,Changes in complaints,Clinical,C86,146,Corticosteroid suppositories,Clinical,7
-C9,15,Changes in complaints,Clinical,C93,147,Haemorrhoids,Clinical,7
+C9,15,Changes in complaints,Clinical,C93,147,Hemorrhoids,Clinical,7
 N11,16,Inquiry about results,Non-Clinical,C23,68,How it is going,Clinical,7
 N11,16,Inquiry about results,Non-Clinical,N19,86,Questions to discuss,Non-Clinical,7
 N11,16,Inquiry about results,Non-Clinical,C49,92,Skin complaints,Clinical,7
@@ -2540,7 +2540,7 @@ N13,25,What can be done about this,Non-Clinical,C80,139,Attachments and photos,C
 C5,26,Tablets and dosage,Clinical,N25,58,"Lab forms (CRP, calprotectin)",Non-Clinical,7
 C5,26,Tablets and dosage,Clinical,N27,73,Telephone conversation,Non-Clinical,7
 C5,26,Tablets and dosage,Clinical,C62,78,Thiosix and calcium prescription,Clinical,7
-C5,26,Tablets and dosage,Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,7
+C5,26,Tablets and dosage,Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,7
 C5,26,Tablets and dosage,Clinical,C51,85,"Throat, cough and ear",Clinical,7
 C5,26,Tablets and dosage,Clinical,N19,86,Questions to discuss,Non-Clinical,7
 C5,26,Tablets and dosage,Clinical,C72,99,Budesonide tapering,Clinical,7
@@ -2667,7 +2667,7 @@ N20,57,Telephone appointments,Non-Clinical,C68,96,Contact with gastroenterologis
 N20,57,Telephone appointments,Non-Clinical,C41,104,Hospital admission and emergency care,Clinical,7
 N25,58,"Lab forms (CRP, calprotectin)",Non-Clinical,C52,83,Weight and exercise,Clinical,7
 C35,59,Joint pain,Clinical,C59,84,Heart and lungs,Clinical,7
-N23,61,Advice,Non-Clinical,C93,147,Haemorrhoids,Clinical,7
+N23,61,Advice,Non-Clinical,C93,147,Hemorrhoids,Clinical,7
 C24,62,"Work, school and daycare",Clinical,C31,71,Feeling well or unwell,Clinical,7
 C24,62,"Work, school and daycare",Clinical,C45,72,Research or screening participation,Clinical,7
 C24,62,"Work, school and daycare",Clinical,N17,93,Earlier conversations,Non-Clinical,7
@@ -2704,9 +2704,9 @@ C50,77,Mucus and blood in stool,Clinical,C64,112,Cramps,Clinical,7
 C47,79,Mucus and blood in stool,Clinical,C58,100,"Toilet, mucus and blood",Clinical,7
 C47,79,Mucus and blood in stool,Clinical,C70,113,"Perianal complaints (fistula, pain)",Clinical,7
 C47,79,Mucus and blood in stool,Clinical,C60,149,"Red, itchy or swollen spot",Clinical,7
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,C51,85,"Throat, cough and ear",Clinical,7
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,N16,134,Things that happened / were (not) solved,Non-Clinical,7
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,C60,149,"Red, itchy or swollen spot",Clinical,7
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,C51,85,"Throat, cough and ear",Clinical,7
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,N16,134,Things that happened / were (not) solved,Non-Clinical,7
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,C60,149,"Red, itchy or swollen spot",Clinical,7
 C52,83,Weight and exercise,Clinical,C64,112,Cramps,Clinical,7
 C59,84,Heart and lungs,Clinical,N19,86,Questions to discuss,Non-Clinical,7
 C59,84,Heart and lungs,Clinical,C25,111,Flatulence and urgency,Clinical,7
@@ -2750,7 +2750,7 @@ N2,1,Submitting stool samples and blood tests,Non-Clinical,C84,114,Calprotectin 
 N2,1,Submitting stool samples and blood tests,Non-Clinical,C87,143,Drinking and fluids,Clinical,6
 C1,2,Pharmacy and prescriptions,Clinical,C11,23,Vaccinations,Clinical,6
 C1,2,Pharmacy and prescriptions,Clinical,C35,59,Joint pain,Clinical,6
-C1,2,Pharmacy and prescriptions,Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,6
+C1,2,Pharmacy and prescriptions,Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,6
 C1,2,Pharmacy and prescriptions,Clinical,C36,87,Psychologist and social work,Clinical,6
 C1,2,Pharmacy and prescriptions,Clinical,C58,100,"Toilet, mucus and blood",Clinical,6
 C1,2,Pharmacy and prescriptions,Clinical,C74,109,Drug levels (trough levels),Clinical,6
@@ -2768,7 +2768,7 @@ C2,4,GP or doctor consultation,Clinical,C47,79,Mucus and blood in stool,Clinical
 C2,4,GP or doctor consultation,Clinical,N35,121,Change of contact details,Non-Clinical,6
 C2,4,GP or doctor consultation,Clinical,C88,125,"Stoma, surgery and second opinion",Clinical,6
 C2,4,GP or doctor consultation,Clinical,C79,128,Azathioprine,Clinical,6
-C2,4,GP or doctor consultation,Clinical,C93,147,Haemorrhoids,Clinical,6
+C2,4,GP or doctor consultation,Clinical,C93,147,Hemorrhoids,Clinical,6
 C3,5,Medication and side effects,Clinical,N37,150,Things that went wrong (communication),Non-Clinical,6
 C4,6,Humira injections,Clinical,C21,28,Surgery,Clinical,6
 C4,6,Humira injections,Clinical,N25,58,"Lab forms (CRP, calprotectin)",Non-Clinical,6
@@ -2816,7 +2816,7 @@ C6,13,Stool consistency,Clinical,C78,116,Budesonide/mesalazine foam and granules
 C6,13,Stool consistency,Clinical,C88,125,"Stoma, surgery and second opinion",Clinical,6
 C6,13,Stool consistency,Clinical,N28,137,Follow-up (check-up) appointments,Non-Clinical,6
 C6,13,Stool consistency,Clinical,C86,146,Corticosteroid suppositories,Clinical,6
-C6,13,Stool consistency,Clinical,C93,147,Haemorrhoids,Clinical,6
+C6,13,Stool consistency,Clinical,C93,147,Hemorrhoids,Clinical,6
 C13,14,Calprotectin home test values,Clinical,N10,27,Called / missed call,Non-Clinical,6
 C13,14,Calprotectin home test values,Clinical,N21,36,Periodic check (IBD coach),Non-Clinical,6
 C13,14,Calprotectin home test values,Clinical,N9,38,Telephone contact,Non-Clinical,6
@@ -2843,7 +2843,7 @@ N11,16,Inquiry about results,Non-Clinical,N24,54,Inquiry about results,Non-Clini
 N11,16,Inquiry about results,Non-Clinical,N22,63,Asking a question,Non-Clinical,6
 N11,16,Inquiry about results,Non-Clinical,C31,71,Feeling well or unwell,Clinical,6
 N11,16,Inquiry about results,Non-Clinical,N27,73,Telephone conversation,Non-Clinical,6
-N11,16,Inquiry about results,Non-Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,6
+N11,16,Inquiry about results,Non-Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,6
 N11,16,Inquiry about results,Non-Clinical,C59,84,Heart and lungs,Clinical,6
 N11,16,Inquiry about results,Non-Clinical,C36,87,Psychologist and social work,Clinical,6
 N11,16,Inquiry about results,Non-Clinical,C61,95,Worries and concerns,Clinical,6
@@ -3004,7 +3004,7 @@ C28,49,Bowel examination,Clinical,C24,62,"Work, school and daycare",Clinical,6
 C28,49,Bowel examination,Clinical,C43,67,Inflammation and flares,Clinical,6
 C28,49,Bowel examination,Clinical,C23,68,How it is going,Clinical,6
 C28,49,Bowel examination,Clinical,C32,74,How it is going,Clinical,6
-C28,49,Bowel examination,Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,6
+C28,49,Bowel examination,Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,6
 C28,49,Bowel examination,Clinical,N29,89,Letters sent or received,Non-Clinical,6
 C28,49,Bowel examination,Clinical,C82,127,Endoscopy scheduling,Clinical,6
 C44,51,Endoscopy scheduling,Clinical,N20,57,Telephone appointments,Non-Clinical,6
@@ -3094,9 +3094,9 @@ C50,77,Mucus and blood in stool,Clinical,C61,95,Worries and concerns,Clinical,6
 C50,77,Mucus and blood in stool,Clinical,N28,137,Follow-up (check-up) appointments,Non-Clinical,6
 C47,79,Mucus and blood in stool,Clinical,N17,93,Earlier conversations,Non-Clinical,6
 C47,79,Mucus and blood in stool,Clinical,C77,115,Ulcerative colitis symptoms,Clinical,6
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,C59,84,Heart and lungs,Clinical,6
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,C77,115,Ulcerative colitis symptoms,Clinical,6
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,C75,142,Stress and psychological burden,Clinical,6
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,C59,84,Heart and lungs,Clinical,6
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,C77,115,Ulcerative colitis symptoms,Clinical,6
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,C75,142,Stress and psychological burden,Clinical,6
 C67,81,Dermatology referral,Clinical,N19,86,Questions to discuss,Non-Clinical,6
 C52,83,Weight and exercise,Clinical,N19,86,Questions to discuss,Non-Clinical,6
 C52,83,Weight and exercise,Clinical,C49,92,Skin complaints,Clinical,6
@@ -3129,7 +3129,7 @@ C68,96,Contact with gastroenterologist/IBD nurse or GP,Clinical,C41,104,Hospital
 C72,99,Budesonide tapering,Clinical,N16,134,Things that happened / were (not) solved,Non-Clinical,6
 C58,100,"Toilet, mucus and blood",Clinical,C75,142,Stress and psychological burden,Clinical,6
 C58,100,"Toilet, mucus and blood",Clinical,C69,145,Back pain,Clinical,6
-C58,100,"Toilet, mucus and blood",Clinical,C93,147,Haemorrhoids,Clinical,6
+C58,100,"Toilet, mucus and blood",Clinical,C93,147,Hemorrhoids,Clinical,6
 C48,103,Supplements and laxatives,Clinical,C87,143,Drinking and fluids,Clinical,6
 C41,104,Hospital admission and emergency care,Clinical,N35,121,Change of contact details,Non-Clinical,6
 C63,105,"Headache, dizziness and nausea",Clinical,C73,108,Eye problems,Clinical,6
@@ -3241,7 +3241,7 @@ C13,14,Calprotectin home test values,Clinical,C85,120,Vedolizumab infusions,Clin
 C13,14,Calprotectin home test values,Clinical,N32,133,Having heard news,Non-Clinical,5
 C13,14,Calprotectin home test values,Clinical,N28,137,Follow-up (check-up) appointments,Non-Clinical,5
 C13,14,Calprotectin home test values,Clinical,C75,142,Stress and psychological burden,Clinical,5
-C13,14,Calprotectin home test values,Clinical,C93,147,Haemorrhoids,Clinical,5
+C13,14,Calprotectin home test values,Clinical,C93,147,Hemorrhoids,Clinical,5
 C9,15,Changes in complaints,Clinical,N14,21,Forms,Non-Clinical,5
 C9,15,Changes in complaints,Clinical,C46,60,Vitamins and supplements,Clinical,5
 C9,15,Changes in complaints,Clinical,C72,99,Budesonide tapering,Clinical,5
@@ -3322,7 +3322,7 @@ C5,26,Tablets and dosage,Clinical,C76,106,Infliximab,Clinical,5
 C5,26,Tablets and dosage,Clinical,C73,108,Eye problems,Clinical,5
 N10,27,Called / missed call,Non-Clinical,C37,46,Pentasa/mesalazine,Clinical,5
 N10,27,Called / missed call,Non-Clinical,C33,55,Blood in stool,Clinical,5
-N10,27,Called / missed call,Non-Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,5
+N10,27,Called / missed call,Non-Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,5
 N10,27,Called / missed call,Non-Clinical,N29,89,Letters sent or received,Non-Clinical,5
 N10,27,Called / missed call,Non-Clinical,C58,100,"Toilet, mucus and blood",Clinical,5
 N10,27,Called / missed call,Non-Clinical,C64,112,Cramps,Clinical,5
@@ -3332,7 +3332,7 @@ N10,27,Called / missed call,Non-Clinical,C90,131,Rheumatology,Clinical,5
 N10,27,Called / missed call,Non-Clinical,C92,140,Stelara (ustekinumab),Clinical,5
 N10,27,Called / missed call,Non-Clinical,C69,145,Back pain,Clinical,5
 C21,28,Surgery,Clinical,N27,73,Telephone conversation,Non-Clinical,5
-C21,28,Surgery,Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,5
+C21,28,Surgery,Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,5
 C21,28,Surgery,Clinical,C52,83,Weight and exercise,Clinical,5
 C21,28,Surgery,Clinical,C76,106,Infliximab,Clinical,5
 C21,28,Surgery,Clinical,C25,111,Flatulence and urgency,Clinical,5
@@ -3389,14 +3389,14 @@ N21,36,Periodic check (IBD coach),Non-Clinical,N31,132,Telephone contact to disc
 N21,36,Periodic check (IBD coach),Non-Clinical,N28,137,Follow-up (check-up) appointments,Non-Clinical,5
 N9,38,Telephone contact,Non-Clinical,C37,46,Pentasa/mesalazine,Clinical,5
 N9,38,Telephone contact,Non-Clinical,C62,78,Thiosix and calcium prescription,Clinical,5
-N9,38,Telephone contact,Non-Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,5
+N9,38,Telephone contact,Non-Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,5
 N9,38,Telephone contact,Non-Clinical,C67,81,Dermatology referral,Clinical,5
 N9,38,Telephone contact,Non-Clinical,C51,85,"Throat, cough and ear",Clinical,5
 N9,38,Telephone contact,Non-Clinical,N19,86,Questions to discuss,Non-Clinical,5
 N9,38,Telephone contact,Non-Clinical,N30,88,Questionnaires,Non-Clinical,5
 N9,38,Telephone contact,Non-Clinical,C78,116,Budesonide/mesalazine foam and granules,Clinical,5
 C26,39,Pregnancy,Clinical,C53,76,Suppositories,Clinical,5
-C26,39,Pregnancy,Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,5
+C26,39,Pregnancy,Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,5
 C26,39,Pregnancy,Clinical,C52,83,Weight and exercise,Clinical,5
 C26,39,Pregnancy,Clinical,C75,142,Stress and psychological burden,Clinical,5
 C29,40,Antibiotics and infections,Clinical,C20,52,"Abdominal pain, bloating and nausea",Clinical,5
@@ -3440,7 +3440,7 @@ N6,44,Planning: date and time reachable,Non-Clinical,C75,142,Stress and psycholo
 N6,44,Planning: date and time reachable,Non-Clinical,C69,145,Back pain,Clinical,5
 N6,44,Planning: date and time reachable,Non-Clinical,N38,148,Calprotectin stool sample,Non-Clinical,5
 N12,45,Waiting and hoping,Non-Clinical,N27,73,Telephone conversation,Non-Clinical,5
-N12,45,Waiting and hoping,Non-Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,5
+N12,45,Waiting and hoping,Non-Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,5
 N12,45,Waiting and hoping,Non-Clinical,C51,85,"Throat, cough and ear",Clinical,5
 N12,45,Waiting and hoping,Non-Clinical,C39,90,"Medication names and doses (acid inhibitors, sulfasalazine, mesalazine)",Clinical,5
 N12,45,Waiting and hoping,Non-Clinical,C71,94,"Urinary tract, kidneys, gallbladder and liver",Clinical,5
@@ -3576,7 +3576,7 @@ C31,71,Feeling well or unwell,Clinical,C64,112,Cramps,Clinical,5
 C31,71,Feeling well or unwell,Clinical,C84,114,Calprotectin home test results,Clinical,5
 C31,71,Feeling well or unwell,Clinical,C81,129,COVID-19 infection and testing,Clinical,5
 C31,71,Feeling well or unwell,Clinical,N31,132,Telephone contact to discuss,Non-Clinical,5
-C31,71,Feeling well or unwell,Clinical,C93,147,Haemorrhoids,Clinical,5
+C31,71,Feeling well or unwell,Clinical,C93,147,Hemorrhoids,Clinical,5
 C45,72,Research or screening participation,Clinical,N17,93,Earlier conversations,Non-Clinical,5
 C45,72,Research or screening participation,Clinical,C68,96,Contact with gastroenterologist/IBD nurse or GP,Clinical,5
 C45,72,Research or screening participation,Clinical,C25,111,Flatulence and urgency,Clinical,5
@@ -3594,13 +3594,13 @@ C50,77,Mucus and blood in stool,Clinical,N17,93,Earlier conversations,Non-Clinic
 C50,77,Mucus and blood in stool,Clinical,C77,115,Ulcerative colitis symptoms,Clinical,5
 C50,77,Mucus and blood in stool,Clinical,N16,134,Things that happened / were (not) solved,Non-Clinical,5
 C62,78,Thiosix and calcium prescription,Clinical,C49,92,Skin complaints,Clinical,5
-C47,79,Mucus and blood in stool,Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,5
+C47,79,Mucus and blood in stool,Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,5
 C47,79,Mucus and blood in stool,Clinical,C66,136,"Ointments, creams and drops",Clinical,5
 C47,79,Mucus and blood in stool,Clinical,C86,146,Corticosteroid suppositories,Clinical,5
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,C71,94,"Urinary tract, kidneys, gallbladder and liver",Clinical,5
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,C55,124,"Injections (Hyrimoz, Simponi, MTX)",Clinical,5
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,N28,137,Follow-up (check-up) appointments,Non-Clinical,5
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,C69,145,Back pain,Clinical,5
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,C71,94,"Urinary tract, kidneys, gallbladder and liver",Clinical,5
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,C55,124,"Injections (Hyrimoz, Simponi, MTX)",Clinical,5
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,N28,137,Follow-up (check-up) appointments,Non-Clinical,5
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,C69,145,Back pain,Clinical,5
 C67,81,Dermatology referral,Clinical,N29,89,Letters sent or received,Non-Clinical,5
 C52,83,Weight and exercise,Clinical,C59,84,Heart and lungs,Clinical,5
 C52,83,Weight and exercise,Clinical,C51,85,"Throat, cough and ear",Clinical,5
@@ -3619,7 +3619,7 @@ N19,86,Questions to discuss,Non-Clinical,C85,120,Vedolizumab infusions,Clinical,
 N19,86,Questions to discuss,Non-Clinical,C82,127,Endoscopy scheduling,Clinical,5
 N19,86,Questions to discuss,Non-Clinical,N28,137,Follow-up (check-up) appointments,Non-Clinical,5
 N19,86,Questions to discuss,Non-Clinical,C69,145,Back pain,Clinical,5
-N19,86,Questions to discuss,Non-Clinical,C93,147,Haemorrhoids,Clinical,5
+N19,86,Questions to discuss,Non-Clinical,C93,147,Hemorrhoids,Clinical,5
 C36,87,Psychologist and social work,Clinical,C65,97,Insurance and applications,Clinical,5
 C36,87,Psychologist and social work,Clinical,C25,111,Flatulence and urgency,Clinical,5
 C36,87,Psychologist and social work,Clinical,C90,131,Rheumatology,Clinical,5
@@ -3627,7 +3627,7 @@ C36,87,Psychologist and social work,Clinical,C69,145,Back pain,Clinical,5
 N30,88,Questionnaires,Non-Clinical,N17,93,Earlier conversations,Non-Clinical,5
 N29,89,Letters sent or received,Non-Clinical,C65,97,Insurance and applications,Clinical,5
 C39,90,"Medication names and doses (acid inhibitors, sulfasalazine, mesalazine)",Clinical,C90,131,Rheumatology,Clinical,5
-C49,92,Skin complaints,Clinical,C93,147,Haemorrhoids,Clinical,5
+C49,92,Skin complaints,Clinical,C93,147,Hemorrhoids,Clinical,5
 N17,93,Earlier conversations,Non-Clinical,C65,97,Insurance and applications,Clinical,5
 N17,93,Earlier conversations,Non-Clinical,C72,99,Budesonide tapering,Clinical,5
 N17,93,Earlier conversations,Non-Clinical,C63,105,"Headache, dizziness and nausea",Clinical,5
@@ -3671,7 +3671,7 @@ N2,1,Submitting stool samples and blood tests,Non-Clinical,C73,108,Eye problems,
 N2,1,Submitting stool samples and blood tests,Non-Clinical,C70,113,"Perianal complaints (fistula, pain)",Clinical,4
 N2,1,Submitting stool samples and blood tests,Non-Clinical,C79,128,Azathioprine,Clinical,4
 N2,1,Submitting stool samples and blood tests,Non-Clinical,C86,146,Corticosteroid suppositories,Clinical,4
-N2,1,Submitting stool samples and blood tests,Non-Clinical,C93,147,Haemorrhoids,Clinical,4
+N2,1,Submitting stool samples and blood tests,Non-Clinical,C93,147,Hemorrhoids,Clinical,4
 C1,2,Pharmacy and prescriptions,Clinical,C67,81,Dermatology referral,Clinical,4
 C1,2,Pharmacy and prescriptions,Clinical,C52,83,Weight and exercise,Clinical,4
 C1,2,Pharmacy and prescriptions,Clinical,C70,113,"Perianal complaints (fistula, pain)",Clinical,4
@@ -3811,7 +3811,7 @@ C16,22,Toilet frequency and urgency,Clinical,C65,97,Insurance and applications,C
 C16,22,Toilet frequency and urgency,Clinical,C88,125,"Stoma, surgery and second opinion",Clinical,4
 C16,22,Toilet frequency and urgency,Clinical,N32,133,Having heard news,Non-Clinical,4
 C16,22,Toilet frequency and urgency,Clinical,C86,146,Corticosteroid suppositories,Clinical,4
-C16,22,Toilet frequency and urgency,Clinical,C93,147,Haemorrhoids,Clinical,4
+C16,22,Toilet frequency and urgency,Clinical,C93,147,Hemorrhoids,Clinical,4
 C16,22,Toilet frequency and urgency,Clinical,N38,148,Calprotectin stool sample,Non-Clinical,4
 C11,23,Vaccinations,Clinical,N10,27,Called / missed call,Non-Clinical,4
 C11,23,Vaccinations,Clinical,C30,53,Severe pain,Clinical,4
@@ -3864,7 +3864,7 @@ C21,28,Surgery,Clinical,C66,136,"Ointments, creams and drops",Clinical,4
 N18,29,Travel and holidays,Non-Clinical,C38,47,MRI and CT scans,Clinical,4
 N18,29,Travel and holidays,Non-Clinical,C35,59,Joint pain,Clinical,4
 N18,29,Travel and holidays,Non-Clinical,C45,72,Research or screening participation,Clinical,4
-N18,29,Travel and holidays,Non-Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,4
+N18,29,Travel and holidays,Non-Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,4
 N18,29,Travel and holidays,Non-Clinical,C52,83,Weight and exercise,Clinical,4
 N18,29,Travel and holidays,Non-Clinical,C59,84,Heart and lungs,Clinical,4
 N18,29,Travel and holidays,Non-Clinical,C72,99,Budesonide tapering,Clinical,4
@@ -4048,7 +4048,7 @@ C33,55,Blood in stool,Clinical,N29,89,Letters sent or received,Non-Clinical,4
 C33,55,Blood in stool,Clinical,C49,92,Skin complaints,Clinical,4
 C33,55,Blood in stool,Clinical,N28,137,Follow-up (check-up) appointments,Non-Clinical,4
 C33,55,Blood in stool,Clinical,C87,143,Drinking and fluids,Clinical,4
-C33,55,Blood in stool,Clinical,C93,147,Haemorrhoids,Clinical,4
+C33,55,Blood in stool,Clinical,C93,147,Hemorrhoids,Clinical,4
 C42,56,Analgesics,Clinical,C52,83,Weight and exercise,Clinical,4
 C42,56,Analgesics,Clinical,C49,92,Skin complaints,Clinical,4
 C42,56,Analgesics,Clinical,C63,105,"Headache, dizziness and nausea",Clinical,4
@@ -4058,7 +4058,7 @@ C42,56,Analgesics,Clinical,C80,139,Attachments and photos,Clinical,4
 N20,57,Telephone appointments,Non-Clinical,C34,65,"Fever, flu and cold",Clinical,4
 N20,57,Telephone appointments,Non-Clinical,C23,68,How it is going,Clinical,4
 N20,57,Telephone appointments,Non-Clinical,C50,77,Mucus and blood in stool,Clinical,4
-N20,57,Telephone appointments,Non-Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,4
+N20,57,Telephone appointments,Non-Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,4
 N20,57,Telephone appointments,Non-Clinical,C84,114,Calprotectin home test results,Clinical,4
 N20,57,Telephone appointments,Non-Clinical,N28,137,Follow-up (check-up) appointments,Non-Clinical,4
 N25,58,"Lab forms (CRP, calprotectin)",Non-Clinical,N23,61,Advice,Non-Clinical,4
@@ -4067,13 +4067,13 @@ N25,58,"Lab forms (CRP, calprotectin)",Non-Clinical,C54,64,Iron deficiency and i
 N25,58,"Lab forms (CRP, calprotectin)",Non-Clinical,C43,67,Inflammation and flares,Clinical,4
 N25,58,"Lab forms (CRP, calprotectin)",Non-Clinical,N27,73,Telephone conversation,Non-Clinical,4
 N25,58,"Lab forms (CRP, calprotectin)",Non-Clinical,C32,74,How it is going,Clinical,4
-N25,58,"Lab forms (CRP, calprotectin)",Non-Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,4
+N25,58,"Lab forms (CRP, calprotectin)",Non-Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,4
 N25,58,"Lab forms (CRP, calprotectin)",Non-Clinical,C68,96,Contact with gastroenterologist/IBD nurse or GP,Clinical,4
 N25,58,"Lab forms (CRP, calprotectin)",Non-Clinical,C85,120,Vedolizumab infusions,Clinical,4
 N25,58,"Lab forms (CRP, calprotectin)",Non-Clinical,C55,124,"Injections (Hyrimoz, Simponi, MTX)",Clinical,4
 N25,58,"Lab forms (CRP, calprotectin)",Non-Clinical,C60,149,"Red, itchy or swollen spot",Clinical,4
 C35,59,Joint pain,Clinical,C53,76,Suppositories,Clinical,4
-C35,59,Joint pain,Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,4
+C35,59,Joint pain,Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,4
 C35,59,Joint pain,Clinical,C81,129,COVID-19 infection and testing,Clinical,4
 C35,59,Joint pain,Clinical,C80,139,Attachments and photos,Clinical,4
 C46,60,Vitamins and supplements,Clinical,C48,103,Supplements and laxatives,Clinical,4
@@ -4093,7 +4093,7 @@ C24,62,"Work, school and daycare",Clinical,C76,106,Infliximab,Clinical,4
 C24,62,"Work, school and daycare",Clinical,C88,125,"Stoma, surgery and second opinion",Clinical,4
 C24,62,"Work, school and daycare",Clinical,C81,129,COVID-19 infection and testing,Clinical,4
 C24,62,"Work, school and daycare",Clinical,C69,145,Back pain,Clinical,4
-N22,63,Asking a question,Non-Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,4
+N22,63,Asking a question,Non-Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,4
 N22,63,Asking a question,Non-Clinical,C67,81,Dermatology referral,Clinical,4
 N22,63,Asking a question,Non-Clinical,C41,104,Hospital admission and emergency care,Clinical,4
 N22,63,Asking a question,Non-Clinical,C63,105,"Headache, dizziness and nausea",Clinical,4
@@ -4105,7 +4105,7 @@ N22,63,Asking a question,Non-Clinical,C80,139,Attachments and photos,Clinical,4
 N22,63,Asking a question,Non-Clinical,C92,140,Stelara (ustekinumab),Clinical,4
 N22,63,Asking a question,Non-Clinical,C75,142,Stress and psychological burden,Clinical,4
 N22,63,Asking a question,Non-Clinical,C87,143,Drinking and fluids,Clinical,4
-N22,63,Asking a question,Non-Clinical,C93,147,Haemorrhoids,Clinical,4
+N22,63,Asking a question,Non-Clinical,C93,147,Hemorrhoids,Clinical,4
 C54,64,Iron deficiency and iron therapy,Clinical,N19,86,Questions to discuss,Non-Clinical,4
 C54,64,Iron deficiency and iron therapy,Clinical,C25,111,Flatulence and urgency,Clinical,4
 C34,65,"Fever, flu and cold",Clinical,C45,72,Research or screening participation,Clinical,4
@@ -4115,7 +4115,7 @@ C34,65,"Fever, flu and cold",Clinical,C70,113,"Perianal complaints (fistula, pai
 C34,65,"Fever, flu and cold",Clinical,C80,139,Attachments and photos,Clinical,4
 C43,67,Inflammation and flares,Clinical,N27,73,Telephone conversation,Non-Clinical,4
 C43,67,Inflammation and flares,Clinical,C53,76,Suppositories,Clinical,4
-C43,67,Inflammation and flares,Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,4
+C43,67,Inflammation and flares,Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,4
 C43,67,Inflammation and flares,Clinical,C59,84,Heart and lungs,Clinical,4
 C43,67,Inflammation and flares,Clinical,C48,103,Supplements and laxatives,Clinical,4
 C43,67,Inflammation and flares,Clinical,C78,116,Budesonide/mesalazine foam and granules,Clinical,4
@@ -4166,10 +4166,10 @@ C50,77,Mucus and blood in stool,Clinical,C73,108,Eye problems,Clinical,4
 C62,78,Thiosix and calcium prescription,Clinical,C78,116,Budesonide/mesalazine foam and granules,Clinical,4
 C47,79,Mucus and blood in stool,Clinical,N31,132,Telephone contact to discuss,Non-Clinical,4
 C47,79,Mucus and blood in stool,Clinical,N32,133,Having heard news,Non-Clinical,4
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,N19,86,Questions to discuss,Non-Clinical,4
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,C36,87,Psychologist and social work,Clinical,4
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,C39,90,"Medication names and doses (acid inhibitors, sulfasalazine, mesalazine)",Clinical,4
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,C76,106,Infliximab,Clinical,4
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,N19,86,Questions to discuss,Non-Clinical,4
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,C36,87,Psychologist and social work,Clinical,4
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,C39,90,"Medication names and doses (acid inhibitors, sulfasalazine, mesalazine)",Clinical,4
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,C76,106,Infliximab,Clinical,4
 C67,81,Dermatology referral,Clinical,C36,87,Psychologist and social work,Clinical,4
 C67,81,Dermatology referral,Clinical,N17,93,Earlier conversations,Non-Clinical,4
 C67,81,Dermatology referral,Clinical,C68,96,Contact with gastroenterologist/IBD nurse or GP,Clinical,4
@@ -4204,7 +4204,7 @@ N17,93,Earlier conversations,Non-Clinical,C68,96,Contact with gastroenterologist
 N17,93,Earlier conversations,Non-Clinical,C58,100,"Toilet, mucus and blood",Clinical,4
 N17,93,Earlier conversations,Non-Clinical,C73,108,Eye problems,Clinical,4
 N17,93,Earlier conversations,Non-Clinical,C80,139,Attachments and photos,Clinical,4
-N17,93,Earlier conversations,Non-Clinical,C93,147,Haemorrhoids,Clinical,4
+N17,93,Earlier conversations,Non-Clinical,C93,147,Hemorrhoids,Clinical,4
 C71,94,"Urinary tract, kidneys, gallbladder and liver",Clinical,C25,111,Flatulence and urgency,Clinical,4
 C61,95,Worries and concerns,Clinical,N32,133,Having heard news,Non-Clinical,4
 C61,95,Worries and concerns,Clinical,C80,139,Attachments and photos,Clinical,4
@@ -4269,7 +4269,7 @@ C3,5,Medication and side effects,Clinical,C82,127,Endoscopy scheduling,Clinical,
 C3,5,Medication and side effects,Clinical,N31,132,Telephone contact to discuss,Non-Clinical,3
 C3,5,Medication and side effects,Clinical,N32,133,Having heard news,Non-Clinical,3
 C3,5,Medication and side effects,Clinical,C91,135,Bowel preparation for endoscopy,Clinical,3
-C3,5,Medication and side effects,Clinical,C93,147,Haemorrhoids,Clinical,3
+C3,5,Medication and side effects,Clinical,C93,147,Hemorrhoids,Clinical,3
 C4,6,Humira injections,Clinical,N20,57,Telephone appointments,Non-Clinical,3
 C4,6,Humira injections,Clinical,C65,97,Insurance and applications,Clinical,3
 C4,6,Humira injections,Clinical,C41,104,Hospital admission and emergency care,Clinical,3
@@ -4291,7 +4291,7 @@ N8,8,Home tests / self-tests,Non-Clinical,C66,136,"Ointments, creams and drops",
 N8,8,Home tests / self-tests,Non-Clinical,N38,148,Calprotectin stool sample,Non-Clinical,3
 N8,8,Home tests / self-tests,Non-Clinical,N37,150,Things that went wrong (communication),Non-Clinical,3
 N5,9,Checking a problem or arrangement,Non-Clinical,N35,121,Change of contact details,Non-Clinical,3
-N5,9,Checking a problem or arrangement,Non-Clinical,C93,147,Haemorrhoids,Clinical,3
+N5,9,Checking a problem or arrangement,Non-Clinical,C93,147,Hemorrhoids,Clinical,3
 N5,9,Checking a problem or arrangement,Non-Clinical,N38,148,Calprotectin stool sample,Non-Clinical,3
 C8,10,Biological infusions (scheduling),Clinical,N21,36,Periodic check (IBD coach),Non-Clinical,3
 C8,10,Biological infusions (scheduling),Clinical,N27,73,Telephone conversation,Non-Clinical,3
@@ -4309,7 +4309,7 @@ C7,11,Fatigue and sleep,Clinical,C89,119,Ustekinumab (English),Clinical,3
 C7,11,Fatigue and sleep,Clinical,C85,120,Vedolizumab infusions,Clinical,3
 C7,11,Fatigue and sleep,Clinical,C88,125,"Stoma, surgery and second opinion",Clinical,3
 C7,11,Fatigue and sleep,Clinical,C92,140,Stelara (ustekinumab),Clinical,3
-C7,11,Fatigue and sleep,Clinical,C93,147,Haemorrhoids,Clinical,3
+C7,11,Fatigue and sleep,Clinical,C93,147,Hemorrhoids,Clinical,3
 C7,11,Fatigue and sleep,Clinical,N38,148,Calprotectin stool sample,Non-Clinical,3
 C10,12,Prednisone,Clinical,C11,23,Vaccinations,Clinical,3
 C10,12,Prednisone,Clinical,C37,46,Pentasa/mesalazine,Clinical,3
@@ -4327,7 +4327,7 @@ C10,12,Prednisone,Clinical,C81,129,COVID-19 infection and testing,Clinical,3
 C10,12,Prednisone,Clinical,C66,136,"Ointments, creams and drops",Clinical,3
 C10,12,Prednisone,Clinical,C75,142,Stress and psychological burden,Clinical,3
 C10,12,Prednisone,Clinical,C87,143,Drinking and fluids,Clinical,3
-C10,12,Prednisone,Clinical,C93,147,Haemorrhoids,Clinical,3
+C10,12,Prednisone,Clinical,C93,147,Hemorrhoids,Clinical,3
 C10,12,Prednisone,Clinical,N38,148,Calprotectin stool sample,Non-Clinical,3
 C10,12,Prednisone,Clinical,N37,150,Things that went wrong (communication),Non-Clinical,3
 C6,13,Stool consistency,Clinical,C62,78,Thiosix and calcium prescription,Clinical,3
@@ -4373,13 +4373,13 @@ C14,17,Crohn's disease and rheumatic disease,Clinical,C45,72,Research or screeni
 C14,17,Crohn's disease and rheumatic disease,Clinical,C53,76,Suppositories,Clinical,3
 C14,17,Crohn's disease and rheumatic disease,Clinical,C76,106,Infliximab,Clinical,3
 C14,17,Crohn's disease and rheumatic disease,Clinical,C79,128,Azathioprine,Clinical,3
-C14,17,Crohn's disease and rheumatic disease,Clinical,C93,147,Haemorrhoids,Clinical,3
+C14,17,Crohn's disease and rheumatic disease,Clinical,C93,147,Hemorrhoids,Clinical,3
 N15,18,Outpatient appointments,Non-Clinical,C37,46,Pentasa/mesalazine,Clinical,3
 N15,18,Outpatient appointments,Non-Clinical,C44,51,Endoscopy scheduling,Clinical,3
 N15,18,Outpatient appointments,Non-Clinical,C20,52,"Abdominal pain, bloating and nausea",Clinical,3
 N15,18,Outpatient appointments,Non-Clinical,C43,67,Inflammation and flares,Clinical,3
 N15,18,Outpatient appointments,Non-Clinical,C53,76,Suppositories,Clinical,3
-N15,18,Outpatient appointments,Non-Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,3
+N15,18,Outpatient appointments,Non-Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,3
 N15,18,Outpatient appointments,Non-Clinical,C48,103,Supplements and laxatives,Clinical,3
 N15,18,Outpatient appointments,Non-Clinical,N33,107,"Log-in, account and notifications",Non-Clinical,3
 N15,18,Outpatient appointments,Non-Clinical,C73,108,Eye problems,Clinical,3
@@ -4465,7 +4465,7 @@ N10,27,Called / missed call,Non-Clinical,C89,119,Ustekinumab (English),Clinical,
 N10,27,Called / missed call,Non-Clinical,N34,126,Home test app: download and phones,Non-Clinical,3
 N10,27,Called / missed call,Non-Clinical,C87,143,Drinking and fluids,Clinical,3
 N10,27,Called / missed call,Non-Clinical,C86,146,Corticosteroid suppositories,Clinical,3
-N10,27,Called / missed call,Non-Clinical,C93,147,Haemorrhoids,Clinical,3
+N10,27,Called / missed call,Non-Clinical,C93,147,Hemorrhoids,Clinical,3
 C21,28,Surgery,Clinical,C20,52,"Abdominal pain, bloating and nausea",Clinical,3
 C21,28,Surgery,Clinical,C54,64,Iron deficiency and iron therapy,Clinical,3
 C21,28,Surgery,Clinical,C34,65,"Fever, flu and cold",Clinical,3
@@ -4519,7 +4519,7 @@ C18,33,"Eating, nutrition and dietitian",Clinical,C73,108,Eye problems,Clinical,
 C18,33,"Eating, nutrition and dietitian",Clinical,C83,117,"Dentist, mouth and teeth",Clinical,3
 C18,33,"Eating, nutrition and dietitian",Clinical,C85,120,Vedolizumab infusions,Clinical,3
 C19,34,Lab values,Clinical,N9,38,Telephone contact,Non-Clinical,3
-C19,34,Lab values,Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,3
+C19,34,Lab values,Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,3
 C19,34,Lab values,Clinical,C72,99,Budesonide tapering,Clinical,3
 C19,34,Lab values,Clinical,C48,103,Supplements and laxatives,Clinical,3
 C19,34,Lab values,Clinical,N26,110,Appointment invitations and confirmations,Non-Clinical,3
@@ -4661,7 +4661,7 @@ C30,53,Severe pain,Clinical,C36,87,Psychologist and social work,Clinical,3
 C30,53,Severe pain,Clinical,C48,103,Supplements and laxatives,Clinical,3
 C30,53,Severe pain,Clinical,C82,127,Endoscopy scheduling,Clinical,3
 C30,53,Severe pain,Clinical,N28,137,Follow-up (check-up) appointments,Non-Clinical,3
-C30,53,Severe pain,Clinical,C93,147,Haemorrhoids,Clinical,3
+C30,53,Severe pain,Clinical,C93,147,Hemorrhoids,Clinical,3
 N24,54,Inquiry about results,Non-Clinical,N25,58,"Lab forms (CRP, calprotectin)",Non-Clinical,3
 N24,54,Inquiry about results,Non-Clinical,N23,61,Advice,Non-Clinical,3
 N24,54,Inquiry about results,Non-Clinical,C24,62,"Work, school and daycare",Clinical,3
@@ -4832,11 +4832,11 @@ C47,79,Mucus and blood in stool,Clinical,C72,99,Budesonide tapering,Clinical,3
 C47,79,Mucus and blood in stool,Clinical,C48,103,Supplements and laxatives,Clinical,3
 C47,79,Mucus and blood in stool,Clinical,C78,116,Budesonide/mesalazine foam and granules,Clinical,3
 C47,79,Mucus and blood in stool,Clinical,C69,145,Back pain,Clinical,3
-C47,79,Mucus and blood in stool,Clinical,C93,147,Haemorrhoids,Clinical,3
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,N17,93,Earlier conversations,Non-Clinical,3
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,C74,109,Drug levels (trough levels),Clinical,3
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,N31,132,Telephone contact to discuss,Non-Clinical,3
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,C66,136,"Ointments, creams and drops",Clinical,3
+C47,79,Mucus and blood in stool,Clinical,C93,147,Hemorrhoids,Clinical,3
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,N17,93,Earlier conversations,Non-Clinical,3
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,C74,109,Drug levels (trough levels),Clinical,3
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,N31,132,Telephone contact to discuss,Non-Clinical,3
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,C66,136,"Ointments, creams and drops",Clinical,3
 C67,81,Dermatology referral,Clinical,N26,110,Appointment invitations and confirmations,Non-Clinical,3
 C67,81,Dermatology referral,Clinical,C80,139,Attachments and photos,Clinical,3
 C52,83,Weight and exercise,Clinical,N30,88,Questionnaires,Non-Clinical,3
@@ -4934,7 +4934,7 @@ C41,104,Hospital admission and emergency care,Clinical,C55,124,"Injections (Hyri
 C41,104,Hospital admission and emergency care,Clinical,N31,132,Telephone contact to discuss,Non-Clinical,3
 C41,104,Hospital admission and emergency care,Clinical,N32,133,Having heard news,Non-Clinical,3
 C41,104,Hospital admission and emergency care,Clinical,N28,137,Follow-up (check-up) appointments,Non-Clinical,3
-C41,104,Hospital admission and emergency care,Clinical,C93,147,Haemorrhoids,Clinical,3
+C41,104,Hospital admission and emergency care,Clinical,C93,147,Hemorrhoids,Clinical,3
 C63,105,"Headache, dizziness and nausea",Clinical,N33,107,"Log-in, account and notifications",Non-Clinical,3
 C63,105,"Headache, dizziness and nausea",Clinical,C64,112,Cramps,Clinical,3
 C63,105,"Headache, dizziness and nausea",Clinical,C89,119,Ustekinumab (English),Clinical,3
@@ -4963,7 +4963,7 @@ C25,111,Flatulence and urgency,Clinical,C90,131,Rheumatology,Clinical,3
 C25,111,Flatulence and urgency,Clinical,C92,140,Stelara (ustekinumab),Clinical,3
 C25,111,Flatulence and urgency,Clinical,C87,143,Drinking and fluids,Clinical,3
 C25,111,Flatulence and urgency,Clinical,C86,146,Corticosteroid suppositories,Clinical,3
-C25,111,Flatulence and urgency,Clinical,C93,147,Haemorrhoids,Clinical,3
+C25,111,Flatulence and urgency,Clinical,C93,147,Hemorrhoids,Clinical,3
 C64,112,Cramps,Clinical,C78,116,Budesonide/mesalazine foam and granules,Clinical,3
 C64,112,Cramps,Clinical,N31,132,Telephone contact to discuss,Non-Clinical,3
 C64,112,Cramps,Clinical,N28,137,Follow-up (check-up) appointments,Non-Clinical,3
@@ -4986,7 +4986,7 @@ N16,134,Things that happened / were (not) solved,Non-Clinical,C86,146,Corticoste
 N16,134,Things that happened / were (not) solved,Non-Clinical,N37,150,Things that went wrong (communication),Non-Clinical,3
 N28,137,Follow-up (check-up) appointments,Non-Clinical,C80,139,Attachments and photos,Clinical,3
 C87,143,Drinking and fluids,Clinical,C60,149,"Red, itchy or swollen spot",Clinical,3
-C93,147,Haemorrhoids,Clinical,C60,149,"Red, itchy or swollen spot",Clinical,3
+C93,147,Hemorrhoids,Clinical,C60,149,"Red, itchy or swollen spot",Clinical,3
 N1,0,Blood test procedures and results,Non-Clinical,N34,126,Home test app: download and phones,Non-Clinical,2
 N2,1,Submitting stool samples and blood tests,Non-Clinical,C65,97,Insurance and applications,Clinical,2
 N2,1,Submitting stool samples and blood tests,Non-Clinical,C78,116,Budesonide/mesalazine foam and granules,Clinical,2
@@ -5021,7 +5021,7 @@ C4,6,Humira injections,Clinical,C64,112,Cramps,Clinical,2
 C4,6,Humira injections,Clinical,C89,119,Ustekinumab (English),Clinical,2
 C4,6,Humira injections,Clinical,C79,128,Azathioprine,Clinical,2
 C4,6,Humira injections,Clinical,N31,132,Telephone contact to discuss,Non-Clinical,2
-C4,6,Humira injections,Clinical,C93,147,Haemorrhoids,Clinical,2
+C4,6,Humira injections,Clinical,C93,147,Hemorrhoids,Clinical,2
 C4,6,Humira injections,Clinical,N38,148,Calprotectin stool sample,Non-Clinical,2
 C4,6,Humira injections,Clinical,N37,150,Things that went wrong (communication),Non-Clinical,2
 N4,7,Appointment scheduling,Non-Clinical,N33,107,"Log-in, account and notifications",Non-Clinical,2
@@ -5040,7 +5040,7 @@ N8,8,Home tests / self-tests,Non-Clinical,C70,113,"Perianal complaints (fistula,
 N8,8,Home tests / self-tests,Non-Clinical,C83,117,"Dentist, mouth and teeth",Clinical,2
 N8,8,Home tests / self-tests,Non-Clinical,C55,124,"Injections (Hyrimoz, Simponi, MTX)",Clinical,2
 N8,8,Home tests / self-tests,Non-Clinical,C82,127,Endoscopy scheduling,Clinical,2
-N8,8,Home tests / self-tests,Non-Clinical,C93,147,Haemorrhoids,Clinical,2
+N8,8,Home tests / self-tests,Non-Clinical,C93,147,Hemorrhoids,Clinical,2
 N5,9,Checking a problem or arrangement,Non-Clinical,C90,131,Rheumatology,Clinical,2
 C8,10,Biological infusions (scheduling),Clinical,C62,78,Thiosix and calcium prescription,Clinical,2
 C8,10,Biological infusions (scheduling),Clinical,N30,88,Questionnaires,Non-Clinical,2
@@ -5051,7 +5051,7 @@ C8,10,Biological infusions (scheduling),Clinical,C79,128,Azathioprine,Clinical,2
 C8,10,Biological infusions (scheduling),Clinical,C90,131,Rheumatology,Clinical,2
 C8,10,Biological infusions (scheduling),Clinical,N28,137,Follow-up (check-up) appointments,Non-Clinical,2
 C8,10,Biological infusions (scheduling),Clinical,C80,139,Attachments and photos,Clinical,2
-C8,10,Biological infusions (scheduling),Clinical,C93,147,Haemorrhoids,Clinical,2
+C8,10,Biological infusions (scheduling),Clinical,C93,147,Hemorrhoids,Clinical,2
 C7,11,Fatigue and sleep,Clinical,C62,78,Thiosix and calcium prescription,Clinical,2
 C7,11,Fatigue and sleep,Clinical,N29,89,Letters sent or received,Non-Clinical,2
 C7,11,Fatigue and sleep,Clinical,N35,121,Change of contact details,Non-Clinical,2
@@ -5171,7 +5171,7 @@ C15,24,Bowel activity and appetite,Clinical,C62,78,Thiosix and calcium prescript
 C15,24,Bowel activity and appetite,Clinical,C67,81,Dermatology referral,Clinical,2
 C15,24,Bowel activity and appetite,Clinical,C82,127,Endoscopy scheduling,Clinical,2
 C15,24,Bowel activity and appetite,Clinical,C80,139,Attachments and photos,Clinical,2
-C15,24,Bowel activity and appetite,Clinical,C93,147,Haemorrhoids,Clinical,2
+C15,24,Bowel activity and appetite,Clinical,C93,147,Hemorrhoids,Clinical,2
 N13,25,What can be done about this,Non-Clinical,N21,36,Periodic check (IBD coach),Non-Clinical,2
 N13,25,What can be done about this,Non-Clinical,C74,109,Drug levels (trough levels),Clinical,2
 N13,25,What can be done about this,Non-Clinical,C84,114,Calprotectin home test results,Clinical,2
@@ -5222,7 +5222,7 @@ C27,30,Purinethol prescription,Clinical,N23,61,Advice,Non-Clinical,2
 C27,30,Purinethol prescription,Clinical,C43,67,Inflammation and flares,Clinical,2
 C27,30,Purinethol prescription,Clinical,C53,76,Suppositories,Clinical,2
 C27,30,Purinethol prescription,Clinical,C47,79,Mucus and blood in stool,Clinical,2
-C27,30,Purinethol prescription,Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,2
+C27,30,Purinethol prescription,Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,2
 C27,30,Purinethol prescription,Clinical,C67,81,Dermatology referral,Clinical,2
 C27,30,Purinethol prescription,Clinical,C36,87,Psychologist and social work,Clinical,2
 C27,30,Purinethol prescription,Clinical,N17,93,Earlier conversations,Non-Clinical,2
@@ -5242,7 +5242,7 @@ C27,30,Purinethol prescription,Clinical,C60,149,"Red, itchy or swollen spot",Cli
 N7,31,Keeping informed,Non-Clinical,N35,121,Change of contact details,Non-Clinical,2
 N7,31,Keeping informed,Non-Clinical,C91,135,Bowel preparation for endoscopy,Clinical,2
 N7,31,Keeping informed,Non-Clinical,C92,140,Stelara (ustekinumab),Clinical,2
-N7,31,Keeping informed,Non-Clinical,C93,147,Haemorrhoids,Clinical,2
+N7,31,Keeping informed,Non-Clinical,C93,147,Hemorrhoids,Clinical,2
 C18,33,"Eating, nutrition and dietitian",Clinical,C72,99,Budesonide tapering,Clinical,2
 C18,33,"Eating, nutrition and dietitian",Clinical,C77,115,Ulcerative colitis symptoms,Clinical,2
 C18,33,"Eating, nutrition and dietitian",Clinical,N35,121,Change of contact details,Non-Clinical,2
@@ -5250,7 +5250,7 @@ C18,33,"Eating, nutrition and dietitian",Clinical,C88,125,"Stoma, surgery and se
 C18,33,"Eating, nutrition and dietitian",Clinical,C81,129,COVID-19 infection and testing,Clinical,2
 C18,33,"Eating, nutrition and dietitian",Clinical,C91,135,Bowel preparation for endoscopy,Clinical,2
 C18,33,"Eating, nutrition and dietitian",Clinical,C92,140,Stelara (ustekinumab),Clinical,2
-C18,33,"Eating, nutrition and dietitian",Clinical,C93,147,Haemorrhoids,Clinical,2
+C18,33,"Eating, nutrition and dietitian",Clinical,C93,147,Hemorrhoids,Clinical,2
 C18,33,"Eating, nutrition and dietitian",Clinical,N38,148,Calprotectin stool sample,Non-Clinical,2
 C19,34,Lab values,Clinical,C29,40,Antibiotics and infections,Clinical,2
 C19,34,Lab values,Clinical,C38,47,MRI and CT scans,Clinical,2
@@ -5267,14 +5267,14 @@ C19,34,Lab values,Clinical,C66,136,"Ointments, creams and drops",Clinical,2
 C19,34,Lab values,Clinical,C92,140,Stelara (ustekinumab),Clinical,2
 C19,34,Lab values,Clinical,C75,142,Stress and psychological burden,Clinical,2
 C19,34,Lab values,Clinical,C86,146,Corticosteroid suppositories,Clinical,2
-C19,34,Lab values,Clinical,C93,147,Haemorrhoids,Clinical,2
+C19,34,Lab values,Clinical,C93,147,Hemorrhoids,Clinical,2
 N21,36,Periodic check (IBD coach),Non-Clinical,C37,46,Pentasa/mesalazine,Clinical,2
 N21,36,Periodic check (IBD coach),Non-Clinical,C44,51,Endoscopy scheduling,Clinical,2
 N21,36,Periodic check (IBD coach),Non-Clinical,C20,52,"Abdominal pain, bloating and nausea",Clinical,2
 N21,36,Periodic check (IBD coach),Non-Clinical,C42,56,Analgesics,Clinical,2
 N21,36,Periodic check (IBD coach),Non-Clinical,C56,69,Colonoscopy,Clinical,2
 N21,36,Periodic check (IBD coach),Non-Clinical,N27,73,Telephone conversation,Non-Clinical,2
-N21,36,Periodic check (IBD coach),Non-Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,2
+N21,36,Periodic check (IBD coach),Non-Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,2
 N21,36,Periodic check (IBD coach),Non-Clinical,C71,94,"Urinary tract, kidneys, gallbladder and liver",Clinical,2
 N21,36,Periodic check (IBD coach),Non-Clinical,C58,100,"Toilet, mucus and blood",Clinical,2
 N21,36,Periodic check (IBD coach),Non-Clinical,N26,110,Appointment invitations and confirmations,Non-Clinical,2
@@ -5295,7 +5295,7 @@ N9,38,Telephone contact,Non-Clinical,N33,107,"Log-in, account and notifications"
 N9,38,Telephone contact,Non-Clinical,C73,108,Eye problems,Clinical,2
 N9,38,Telephone contact,Non-Clinical,C80,139,Attachments and photos,Clinical,2
 N9,38,Telephone contact,Non-Clinical,C92,140,Stelara (ustekinumab),Clinical,2
-N9,38,Telephone contact,Non-Clinical,C93,147,Haemorrhoids,Clinical,2
+N9,38,Telephone contact,Non-Clinical,C93,147,Hemorrhoids,Clinical,2
 N9,38,Telephone contact,Non-Clinical,N38,148,Calprotectin stool sample,Non-Clinical,2
 N9,38,Telephone contact,Non-Clinical,N37,150,Things that went wrong (communication),Non-Clinical,2
 C26,39,Pregnancy,Clinical,N24,54,Inquiry about results,Non-Clinical,2
@@ -5346,12 +5346,12 @@ C17,42,Abdominal pain,Clinical,C81,129,COVID-19 infection and testing,Clinical,2
 C17,42,Abdominal pain,Clinical,N32,133,Having heard news,Non-Clinical,2
 C17,42,Abdominal pain,Clinical,C66,136,"Ointments, creams and drops",Clinical,2
 C17,42,Abdominal pain,Clinical,C92,140,Stelara (ustekinumab),Clinical,2
-C17,42,Abdominal pain,Clinical,C93,147,Haemorrhoids,Clinical,2
+C17,42,Abdominal pain,Clinical,C93,147,Hemorrhoids,Clinical,2
 C17,42,Abdominal pain,Clinical,N37,150,Things that went wrong (communication),Non-Clinical,2
 C22,43,Injection pens and fluid,Clinical,C37,46,Pentasa/mesalazine,Clinical,2
 C22,43,Injection pens and fluid,Clinical,N25,58,"Lab forms (CRP, calprotectin)",Non-Clinical,2
 C22,43,Injection pens and fluid,Clinical,C45,72,Research or screening participation,Clinical,2
-C22,43,Injection pens and fluid,Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,2
+C22,43,Injection pens and fluid,Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,2
 C22,43,Injection pens and fluid,Clinical,N29,89,Letters sent or received,Non-Clinical,2
 C22,43,Injection pens and fluid,Clinical,C71,94,"Urinary tract, kidneys, gallbladder and liver",Clinical,2
 C22,43,Injection pens and fluid,Clinical,C65,97,Insurance and applications,Clinical,2
@@ -5439,7 +5439,7 @@ C20,52,"Abdominal pain, bloating and nausea",Clinical,C88,125,"Stoma, surgery an
 C20,52,"Abdominal pain, bloating and nausea",Clinical,N32,133,Having heard news,Non-Clinical,2
 C20,52,"Abdominal pain, bloating and nausea",Clinical,C91,135,Bowel preparation for endoscopy,Clinical,2
 C20,52,"Abdominal pain, bloating and nausea",Clinical,C92,140,Stelara (ustekinumab),Clinical,2
-C20,52,"Abdominal pain, bloating and nausea",Clinical,C93,147,Haemorrhoids,Clinical,2
+C20,52,"Abdominal pain, bloating and nausea",Clinical,C93,147,Hemorrhoids,Clinical,2
 C30,53,Severe pain,Clinical,N24,54,Inquiry about results,Non-Clinical,2
 C30,53,Severe pain,Clinical,C57,70,Enemas,Clinical,2
 C30,53,Severe pain,Clinical,N27,73,Telephone conversation,Non-Clinical,2
@@ -5608,7 +5608,7 @@ C43,67,Inflammation and flares,Clinical,C83,117,"Dentist, mouth and teeth",Clini
 C43,67,Inflammation and flares,Clinical,C80,139,Attachments and photos,Clinical,2
 C43,67,Inflammation and flares,Clinical,C87,143,Drinking and fluids,Clinical,2
 C43,67,Inflammation and flares,Clinical,C86,146,Corticosteroid suppositories,Clinical,2
-C43,67,Inflammation and flares,Clinical,C93,147,Haemorrhoids,Clinical,2
+C43,67,Inflammation and flares,Clinical,C93,147,Hemorrhoids,Clinical,2
 C43,67,Inflammation and flares,Clinical,N37,150,Things that went wrong (communication),Non-Clinical,2
 C23,68,How it is going,Clinical,C36,87,Psychologist and social work,Clinical,2
 C23,68,How it is going,Clinical,C39,90,"Medication names and doses (acid inhibitors, sulfasalazine, mesalazine)",Clinical,2
@@ -5616,7 +5616,7 @@ C23,68,How it is going,Clinical,C71,94,"Urinary tract, kidneys, gallbladder and 
 C23,68,How it is going,Clinical,C77,115,Ulcerative colitis symptoms,Clinical,2
 C23,68,How it is going,Clinical,C89,119,Ustekinumab (English),Clinical,2
 C23,68,How it is going,Clinical,C90,131,Rheumatology,Clinical,2
-C23,68,How it is going,Clinical,C93,147,Haemorrhoids,Clinical,2
+C23,68,How it is going,Clinical,C93,147,Hemorrhoids,Clinical,2
 C56,69,Colonoscopy,Clinical,C53,76,Suppositories,Clinical,2
 C56,69,Colonoscopy,Clinical,C51,85,"Throat, cough and ear",Clinical,2
 C56,69,Colonoscopy,Clinical,C68,96,Contact with gastroenterologist/IBD nurse or GP,Clinical,2
@@ -5628,7 +5628,7 @@ C56,69,Colonoscopy,Clinical,N31,132,Telephone contact to discuss,Non-Clinical,2
 C56,69,Colonoscopy,Clinical,N32,133,Having heard news,Non-Clinical,2
 C56,69,Colonoscopy,Clinical,N28,137,Follow-up (check-up) appointments,Non-Clinical,2
 C56,69,Colonoscopy,Clinical,C75,142,Stress and psychological burden,Clinical,2
-C57,70,Enemas,Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,2
+C57,70,Enemas,Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,2
 C57,70,Enemas,Clinical,C61,95,Worries and concerns,Clinical,2
 C57,70,Enemas,Clinical,C48,103,Supplements and laxatives,Clinical,2
 C57,70,Enemas,Clinical,C77,115,Ulcerative colitis symptoms,Clinical,2
@@ -5643,7 +5643,7 @@ C31,71,Feeling well or unwell,Clinical,C86,146,Corticosteroid suppositories,Clin
 C31,71,Feeling well or unwell,Clinical,N37,150,Things that went wrong (communication),Non-Clinical,2
 C45,72,Research or screening participation,Clinical,N27,73,Telephone conversation,Non-Clinical,2
 C45,72,Research or screening participation,Clinical,C50,77,Mucus and blood in stool,Clinical,2
-C45,72,Research or screening participation,Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,2
+C45,72,Research or screening participation,Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,2
 C45,72,Research or screening participation,Clinical,C36,87,Psychologist and social work,Clinical,2
 C45,72,Research or screening participation,Clinical,N30,88,Questionnaires,Non-Clinical,2
 C45,72,Research or screening participation,Clinical,N29,89,Letters sent or received,Non-Clinical,2
@@ -5676,7 +5676,7 @@ C32,74,How it is going,Clinical,C90,131,Rheumatology,Clinical,2
 C32,74,How it is going,Clinical,N28,137,Follow-up (check-up) appointments,Non-Clinical,2
 C32,74,How it is going,Clinical,N38,148,Calprotectin stool sample,Non-Clinical,2
 C32,74,How it is going,Clinical,N37,150,Things that went wrong (communication),Non-Clinical,2
-C53,76,Suppositories,Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,2
+C53,76,Suppositories,Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,2
 C53,76,Suppositories,Clinical,N30,88,Questionnaires,Non-Clinical,2
 C53,76,Suppositories,Clinical,C61,95,Worries and concerns,Clinical,2
 C53,76,Suppositories,Clinical,C48,103,Supplements and laxatives,Clinical,2
@@ -5701,8 +5701,8 @@ C50,77,Mucus and blood in stool,Clinical,C66,136,"Ointments, creams and drops",C
 C50,77,Mucus and blood in stool,Clinical,C75,142,Stress and psychological burden,Clinical,2
 C50,77,Mucus and blood in stool,Clinical,C87,143,Drinking and fluids,Clinical,2
 C50,77,Mucus and blood in stool,Clinical,C86,146,Corticosteroid suppositories,Clinical,2
-C50,77,Mucus and blood in stool,Clinical,C93,147,Haemorrhoids,Clinical,2
-C62,78,Thiosix and calcium prescription,Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,2
+C50,77,Mucus and blood in stool,Clinical,C93,147,Hemorrhoids,Clinical,2
+C62,78,Thiosix and calcium prescription,Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,2
 C62,78,Thiosix and calcium prescription,Clinical,C25,111,Flatulence and urgency,Clinical,2
 C62,78,Thiosix and calcium prescription,Clinical,C77,115,Ulcerative colitis symptoms,Clinical,2
 C62,78,Thiosix and calcium prescription,Clinical,N16,134,Things that happened / were (not) solved,Non-Clinical,2
@@ -5720,17 +5720,17 @@ C47,79,Mucus and blood in stool,Clinical,C82,127,Endoscopy scheduling,Clinical,2
 C47,79,Mucus and blood in stool,Clinical,C80,139,Attachments and photos,Clinical,2
 C47,79,Mucus and blood in stool,Clinical,C75,142,Stress and psychological burden,Clinical,2
 C47,79,Mucus and blood in stool,Clinical,N37,150,Things that went wrong (communication),Non-Clinical,2
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,N30,88,Questionnaires,Non-Clinical,2
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,C49,92,Skin complaints,Clinical,2
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,C68,96,Contact with gastroenterologist/IBD nurse or GP,Clinical,2
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,C65,97,Insurance and applications,Clinical,2
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,N26,110,Appointment invitations and confirmations,Non-Clinical,2
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,C89,119,Ustekinumab (English),Clinical,2
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,C82,127,Endoscopy scheduling,Clinical,2
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,C92,140,Stelara (ustekinumab),Clinical,2
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,C87,143,Drinking and fluids,Clinical,2
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,C93,147,Haemorrhoids,Clinical,2
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,N37,150,Things that went wrong (communication),Non-Clinical,2
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,N30,88,Questionnaires,Non-Clinical,2
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,C49,92,Skin complaints,Clinical,2
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,C68,96,Contact with gastroenterologist/IBD nurse or GP,Clinical,2
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,C65,97,Insurance and applications,Clinical,2
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,N26,110,Appointment invitations and confirmations,Non-Clinical,2
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,C89,119,Ustekinumab (English),Clinical,2
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,C82,127,Endoscopy scheduling,Clinical,2
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,C92,140,Stelara (ustekinumab),Clinical,2
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,C87,143,Drinking and fluids,Clinical,2
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,C93,147,Hemorrhoids,Clinical,2
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,N37,150,Things that went wrong (communication),Non-Clinical,2
 C67,81,Dermatology referral,Clinical,C39,90,"Medication names and doses (acid inhibitors, sulfasalazine, mesalazine)",Clinical,2
 C67,81,Dermatology referral,Clinical,C58,100,"Toilet, mucus and blood",Clinical,2
 C67,81,Dermatology referral,Clinical,C48,103,Supplements and laxatives,Clinical,2
@@ -5754,7 +5754,7 @@ C52,83,Weight and exercise,Clinical,C89,119,Ustekinumab (English),Clinical,2
 C52,83,Weight and exercise,Clinical,C55,124,"Injections (Hyrimoz, Simponi, MTX)",Clinical,2
 C52,83,Weight and exercise,Clinical,C88,125,"Stoma, surgery and second opinion",Clinical,2
 C52,83,Weight and exercise,Clinical,C75,142,Stress and psychological burden,Clinical,2
-C52,83,Weight and exercise,Clinical,C93,147,Haemorrhoids,Clinical,2
+C52,83,Weight and exercise,Clinical,C93,147,Hemorrhoids,Clinical,2
 C59,84,Heart and lungs,Clinical,C71,94,"Urinary tract, kidneys, gallbladder and liver",Clinical,2
 C59,84,Heart and lungs,Clinical,C68,96,Contact with gastroenterologist/IBD nurse or GP,Clinical,2
 C59,84,Heart and lungs,Clinical,C64,112,Cramps,Clinical,2
@@ -5781,7 +5781,7 @@ C36,87,Psychologist and social work,Clinical,C63,105,"Headache, dizziness and na
 C36,87,Psychologist and social work,Clinical,N33,107,"Log-in, account and notifications",Non-Clinical,2
 C36,87,Psychologist and social work,Clinical,C64,112,Cramps,Clinical,2
 C36,87,Psychologist and social work,Clinical,C92,140,Stelara (ustekinumab),Clinical,2
-C36,87,Psychologist and social work,Clinical,C93,147,Haemorrhoids,Clinical,2
+C36,87,Psychologist and social work,Clinical,C93,147,Hemorrhoids,Clinical,2
 N30,88,Questionnaires,Non-Clinical,N36,102,QuantOnCal app (calprotectin home test),Non-Clinical,2
 N30,88,Questionnaires,Non-Clinical,N26,110,Appointment invitations and confirmations,Non-Clinical,2
 N30,88,Questionnaires,Non-Clinical,C70,113,"Perianal complaints (fistula, pain)",Clinical,2
@@ -5832,7 +5832,7 @@ C61,95,Worries and concerns,Clinical,C65,97,Insurance and applications,Clinical,
 C61,95,Worries and concerns,Clinical,C89,119,Ustekinumab (English),Clinical,2
 C61,95,Worries and concerns,Clinical,C82,127,Endoscopy scheduling,Clinical,2
 C61,95,Worries and concerns,Clinical,N28,137,Follow-up (check-up) appointments,Non-Clinical,2
-C61,95,Worries and concerns,Clinical,C93,147,Haemorrhoids,Clinical,2
+C61,95,Worries and concerns,Clinical,C93,147,Hemorrhoids,Clinical,2
 C68,96,Contact with gastroenterologist/IBD nurse or GP,Clinical,C63,105,"Headache, dizziness and nausea",Clinical,2
 C68,96,Contact with gastroenterologist/IBD nurse or GP,Clinical,N26,110,Appointment invitations and confirmations,Non-Clinical,2
 C68,96,Contact with gastroenterologist/IBD nurse or GP,Clinical,C70,113,"Perianal complaints (fistula, pain)",Clinical,2
@@ -5880,7 +5880,7 @@ C63,105,"Headache, dizziness and nausea",Clinical,C84,114,Calprotectin home test
 C63,105,"Headache, dizziness and nausea",Clinical,C77,115,Ulcerative colitis symptoms,Clinical,2
 C63,105,"Headache, dizziness and nausea",Clinical,C55,124,"Injections (Hyrimoz, Simponi, MTX)",Clinical,2
 C63,105,"Headache, dizziness and nausea",Clinical,N31,132,Telephone contact to discuss,Non-Clinical,2
-C63,105,"Headache, dizziness and nausea",Clinical,C93,147,Haemorrhoids,Clinical,2
+C63,105,"Headache, dizziness and nausea",Clinical,C93,147,Hemorrhoids,Clinical,2
 C63,105,"Headache, dizziness and nausea",Clinical,C60,149,"Red, itchy or swollen spot",Clinical,2
 C76,106,Infliximab,Clinical,C74,109,Drug levels (trough levels),Clinical,2
 C76,106,Infliximab,Clinical,C25,111,Flatulence and urgency,Clinical,2
@@ -5934,7 +5934,7 @@ C64,112,Cramps,Clinical,C66,136,"Ointments, creams and drops",Clinical,2
 C64,112,Cramps,Clinical,C75,142,Stress and psychological burden,Clinical,2
 C64,112,Cramps,Clinical,C87,143,Drinking and fluids,Clinical,2
 C64,112,Cramps,Clinical,C86,146,Corticosteroid suppositories,Clinical,2
-C64,112,Cramps,Clinical,C93,147,Haemorrhoids,Clinical,2
+C64,112,Cramps,Clinical,C93,147,Hemorrhoids,Clinical,2
 C70,113,"Perianal complaints (fistula, pain)",Clinical,C81,129,COVID-19 infection and testing,Clinical,2
 C70,113,"Perianal complaints (fistula, pain)",Clinical,C80,139,Attachments and photos,Clinical,2
 C70,113,"Perianal complaints (fistula, pain)",Clinical,C69,145,Back pain,Clinical,2
@@ -5981,7 +5981,7 @@ N31,132,Telephone contact to discuss,Non-Clinical,C80,139,Attachments and photos
 N32,133,Having heard news,Non-Clinical,C69,145,Back pain,Clinical,2
 N32,133,Having heard news,Non-Clinical,C86,146,Corticosteroid suppositories,Clinical,2
 N16,134,Things that happened / were (not) solved,Non-Clinical,C91,135,Bowel preparation for endoscopy,Clinical,2
-N16,134,Things that happened / were (not) solved,Non-Clinical,C93,147,Haemorrhoids,Clinical,2
+N16,134,Things that happened / were (not) solved,Non-Clinical,C93,147,Hemorrhoids,Clinical,2
 N16,134,Things that happened / were (not) solved,Non-Clinical,N38,148,Calprotectin stool sample,Non-Clinical,2
 C66,136,"Ointments, creams and drops",Clinical,C80,139,Attachments and photos,Clinical,2
 C66,136,"Ointments, creams and drops",Clinical,C92,140,Stelara (ustekinumab),Clinical,2
@@ -5992,13 +5992,13 @@ C80,139,Attachments and photos,Clinical,C86,146,Corticosteroid suppositories,Cli
 C92,140,Stelara (ustekinumab),Clinical,N38,148,Calprotectin stool sample,Non-Clinical,2
 C75,142,Stress and psychological burden,Clinical,C69,145,Back pain,Clinical,2
 C75,142,Stress and psychological burden,Clinical,C86,146,Corticosteroid suppositories,Clinical,2
-C75,142,Stress and psychological burden,Clinical,C93,147,Haemorrhoids,Clinical,2
+C75,142,Stress and psychological burden,Clinical,C93,147,Hemorrhoids,Clinical,2
 C1,2,Pharmacy and prescriptions,Clinical,C71,94,"Urinary tract, kidneys, gallbladder and liver",Clinical,1
 C1,2,Pharmacy and prescriptions,Clinical,C68,96,Contact with gastroenterologist/IBD nurse or GP,Clinical,1
 C1,2,Pharmacy and prescriptions,Clinical,C89,119,Ustekinumab (English),Clinical,1
 C1,2,Pharmacy and prescriptions,Clinical,N34,126,Home test app: download and phones,Non-Clinical,1
 C1,2,Pharmacy and prescriptions,Clinical,C81,129,COVID-19 infection and testing,Clinical,1
-C1,2,Pharmacy and prescriptions,Clinical,C93,147,Haemorrhoids,Clinical,1
+C1,2,Pharmacy and prescriptions,Clinical,C93,147,Hemorrhoids,Clinical,1
 C2,4,GP or doctor consultation,Clinical,C74,109,Drug levels (trough levels),Clinical,1
 C2,4,GP or doctor consultation,Clinical,C84,114,Calprotectin home test results,Clinical,1
 C2,4,GP or doctor consultation,Clinical,N38,148,Calprotectin stool sample,Non-Clinical,1
@@ -6011,7 +6011,7 @@ C4,6,Humira injections,Clinical,N35,121,Change of contact details,Non-Clinical,1
 C4,6,Humira injections,Clinical,N34,126,Home test app: download and phones,Non-Clinical,1
 C4,6,Humira injections,Clinical,C92,140,Stelara (ustekinumab),Clinical,1
 N4,7,Appointment scheduling,Non-Clinical,C79,128,Azathioprine,Clinical,1
-N4,7,Appointment scheduling,Non-Clinical,C93,147,Haemorrhoids,Clinical,1
+N4,7,Appointment scheduling,Non-Clinical,C93,147,Hemorrhoids,Clinical,1
 N8,8,Home tests / self-tests,Non-Clinical,C42,56,Analgesics,Clinical,1
 N8,8,Home tests / self-tests,Non-Clinical,C57,70,Enemas,Clinical,1
 N8,8,Home tests / self-tests,Non-Clinical,C67,81,Dermatology referral,Clinical,1
@@ -6073,7 +6073,7 @@ N11,16,Inquiry about results,Non-Clinical,C78,116,Budesonide/mesalazine foam and
 N11,16,Inquiry about results,Non-Clinical,C79,128,Azathioprine,Clinical,1
 N11,16,Inquiry about results,Non-Clinical,C87,143,Drinking and fluids,Clinical,1
 N11,16,Inquiry about results,Non-Clinical,C86,146,Corticosteroid suppositories,Clinical,1
-N11,16,Inquiry about results,Non-Clinical,C93,147,Haemorrhoids,Clinical,1
+N11,16,Inquiry about results,Non-Clinical,C93,147,Hemorrhoids,Clinical,1
 N11,16,Inquiry about results,Non-Clinical,N37,150,Things that went wrong (communication),Non-Clinical,1
 C14,17,Crohn's disease and rheumatic disease,Clinical,C27,30,Purinethol prescription,Clinical,1
 C14,17,Crohn's disease and rheumatic disease,Clinical,C37,46,Pentasa/mesalazine,Clinical,1
@@ -6100,7 +6100,7 @@ N15,18,Outpatient appointments,Non-Clinical,C80,139,Attachments and photos,Clini
 N14,21,Forms,Non-Clinical,C17,42,Abdominal pain,Clinical,1
 N14,21,Forms,Non-Clinical,C35,59,Joint pain,Clinical,1
 N14,21,Forms,Non-Clinical,C34,65,"Fever, flu and cold",Clinical,1
-N14,21,Forms,Non-Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,1
+N14,21,Forms,Non-Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,1
 N14,21,Forms,Non-Clinical,C67,81,Dermatology referral,Clinical,1
 N14,21,Forms,Non-Clinical,C59,84,Heart and lungs,Clinical,1
 N14,21,Forms,Non-Clinical,C49,92,Skin complaints,Clinical,1
@@ -6156,7 +6156,7 @@ C5,26,Tablets and dosage,Clinical,N33,107,"Log-in, account and notifications",No
 C5,26,Tablets and dosage,Clinical,C83,117,"Dentist, mouth and teeth",Clinical,1
 C5,26,Tablets and dosage,Clinical,C81,129,COVID-19 infection and testing,Clinical,1
 C5,26,Tablets and dosage,Clinical,C90,131,Rheumatology,Clinical,1
-C5,26,Tablets and dosage,Clinical,C93,147,Haemorrhoids,Clinical,1
+C5,26,Tablets and dosage,Clinical,C93,147,Hemorrhoids,Clinical,1
 N10,27,Called / missed call,Non-Clinical,C62,78,Thiosix and calcium prescription,Clinical,1
 N10,27,Called / missed call,Non-Clinical,C51,85,"Throat, cough and ear",Clinical,1
 N10,27,Called / missed call,Non-Clinical,C72,99,Budesonide tapering,Clinical,1
@@ -6182,7 +6182,7 @@ C21,28,Surgery,Clinical,C81,129,COVID-19 infection and testing,Clinical,1
 C21,28,Surgery,Clinical,C90,131,Rheumatology,Clinical,1
 C21,28,Surgery,Clinical,C80,139,Attachments and photos,Clinical,1
 C21,28,Surgery,Clinical,C86,146,Corticosteroid suppositories,Clinical,1
-C21,28,Surgery,Clinical,C93,147,Haemorrhoids,Clinical,1
+C21,28,Surgery,Clinical,C93,147,Hemorrhoids,Clinical,1
 C21,28,Surgery,Clinical,N38,148,Calprotectin stool sample,Non-Clinical,1
 C21,28,Surgery,Clinical,N37,150,Things that went wrong (communication),Non-Clinical,1
 N18,29,Travel and holidays,Non-Clinical,C46,60,Vitamins and supplements,Clinical,1
@@ -6200,7 +6200,7 @@ N18,29,Travel and holidays,Non-Clinical,C79,128,Azathioprine,Clinical,1
 N18,29,Travel and holidays,Non-Clinical,C90,131,Rheumatology,Clinical,1
 N18,29,Travel and holidays,Non-Clinical,C87,143,Drinking and fluids,Clinical,1
 N18,29,Travel and holidays,Non-Clinical,C69,145,Back pain,Clinical,1
-N18,29,Travel and holidays,Non-Clinical,C93,147,Haemorrhoids,Clinical,1
+N18,29,Travel and holidays,Non-Clinical,C93,147,Hemorrhoids,Clinical,1
 N18,29,Travel and holidays,Non-Clinical,N38,148,Calprotectin stool sample,Non-Clinical,1
 N18,29,Travel and holidays,Non-Clinical,C60,149,"Red, itchy or swollen spot",Clinical,1
 C27,30,Purinethol prescription,Clinical,C19,34,Lab values,Clinical,1
@@ -6296,7 +6296,7 @@ C29,40,Antibiotics and infections,Clinical,N31,132,Telephone contact to discuss,
 C29,40,Antibiotics and infections,Clinical,C91,135,Bowel preparation for endoscopy,Clinical,1
 C29,40,Antibiotics and infections,Clinical,C92,140,Stelara (ustekinumab),Clinical,1
 C29,40,Antibiotics and infections,Clinical,C86,146,Corticosteroid suppositories,Clinical,1
-C29,40,Antibiotics and infections,Clinical,C93,147,Haemorrhoids,Clinical,1
+C29,40,Antibiotics and infections,Clinical,C93,147,Hemorrhoids,Clinical,1
 C29,40,Antibiotics and infections,Clinical,N37,150,Things that went wrong (communication),Non-Clinical,1
 C12,41,Duration and intervals,Clinical,C71,94,"Urinary tract, kidneys, gallbladder and liver",Clinical,1
 C12,41,Duration and intervals,Clinical,C65,97,Insurance and applications,Clinical,1
@@ -6306,7 +6306,7 @@ C12,41,Duration and intervals,Clinical,C88,125,"Stoma, surgery and second opinio
 C12,41,Duration and intervals,Clinical,N34,126,Home test app: download and phones,Non-Clinical,1
 C12,41,Duration and intervals,Clinical,C79,128,Azathioprine,Clinical,1
 C12,41,Duration and intervals,Clinical,C86,146,Corticosteroid suppositories,Clinical,1
-C12,41,Duration and intervals,Clinical,C93,147,Haemorrhoids,Clinical,1
+C12,41,Duration and intervals,Clinical,C93,147,Hemorrhoids,Clinical,1
 C17,42,Abdominal pain,Clinical,C46,60,Vitamins and supplements,Clinical,1
 C17,42,Abdominal pain,Clinical,C65,97,Insurance and applications,Clinical,1
 C17,42,Abdominal pain,Clinical,N36,102,QuantOnCal app (calprotectin home test),Non-Clinical,1
@@ -6332,23 +6332,23 @@ C22,43,Injection pens and fluid,Clinical,N34,126,Home test app: download and pho
 C22,43,Injection pens and fluid,Clinical,C82,127,Endoscopy scheduling,Clinical,1
 C22,43,Injection pens and fluid,Clinical,C91,135,Bowel preparation for endoscopy,Clinical,1
 C22,43,Injection pens and fluid,Clinical,C80,139,Attachments and photos,Clinical,1
-C22,43,Injection pens and fluid,Clinical,C93,147,Haemorrhoids,Clinical,1
+C22,43,Injection pens and fluid,Clinical,C93,147,Hemorrhoids,Clinical,1
 N6,44,Planning: date and time reachable,Non-Clinical,C46,60,Vitamins and supplements,Clinical,1
 N6,44,Planning: date and time reachable,Non-Clinical,C70,113,"Perianal complaints (fistula, pain)",Clinical,1
 N6,44,Planning: date and time reachable,Non-Clinical,C83,117,"Dentist, mouth and teeth",Clinical,1
 N6,44,Planning: date and time reachable,Non-Clinical,N35,121,Change of contact details,Non-Clinical,1
 N6,44,Planning: date and time reachable,Non-Clinical,C79,128,Azathioprine,Clinical,1
 N6,44,Planning: date and time reachable,Non-Clinical,C90,131,Rheumatology,Clinical,1
-N6,44,Planning: date and time reachable,Non-Clinical,C93,147,Haemorrhoids,Clinical,1
+N6,44,Planning: date and time reachable,Non-Clinical,C93,147,Hemorrhoids,Clinical,1
 N12,45,Waiting and hoping,Non-Clinical,N35,121,Change of contact details,Non-Clinical,1
-N12,45,Waiting and hoping,Non-Clinical,C93,147,Haemorrhoids,Clinical,1
+N12,45,Waiting and hoping,Non-Clinical,C93,147,Hemorrhoids,Clinical,1
 C37,46,Pentasa/mesalazine,Clinical,C38,47,MRI and CT scans,Clinical,1
 C37,46,Pentasa/mesalazine,Clinical,C30,53,Severe pain,Clinical,1
 C37,46,Pentasa/mesalazine,Clinical,N24,54,Inquiry about results,Non-Clinical,1
 C37,46,Pentasa/mesalazine,Clinical,C42,56,Analgesics,Clinical,1
 C37,46,Pentasa/mesalazine,Clinical,C34,65,"Fever, flu and cold",Clinical,1
 C37,46,Pentasa/mesalazine,Clinical,N27,73,Telephone conversation,Non-Clinical,1
-C37,46,Pentasa/mesalazine,Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,1
+C37,46,Pentasa/mesalazine,Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,1
 C37,46,Pentasa/mesalazine,Clinical,C67,81,Dermatology referral,Clinical,1
 C37,46,Pentasa/mesalazine,Clinical,C52,83,Weight and exercise,Clinical,1
 C37,46,Pentasa/mesalazine,Clinical,N19,86,Questions to discuss,Non-Clinical,1
@@ -6398,11 +6398,11 @@ C28,49,Bowel examination,Clinical,N34,126,Home test app: download and phones,Non
 C28,49,Bowel examination,Clinical,C79,128,Azathioprine,Clinical,1
 C28,49,Bowel examination,Clinical,C92,140,Stelara (ustekinumab),Clinical,1
 C28,49,Bowel examination,Clinical,C86,146,Corticosteroid suppositories,Clinical,1
-C28,49,Bowel examination,Clinical,C93,147,Haemorrhoids,Clinical,1
+C28,49,Bowel examination,Clinical,C93,147,Hemorrhoids,Clinical,1
 C44,51,Endoscopy scheduling,Clinical,C42,56,Analgesics,Clinical,1
 C44,51,Endoscopy scheduling,Clinical,C46,60,Vitamins and supplements,Clinical,1
 C44,51,Endoscopy scheduling,Clinical,N27,73,Telephone conversation,Non-Clinical,1
-C44,51,Endoscopy scheduling,Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,1
+C44,51,Endoscopy scheduling,Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,1
 C44,51,Endoscopy scheduling,Clinical,N19,86,Questions to discuss,Non-Clinical,1
 C44,51,Endoscopy scheduling,Clinical,N30,88,Questionnaires,Non-Clinical,1
 C44,51,Endoscopy scheduling,Clinical,N29,89,Letters sent or received,Non-Clinical,1
@@ -6416,7 +6416,7 @@ C44,51,Endoscopy scheduling,Clinical,C90,131,Rheumatology,Clinical,1
 C44,51,Endoscopy scheduling,Clinical,C66,136,"Ointments, creams and drops",Clinical,1
 C44,51,Endoscopy scheduling,Clinical,C80,139,Attachments and photos,Clinical,1
 C44,51,Endoscopy scheduling,Clinical,C86,146,Corticosteroid suppositories,Clinical,1
-C44,51,Endoscopy scheduling,Clinical,C93,147,Haemorrhoids,Clinical,1
+C44,51,Endoscopy scheduling,Clinical,C93,147,Hemorrhoids,Clinical,1
 C44,51,Endoscopy scheduling,Clinical,N37,150,Things that went wrong (communication),Non-Clinical,1
 C20,52,"Abdominal pain, bloating and nausea",Clinical,C62,78,Thiosix and calcium prescription,Clinical,1
 C20,52,"Abdominal pain, bloating and nausea",Clinical,N29,89,Letters sent or received,Non-Clinical,1
@@ -6443,7 +6443,7 @@ N24,54,Inquiry about results,Non-Clinical,N22,63,Asking a question,Non-Clinical,
 N24,54,Inquiry about results,Non-Clinical,C45,72,Research or screening participation,Clinical,1
 N24,54,Inquiry about results,Non-Clinical,N27,73,Telephone conversation,Non-Clinical,1
 N24,54,Inquiry about results,Non-Clinical,C53,76,Suppositories,Clinical,1
-N24,54,Inquiry about results,Non-Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,1
+N24,54,Inquiry about results,Non-Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,1
 N24,54,Inquiry about results,Non-Clinical,C71,94,"Urinary tract, kidneys, gallbladder and liver",Clinical,1
 N24,54,Inquiry about results,Non-Clinical,C68,96,Contact with gastroenterologist/IBD nurse or GP,Clinical,1
 N24,54,Inquiry about results,Non-Clinical,C65,97,Insurance and applications,Clinical,1
@@ -6485,7 +6485,7 @@ C42,56,Analgesics,Clinical,C81,129,COVID-19 infection and testing,Clinical,1
 C42,56,Analgesics,Clinical,N31,132,Telephone contact to discuss,Non-Clinical,1
 C42,56,Analgesics,Clinical,C91,135,Bowel preparation for endoscopy,Clinical,1
 C42,56,Analgesics,Clinical,C92,140,Stelara (ustekinumab),Clinical,1
-C42,56,Analgesics,Clinical,C93,147,Haemorrhoids,Clinical,1
+C42,56,Analgesics,Clinical,C93,147,Hemorrhoids,Clinical,1
 N20,57,Telephone appointments,Non-Clinical,C53,76,Suppositories,Clinical,1
 N20,57,Telephone appointments,Non-Clinical,C71,94,"Urinary tract, kidneys, gallbladder and liver",Clinical,1
 N20,57,Telephone appointments,Non-Clinical,N36,102,QuantOnCal app (calprotectin home test),Non-Clinical,1
@@ -6530,14 +6530,14 @@ C35,59,Joint pain,Clinical,N35,121,Change of contact details,Non-Clinical,1
 C35,59,Joint pain,Clinical,C82,127,Endoscopy scheduling,Clinical,1
 C35,59,Joint pain,Clinical,N31,132,Telephone contact to discuss,Non-Clinical,1
 C35,59,Joint pain,Clinical,C87,143,Drinking and fluids,Clinical,1
-C35,59,Joint pain,Clinical,C93,147,Haemorrhoids,Clinical,1
+C35,59,Joint pain,Clinical,C93,147,Hemorrhoids,Clinical,1
 C46,60,Vitamins and supplements,Clinical,C57,70,Enemas,Clinical,1
 C46,60,Vitamins and supplements,Clinical,C31,71,Feeling well or unwell,Clinical,1
 C46,60,Vitamins and supplements,Clinical,N27,73,Telephone conversation,Non-Clinical,1
 C46,60,Vitamins and supplements,Clinical,C50,77,Mucus and blood in stool,Clinical,1
 C46,60,Vitamins and supplements,Clinical,C62,78,Thiosix and calcium prescription,Clinical,1
 C46,60,Vitamins and supplements,Clinical,C47,79,Mucus and blood in stool,Clinical,1
-C46,60,Vitamins and supplements,Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,1
+C46,60,Vitamins and supplements,Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,1
 C46,60,Vitamins and supplements,Clinical,C59,84,Heart and lungs,Clinical,1
 C46,60,Vitamins and supplements,Clinical,C51,85,"Throat, cough and ear",Clinical,1
 C46,60,Vitamins and supplements,Clinical,C36,87,Psychologist and social work,Clinical,1
@@ -6555,7 +6555,7 @@ C46,60,Vitamins and supplements,Clinical,C90,131,Rheumatology,Clinical,1
 C46,60,Vitamins and supplements,Clinical,N31,132,Telephone contact to discuss,Non-Clinical,1
 C46,60,Vitamins and supplements,Clinical,C69,145,Back pain,Clinical,1
 C46,60,Vitamins and supplements,Clinical,C86,146,Corticosteroid suppositories,Clinical,1
-C46,60,Vitamins and supplements,Clinical,C93,147,Haemorrhoids,Clinical,1
+C46,60,Vitamins and supplements,Clinical,C93,147,Hemorrhoids,Clinical,1
 C46,60,Vitamins and supplements,Clinical,N38,148,Calprotectin stool sample,Non-Clinical,1
 C46,60,Vitamins and supplements,Clinical,N37,150,Things that went wrong (communication),Non-Clinical,1
 N23,61,Advice,Non-Clinical,N36,102,QuantOnCal app (calprotectin home test),Non-Clinical,1
@@ -6623,7 +6623,7 @@ C34,65,"Fever, flu and cold",Clinical,C84,114,Calprotectin home test results,Cli
 C34,65,"Fever, flu and cold",Clinical,C78,116,Budesonide/mesalazine foam and granules,Clinical,1
 C34,65,"Fever, flu and cold",Clinical,N35,121,Change of contact details,Non-Clinical,1
 C34,65,"Fever, flu and cold",Clinical,C86,146,Corticosteroid suppositories,Clinical,1
-C34,65,"Fever, flu and cold",Clinical,C93,147,Haemorrhoids,Clinical,1
+C34,65,"Fever, flu and cold",Clinical,C93,147,Hemorrhoids,Clinical,1
 C34,65,"Fever, flu and cold",Clinical,N38,148,Calprotectin stool sample,Non-Clinical,1
 C34,65,"Fever, flu and cold",Clinical,N37,150,Things that went wrong (communication),Non-Clinical,1
 C43,67,Inflammation and flares,Clinical,C45,72,Research or screening participation,Clinical,1
@@ -6645,7 +6645,7 @@ C23,68,How it is going,Clinical,C81,129,COVID-19 infection and testing,Clinical,
 C23,68,How it is going,Clinical,N37,150,Things that went wrong (communication),Non-Clinical,1
 C56,69,Colonoscopy,Clinical,C31,71,Feeling well or unwell,Clinical,1
 C56,69,Colonoscopy,Clinical,C32,74,How it is going,Clinical,1
-C56,69,Colonoscopy,Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,1
+C56,69,Colonoscopy,Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,1
 C56,69,Colonoscopy,Clinical,C59,84,Heart and lungs,Clinical,1
 C56,69,Colonoscopy,Clinical,N29,89,Letters sent or received,Non-Clinical,1
 C56,69,Colonoscopy,Clinical,C61,95,Worries and concerns,Clinical,1
@@ -6662,7 +6662,7 @@ C56,69,Colonoscopy,Clinical,C66,136,"Ointments, creams and drops",Clinical,1
 C56,69,Colonoscopy,Clinical,C92,140,Stelara (ustekinumab),Clinical,1
 C56,69,Colonoscopy,Clinical,C69,145,Back pain,Clinical,1
 C56,69,Colonoscopy,Clinical,C86,146,Corticosteroid suppositories,Clinical,1
-C56,69,Colonoscopy,Clinical,C93,147,Haemorrhoids,Clinical,1
+C56,69,Colonoscopy,Clinical,C93,147,Hemorrhoids,Clinical,1
 C56,69,Colonoscopy,Clinical,C60,149,"Red, itchy or swollen spot",Clinical,1
 C57,70,Enemas,Clinical,C45,72,Research or screening participation,Clinical,1
 C57,70,Enemas,Clinical,N27,73,Telephone conversation,Non-Clinical,1
@@ -6677,7 +6677,7 @@ C57,70,Enemas,Clinical,N32,133,Having heard news,Non-Clinical,1
 C57,70,Enemas,Clinical,C92,140,Stelara (ustekinumab),Clinical,1
 C57,70,Enemas,Clinical,C75,142,Stress and psychological burden,Clinical,1
 C57,70,Enemas,Clinical,C69,145,Back pain,Clinical,1
-C57,70,Enemas,Clinical,C93,147,Haemorrhoids,Clinical,1
+C57,70,Enemas,Clinical,C93,147,Hemorrhoids,Clinical,1
 C31,71,Feeling well or unwell,Clinical,N29,89,Letters sent or received,Non-Clinical,1
 C31,71,Feeling well or unwell,Clinical,C65,97,Insurance and applications,Clinical,1
 C31,71,Feeling well or unwell,Clinical,C48,103,Supplements and laxatives,Clinical,1
@@ -6707,7 +6707,7 @@ C45,72,Research or screening participation,Clinical,C60,149,"Red, itchy or swoll
 N27,73,Telephone conversation,Non-Clinical,C53,76,Suppositories,Clinical,1
 N27,73,Telephone conversation,Non-Clinical,C50,77,Mucus and blood in stool,Clinical,1
 N27,73,Telephone conversation,Non-Clinical,C47,79,Mucus and blood in stool,Clinical,1
-N27,73,Telephone conversation,Non-Clinical,C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,1
+N27,73,Telephone conversation,Non-Clinical,C40,80,"Diarrhea, stomach flu and vomiting",Clinical,1
 N27,73,Telephone conversation,Non-Clinical,C67,81,Dermatology referral,Clinical,1
 N27,73,Telephone conversation,Non-Clinical,N30,88,Questionnaires,Non-Clinical,1
 N27,73,Telephone conversation,Non-Clinical,C39,90,"Medication names and doses (acid inhibitors, sulfasalazine, mesalazine)",Clinical,1
@@ -6722,7 +6722,7 @@ N27,73,Telephone conversation,Non-Clinical,C88,125,"Stoma, surgery and second op
 N27,73,Telephone conversation,Non-Clinical,C80,139,Attachments and photos,Clinical,1
 N27,73,Telephone conversation,Non-Clinical,C92,140,Stelara (ustekinumab),Clinical,1
 N27,73,Telephone conversation,Non-Clinical,C69,145,Back pain,Clinical,1
-N27,73,Telephone conversation,Non-Clinical,C93,147,Haemorrhoids,Clinical,1
+N27,73,Telephone conversation,Non-Clinical,C93,147,Hemorrhoids,Clinical,1
 N27,73,Telephone conversation,Non-Clinical,N38,148,Calprotectin stool sample,Non-Clinical,1
 N27,73,Telephone conversation,Non-Clinical,C60,149,"Red, itchy or swollen spot",Clinical,1
 C32,74,How it is going,Clinical,N29,89,Letters sent or received,Non-Clinical,1
@@ -6732,7 +6732,7 @@ C32,74,How it is going,Clinical,C84,114,Calprotectin home test results,Clinical,
 C32,74,How it is going,Clinical,C85,120,Vedolizumab infusions,Clinical,1
 C32,74,How it is going,Clinical,N32,133,Having heard news,Non-Clinical,1
 C32,74,How it is going,Clinical,C92,140,Stelara (ustekinumab),Clinical,1
-C32,74,How it is going,Clinical,C93,147,Haemorrhoids,Clinical,1
+C32,74,How it is going,Clinical,C93,147,Hemorrhoids,Clinical,1
 C53,76,Suppositories,Clinical,C62,78,Thiosix and calcium prescription,Clinical,1
 C53,76,Suppositories,Clinical,C67,81,Dermatology referral,Clinical,1
 C53,76,Suppositories,Clinical,C59,84,Heart and lungs,Clinical,1
@@ -6798,19 +6798,19 @@ C47,79,Mucus and blood in stool,Clinical,N35,121,Change of contact details,Non-C
 C47,79,Mucus and blood in stool,Clinical,N28,137,Follow-up (check-up) appointments,Non-Clinical,1
 C47,79,Mucus and blood in stool,Clinical,C87,143,Drinking and fluids,Clinical,1
 C47,79,Mucus and blood in stool,Clinical,N38,148,Calprotectin stool sample,Non-Clinical,1
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,C67,81,Dermatology referral,Clinical,1
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,N29,89,Letters sent or received,Non-Clinical,1
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,C72,99,Budesonide tapering,Clinical,1
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,N36,102,QuantOnCal app (calprotectin home test),Non-Clinical,1
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,C48,103,Supplements and laxatives,Clinical,1
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,C41,104,Hospital admission and emergency care,Clinical,1
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,C84,114,Calprotectin home test results,Clinical,1
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,C78,116,Budesonide/mesalazine foam and granules,Clinical,1
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,C85,120,Vedolizumab infusions,Clinical,1
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,C88,125,"Stoma, surgery and second opinion",Clinical,1
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,C81,129,COVID-19 infection and testing,Clinical,1
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,C90,131,Rheumatology,Clinical,1
-C40,80,"Diarrhoea, stomach flu and vomiting",Clinical,C80,139,Attachments and photos,Clinical,1
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,C67,81,Dermatology referral,Clinical,1
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,N29,89,Letters sent or received,Non-Clinical,1
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,C72,99,Budesonide tapering,Clinical,1
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,N36,102,QuantOnCal app (calprotectin home test),Non-Clinical,1
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,C48,103,Supplements and laxatives,Clinical,1
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,C41,104,Hospital admission and emergency care,Clinical,1
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,C84,114,Calprotectin home test results,Clinical,1
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,C78,116,Budesonide/mesalazine foam and granules,Clinical,1
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,C85,120,Vedolizumab infusions,Clinical,1
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,C88,125,"Stoma, surgery and second opinion",Clinical,1
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,C81,129,COVID-19 infection and testing,Clinical,1
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,C90,131,Rheumatology,Clinical,1
+C40,80,"Diarrhea, stomach flu and vomiting",Clinical,C80,139,Attachments and photos,Clinical,1
 C67,81,Dermatology referral,Clinical,C52,83,Weight and exercise,Clinical,1
 C67,81,Dermatology referral,Clinical,C59,84,Heart and lungs,Clinical,1
 C67,81,Dermatology referral,Clinical,C61,95,Worries and concerns,Clinical,1
@@ -6825,7 +6825,7 @@ C67,81,Dermatology referral,Clinical,N32,133,Having heard news,Non-Clinical,1
 C67,81,Dermatology referral,Clinical,C92,140,Stelara (ustekinumab),Clinical,1
 C67,81,Dermatology referral,Clinical,C75,142,Stress and psychological burden,Clinical,1
 C67,81,Dermatology referral,Clinical,C87,143,Drinking and fluids,Clinical,1
-C67,81,Dermatology referral,Clinical,C93,147,Haemorrhoids,Clinical,1
+C67,81,Dermatology referral,Clinical,C93,147,Hemorrhoids,Clinical,1
 C52,83,Weight and exercise,Clinical,N29,89,Letters sent or received,Non-Clinical,1
 C52,83,Weight and exercise,Clinical,C68,96,Contact with gastroenterologist/IBD nurse or GP,Clinical,1
 C52,83,Weight and exercise,Clinical,C48,103,Supplements and laxatives,Clinical,1
@@ -6858,7 +6858,7 @@ C51,85,"Throat, cough and ear",Clinical,N26,110,Appointment invitations and conf
 C51,85,"Throat, cough and ear",Clinical,C78,116,Budesonide/mesalazine foam and granules,Clinical,1
 C51,85,"Throat, cough and ear",Clinical,N34,126,Home test app: download and phones,Non-Clinical,1
 C51,85,"Throat, cough and ear",Clinical,C86,146,Corticosteroid suppositories,Clinical,1
-C51,85,"Throat, cough and ear",Clinical,C93,147,Haemorrhoids,Clinical,1
+C51,85,"Throat, cough and ear",Clinical,C93,147,Hemorrhoids,Clinical,1
 C51,85,"Throat, cough and ear",Clinical,N37,150,Things that went wrong (communication),Non-Clinical,1
 N19,86,Questions to discuss,Non-Clinical,C71,94,"Urinary tract, kidneys, gallbladder and liver",Clinical,1
 N19,86,Questions to discuss,Non-Clinical,N36,102,QuantOnCal app (calprotectin home test),Non-Clinical,1
@@ -6974,7 +6974,7 @@ C68,96,Contact with gastroenterologist/IBD nurse or GP,Clinical,C80,139,Attachme
 C68,96,Contact with gastroenterologist/IBD nurse or GP,Clinical,C92,140,Stelara (ustekinumab),Clinical,1
 C68,96,Contact with gastroenterologist/IBD nurse or GP,Clinical,C75,142,Stress and psychological burden,Clinical,1
 C68,96,Contact with gastroenterologist/IBD nurse or GP,Clinical,C86,146,Corticosteroid suppositories,Clinical,1
-C68,96,Contact with gastroenterologist/IBD nurse or GP,Clinical,C93,147,Haemorrhoids,Clinical,1
+C68,96,Contact with gastroenterologist/IBD nurse or GP,Clinical,C93,147,Hemorrhoids,Clinical,1
 C68,96,Contact with gastroenterologist/IBD nurse or GP,Clinical,N38,148,Calprotectin stool sample,Non-Clinical,1
 C65,97,Insurance and applications,Clinical,C58,100,"Toilet, mucus and blood",Clinical,1
 C65,97,Insurance and applications,Clinical,C63,105,"Headache, dizziness and nausea",Clinical,1
@@ -7024,7 +7024,7 @@ C48,103,Supplements and laxatives,Clinical,C91,135,Bowel preparation for endosco
 C48,103,Supplements and laxatives,Clinical,C66,136,"Ointments, creams and drops",Clinical,1
 C48,103,Supplements and laxatives,Clinical,C80,139,Attachments and photos,Clinical,1
 C48,103,Supplements and laxatives,Clinical,C86,146,Corticosteroid suppositories,Clinical,1
-C48,103,Supplements and laxatives,Clinical,C93,147,Haemorrhoids,Clinical,1
+C48,103,Supplements and laxatives,Clinical,C93,147,Hemorrhoids,Clinical,1
 C48,103,Supplements and laxatives,Clinical,N38,148,Calprotectin stool sample,Non-Clinical,1
 C48,103,Supplements and laxatives,Clinical,C60,149,"Red, itchy or swollen spot",Clinical,1
 C41,104,Hospital admission and emergency care,Clinical,C74,109,Drug levels (trough levels),Clinical,1
@@ -7059,7 +7059,7 @@ C73,108,Eye problems,Clinical,C70,113,"Perianal complaints (fistula, pain)",Clin
 C73,108,Eye problems,Clinical,C89,119,Ustekinumab (English),Clinical,1
 C73,108,Eye problems,Clinical,N28,137,Follow-up (check-up) appointments,Non-Clinical,1
 C73,108,Eye problems,Clinical,C86,146,Corticosteroid suppositories,Clinical,1
-C73,108,Eye problems,Clinical,C93,147,Haemorrhoids,Clinical,1
+C73,108,Eye problems,Clinical,C93,147,Hemorrhoids,Clinical,1
 C73,108,Eye problems,Clinical,N38,148,Calprotectin stool sample,Non-Clinical,1
 C74,109,Drug levels (trough levels),Clinical,C64,112,Cramps,Clinical,1
 C74,109,Drug levels (trough levels),Clinical,C70,113,"Perianal complaints (fistula, pain)",Clinical,1
@@ -7109,7 +7109,7 @@ C77,115,Ulcerative colitis symptoms,Clinical,C79,128,Azathioprine,Clinical,1
 C77,115,Ulcerative colitis symptoms,Clinical,C90,131,Rheumatology,Clinical,1
 C77,115,Ulcerative colitis symptoms,Clinical,N31,132,Telephone contact to discuss,Non-Clinical,1
 C77,115,Ulcerative colitis symptoms,Clinical,C69,145,Back pain,Clinical,1
-C77,115,Ulcerative colitis symptoms,Clinical,C93,147,Haemorrhoids,Clinical,1
+C77,115,Ulcerative colitis symptoms,Clinical,C93,147,Hemorrhoids,Clinical,1
 C78,116,Budesonide/mesalazine foam and granules,Clinical,C79,128,Azathioprine,Clinical,1
 C78,116,Budesonide/mesalazine foam and granules,Clinical,C81,129,COVID-19 infection and testing,Clinical,1
 C78,116,Budesonide/mesalazine foam and granules,Clinical,N31,132,Telephone contact to discuss,Non-Clinical,1
@@ -7138,7 +7138,7 @@ C89,119,Ustekinumab (English),Clinical,N38,148,Calprotectin stool sample,Non-Cli
 C89,119,Ustekinumab (English),Clinical,N37,150,Things that went wrong (communication),Non-Clinical,1
 C85,120,Vedolizumab infusions,Clinical,C90,131,Rheumatology,Clinical,1
 C85,120,Vedolizumab infusions,Clinical,N32,133,Having heard news,Non-Clinical,1
-C85,120,Vedolizumab infusions,Clinical,C93,147,Haemorrhoids,Clinical,1
+C85,120,Vedolizumab infusions,Clinical,C93,147,Hemorrhoids,Clinical,1
 C85,120,Vedolizumab infusions,Clinical,N38,148,Calprotectin stool sample,Non-Clinical,1
 C85,120,Vedolizumab infusions,Clinical,C60,149,"Red, itchy or swollen spot",Clinical,1
 N35,121,Change of contact details,Non-Clinical,C82,127,Endoscopy scheduling,Clinical,1
@@ -7150,7 +7150,7 @@ C55,124,"Injections (Hyrimoz, Simponi, MTX)",Clinical,C80,139,Attachments and ph
 C55,124,"Injections (Hyrimoz, Simponi, MTX)",Clinical,C75,142,Stress and psychological burden,Clinical,1
 C55,124,"Injections (Hyrimoz, Simponi, MTX)",Clinical,C87,143,Drinking and fluids,Clinical,1
 C55,124,"Injections (Hyrimoz, Simponi, MTX)",Clinical,C86,146,Corticosteroid suppositories,Clinical,1
-C55,124,"Injections (Hyrimoz, Simponi, MTX)",Clinical,C93,147,Haemorrhoids,Clinical,1
+C55,124,"Injections (Hyrimoz, Simponi, MTX)",Clinical,C93,147,Hemorrhoids,Clinical,1
 C55,124,"Injections (Hyrimoz, Simponi, MTX)",Clinical,N38,148,Calprotectin stool sample,Non-Clinical,1
 C88,125,"Stoma, surgery and second opinion",Clinical,N31,132,Telephone contact to discuss,Non-Clinical,1
 C88,125,"Stoma, surgery and second opinion",Clinical,N16,134,Things that happened / were (not) solved,Non-Clinical,1
@@ -7195,7 +7195,7 @@ C66,136,"Ointments, creams and drops",Clinical,N38,148,Calprotectin stool sample
 N28,137,Follow-up (check-up) appointments,Non-Clinical,C92,140,Stelara (ustekinumab),Clinical,1
 N28,137,Follow-up (check-up) appointments,Non-Clinical,C75,142,Stress and psychological burden,Clinical,1
 N28,137,Follow-up (check-up) appointments,Non-Clinical,C87,143,Drinking and fluids,Clinical,1
-N28,137,Follow-up (check-up) appointments,Non-Clinical,C93,147,Haemorrhoids,Clinical,1
+N28,137,Follow-up (check-up) appointments,Non-Clinical,C93,147,Hemorrhoids,Clinical,1
 N28,137,Follow-up (check-up) appointments,Non-Clinical,N38,148,Calprotectin stool sample,Non-Clinical,1
 N28,137,Follow-up (check-up) appointments,Non-Clinical,N37,150,Things that went wrong (communication),Non-Clinical,1
 C80,139,Attachments and photos,Clinical,C92,140,Stelara (ustekinumab),Clinical,1
@@ -7208,6 +7208,6 @@ C75,142,Stress and psychological burden,Clinical,C60,149,"Red, itchy or swollen 
 C75,142,Stress and psychological burden,Clinical,N37,150,Things that went wrong (communication),Non-Clinical,1
 C87,143,Drinking and fluids,Clinical,N38,148,Calprotectin stool sample,Non-Clinical,1
 C87,143,Drinking and fluids,Clinical,N37,150,Things that went wrong (communication),Non-Clinical,1
-C86,146,Corticosteroid suppositories,Clinical,C93,147,Haemorrhoids,Clinical,1
-C93,147,Haemorrhoids,Clinical,N38,148,Calprotectin stool sample,Non-Clinical,1
+C86,146,Corticosteroid suppositories,Clinical,C93,147,Hemorrhoids,Clinical,1
+C93,147,Hemorrhoids,Clinical,N38,148,Calprotectin stool sample,Non-Clinical,1
 C60,149,"Red, itchy or swollen spot",Clinical,N37,150,Things that went wrong (communication),Non-Clinical,1

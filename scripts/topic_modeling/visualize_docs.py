@@ -4,7 +4,7 @@ DataMapPlot of the sentences, before and after hierarchical topic merging.
 
 Both maps use the SAME 2D UMAP layout (computed once from the sentence
 embeddings and cached), so every sentence sits at the same position in both
-plots and only the topic colours and labels differ.
+plots and only the topic colors and labels differ.
 
   before : model after outlier reduction, without merging
            (postprocess_topics.py --results-dir results/robbert --suffix _reduced)
@@ -40,7 +40,7 @@ def parse_args():
     p.add_argument("--input-data", default="data/clustering/sentences_for_topic_modeling.csv")
     p.add_argument("--duplicate-map", default=None,
                    help="No-text alternative to --input-data: CSV with sentence_id, is_duplicate, "
-                        "first_sentence_id (id-only duplicate map). Points are then matched by id.")
+                        "first_sentence_id (export_duplicate_map.py). Points are then matched by id.")
     p.add_argument("--input-embeddings",
                    default="embeddings/topic_modeling/{model_name}_sentences_for_topic_modeling.npy")
     p.add_argument("--umap-cache", default="embeddings/topic_modeling/{model_name}_umap_2d_unique.npy",

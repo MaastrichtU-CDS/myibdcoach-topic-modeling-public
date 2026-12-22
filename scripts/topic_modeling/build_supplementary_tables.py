@@ -12,7 +12,9 @@ Build the Supplementary Tables S1-S6 workbook from the result files.
   S3a/S3b/S3c  topics of RobBERT (151, the main analysis) / merged RobBERT (80) / Qwen3 with
                labels and top words (results/<model>/*_final_topic_info_labeled.csv; merged:
                results/robbert_merged/, the merge of the model after outlier
-               reassignment)
+               reassignment); Code = the codes C1.., N1.. of the topic ranking
+               (results/<model>/message_analysis/topic_ranking.csv), rows in that order, the
+               greeting and signature topics last
   S4a/S4b      workflow scenarios: share of exclusively Non-Clinical messages and validation
                (results/*/message_analysis/workflow_sensitivity.csv,
                 results/validation/validation_metrics_scenarios.csv)
@@ -48,11 +50,29 @@ def top_words(rep, n=10):
     return ", ".join(str(w) for w in words[:n])
 
 
+G_CODE = "not included in visualization/co-occurrence counts"
+
+
+def topic_codes(path):
+    """Codes C1.., N1.. of the topic ranking (message_analysis.py, next to the labeled topic
+    file) and the sort key that keeps the ranking order; greeting and signature topics (G) get
+    G_CODE instead of a code and come last, by size."""
+    import os
+    rank = pd.read_csv(os.path.join(os.path.dirname(path), "message_analysis", "topic_ranking.csv"))
+    group = rank["Code"].str[0].map({"C": 0, "N": 1, "G": 2})
+    rank = rank.assign(_order=group * 10000 + rank["Code"].str[1:].astype(int),
+                       Code=rank["Code"].where(group < 2, G_CODE))
+    return rank.set_index("Topic")[["Code", "_order"]]
+
+
 def topics_sheet(path, merged=False):
     d = pd.read_csv(path)
-    d = d[d["Topic"] != -1].sort_values("Count", ascending=False)
-    out = pd.DataFrame({"Topic": d["Topic"], "Interpretation_Label": d["Interpretation_Label"],
-                        "Label": d["Label"]})
+    d = d[d["Topic"] != -1].join(topic_codes(path), on="Topic", validate="one_to_one")
+    if d["Code"].isna().any():
+        raise ValueError(f"Topics without a code in the ranking: {d.loc[d['Code'].isna(), 'Topic'].tolist()}")
+    d = d.sort_values("_order")
+    out = pd.DataFrame({"Code": d["Code"], "Topic": d["Topic"],
+                        "Interpretation_Label": d["Interpretation_Label"], "Label": d["Label"]})
     if "Greeting_or_Signature" in d.columns:  # left out of the labeled topics in the data maps
         out["Greeting_or_Signature"] = d["Greeting_or_Signature"].fillna("no")
     if merged:

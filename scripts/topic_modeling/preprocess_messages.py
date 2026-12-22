@@ -2,12 +2,12 @@
 Preprocess (anonymized) patient-provider messages for topic modeling:
 cleaning, indexing and splitting patient messages into sentences.
 
-Works with:
-- the raw dataset (non-standard columns, not anonymized, all message directions)
-- the already standardized / anonymized / patient-only dataset
+Input: de-identified messages with the columns provider_name, user_guid, date_time,
+direction and message_anonymized (or message). De-identification is done beforehand and is
+not part of this script; an existing message_id column is kept.
 
-Steps: standardize columns -> (optional) anonymize -> clean -> index
-       -> select patient messages -> split into sentences -> mark duplicates
+Steps: clean -> index (if no message_id) -> select patient messages
+       -> split into sentences -> mark duplicates
 """
 
 import argparse

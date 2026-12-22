@@ -4,8 +4,8 @@ Code and aggregate results for the paper on topic modeling of patient-to-clinici
 in the MyIBDcoach telemonitoring platform for inflammatory bowel disease (IBD). Patient
 messages were split into sentences, embedded with two embedding models (RobBERT-2022 and
 Qwen3-Embedding-8B) and clustered with BERTopic. Each topic was labelled *Clinical* or
-*Non-Clinical*, and these labels were validated against sentences and messages annotated by
-clinicians.
+*Non-Clinical*, and these labels were validated against sentences annotated by two
+non-clinician investigators and messages annotated by clinicians.
 
 > **Privacy.** The messages, sentences and sentence embeddings are confidential patient data.
 > They are **not** in this repository and must never be committed. Read
@@ -17,7 +17,6 @@ clinicians.
 
 | | |
 |---|---|
-| `00_Anonymization.ipynb` | De-identification of the raw message export (Deduce + custom rules). Run once, in the secure environment. |
 | `01_Topic_Modeling.ipynb` | Results viewer: shows all results of the paper from `results/`, in the order of the paper. Needs no data. |
 | `scripts/run_pipeline.sh` | Runs the analyses, stage by stage (see [Reproducing the results](#reproducing-the-results)). |
 | `scripts/topic_modeling/` | The analysis scripts (each has a docstring with inputs, outputs and usage). |
@@ -35,7 +34,6 @@ python3.11 -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
 python -c "import nltk; nltk.download('punkt_tab')"
-pip install deduce          # only for 00_Anonymization.ipynb
 ```
 
 The pinned `torch` and `nvidia-*` packages are the CUDA 12 builds. Only the embedding step
@@ -60,7 +58,7 @@ secure environment into the same paths.
 | `embeddings/topic_modeling/robbert_sentences_for_topic_modeling.npy`, `qwen3_…npy` | Sentence embeddings (one row per unique sentence) | `seeds`, `figures`, `gridsearch`, `refit` |
 | `embeddings/topic_modeling/robbert_umap_2d_unique.npy` | Cached 2D layout of the data maps. Without it the layout is recomputed and will look slightly different. | `figures` |
 | `data/clustering/sentences_for_topic_modeling.csv` (+ `_tokens.pkl`), `cleaned_patient_messages_for_topic_modeling.csv` | Sentences and messages **with text**: output of `prepare` | `gridsearch`, `refit` |
-| `data/processed/anonymized_messages_<date>.csv` | De-identified messages, output of `00_Anonymization.ipynb` | `prepare` |
+| `data/processed/anonymized_messages_<date>.csv` | De-identified messages, the starting point of the pipeline (columns `provider_name`, `user_guid`, `date_time`, `direction` and `message_anonymized` or `message`; an existing `message_id` is kept). The de-identification itself is not part of this repository yet. | `prepare` |
 
 Everything in `data/annotations/` holds ids and labels only, with one exception:
 `message_sample_for_second_annotator_yfc_no_text.xlsx` **does** contain message text despite

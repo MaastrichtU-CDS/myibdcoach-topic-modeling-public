@@ -38,7 +38,7 @@ C36,87,Clinical,False,Psychologist and social work,225,0.45,209
 C37,46,Clinical,False,Pentasa/mesalazine,220,0.44,202
 C38,47,Clinical,False,MRI and CT scans,216,0.44,184
 C39,90,Clinical,False,"Medication names and doses (acid inhibitors, sulfasalazine, mesalazine)",213,0.43,178
-C40,80,Clinical,False,"Diarrhoea, stomach flu and vomiting",205,0.41,180
+C40,80,Clinical,False,"Diarrhea, stomach flu and vomiting",205,0.41,180
 C41,104,Clinical,False,Hospital admission and emergency care,200,0.4,196
 C42,56,Clinical,False,Analgesics,198,0.4,178
 C43,67,Clinical,False,Inflammation and flares,198,0.4,188
@@ -91,7 +91,7 @@ C89,119,Clinical,False,Ustekinumab (English),71,0.14,65
 C90,131,Clinical,False,Rheumatology,67,0.14,59
 C91,135,Clinical,False,Bowel preparation for endoscopy,66,0.13,56
 C92,140,Clinical,False,Stelara (ustekinumab),61,0.12,55
-C93,147,Clinical,False,Haemorrhoids,52,0.11,46
+C93,147,Clinical,False,Hemorrhoids,52,0.11,46
 N1,0,Non-Clinical,False,Blood test procedures and results,1864,3.77,1625
 N2,1,Non-Clinical,False,Submitting stool samples and blood tests,1483,3.0,1357
 N3,3,Non-Clinical,False,Mail sent or received,1028,2.08,951

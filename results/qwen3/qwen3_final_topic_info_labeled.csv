@@ -97,7 +97,7 @@ Topic,Count,Frequency (%),Count_unique,Messages,Name,Representation,Interpretati
 52,181,0.37,161,180,52_purinethol_nieuw_recept_herhaalrecept,"['purinethol', 'nieuw', 'recept', 'herhaalrecept', 'allopurinol', 'aanvragen', 'puri', 'bestellen', 'nethol', 'apotheek']",Purinethol prescription,Clinical,no
 89,179,0.36,175,175,89_hopelijk_hoop_hopen_vanzelf,"['hopelijk', 'hoop', 'hopen', 'vanzelf', 'gehoopt', 'snel', 'verwacht', 'blijft', 'gaat', 'beter']",Hoping for improvement,Clinical,no
 160,178,0.36,175,163,160_nacht_overdag_avond_loop,"['nacht', 'overdag', 'avond', 'loop', 'ochtend', 'snachts', 'slaap', 'doorslapen', 'wakker', 'last']",Night-time symptoms and sleep,Clinical,no
-153,178,0.36,174,168,153_darmen_last_diarree_darmklachten,"['darmen', 'last', 'diarree', 'darmklachten', 'diaree', 'krampen', 'laatste', 'buikgriep', 'darm', 'toegenomen']",Bowel complaints and diarrhoea,Clinical,no
+153,178,0.36,174,168,153_darmen_last_diarree_darmklachten,"['darmen', 'last', 'diarree', 'darmklachten', 'diaree', 'krampen', 'laatste', 'buikgriep', 'darm', 'toegenomen']",Bowel complaints and diarrhea,Clinical,no
 161,178,0.36,170,170,161_medicatie_medicijnen_gestopt_medicijn,"['medicatie', 'medicijnen', 'gestopt', 'medicijn', 'slik', 'gebruik', 'beter', 'genomen', 'jaar', 'leven']",Stopping medication,Clinical,no
 55,176,0.36,170,146,55_adres_verhuisd_mailadres_verhuizing,"['adres', 'verhuisd', 'mailadres', 'verhuizing', 'woon', 'gewijzigd', 'afrika', 'zuid', 'have', 'the']",Change of address,Non-Clinical,no
 167,173,0.35,59,173,167_mvg_mvrgr_bvd_geb,"['mvg', 'mvrgr', 'bvd', 'geb', 'mvgr', 'vrgr', 'namens', 'omgaand', 'geboren', 'nieren']",Sign-off abbreviations and date of birth,Non-Clinical,yes
@@ -136,7 +136,7 @@ Topic,Count,Frequency (%),Count_unique,Messages,Name,Representation,Interpretati
 171,128,0.26,124,128,171_poli_vorige_gisteren_langs,"['poli', 'vorige', 'gisteren', 'langs', 'geboren', 'vanmorgen', 'polibezoek', 'bezoek', 'bekeken', 'gespoten']",Recent outpatient visit,Clinical,no
 119,128,0.26,127,99,119_urine_blaasontsteking_kweek_gecontroleerd,"['urine', 'blaasontsteking', 'kweek', 'gecontroleerd', 'nier', 'blaas', 'gevonden', 'urinekweek', 'bloedcellen', 'lever']",Urine and bladder infection,Clinical,no
 168,126,0.25,119,123,168_bericht_berichtje_gaarne_aanvulling,"['bericht', 'berichtje', 'gaarne', 'aanvulling', 'ter', 'reminder', 'omgaand', 'verwijs', 'hieronder', 'tekst']",Message reminders and follow-ups,Non-Clinical,no
-136,123,0.25,120,105,136_anus_abces_aambeien_fistel,"['anus', 'abces', 'aambeien', 'fistel', 'bil', 'pijn', 'plek', 'gevoel', 'pijnlijk', 'verdikking']","Perianal abscess, fistula and haemorrhoids",Clinical,no
+136,123,0.25,120,105,136_anus_abces_aambeien_fistel,"['anus', 'abces', 'aambeien', 'fistel', 'bil', 'pijn', 'plek', 'gevoel', 'pijnlijk', 'verdikking']","Perianal abscess, fistula and hemorrhoids",Clinical,no
 106,123,0.25,96,123,106_bericht_bedankt_dankjewel_dank,"['bericht', 'bedankt', 'dankjewel', 'dank', 'berichtje', 'nieuws', 'mededeling', 'okay', 'mail', 'doorgeven']",Thanks for message,Non-Clinical,yes
 144,122,0.25,113,118,144_ophalen_apotheek_afhalen_halen,"['ophalen', 'apotheek', 'afhalen', 'halen', 'haal', 'opgehaald', 'ziekenhuis', 'medicijnen', 'picoprep', 'poli']",Collecting medication,Clinical,no
 79,121,0.24,115,120,79_fijne_feestdagen_wensen_wens,"['fijne', 'feestdagen', 'wensen', 'wens', 'gezond', 'gewenst', 'allereerst', 'prettige', 'alvast', 'beste']",Holiday wishes,Non-Clinical,yes

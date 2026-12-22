@@ -138,7 +138,7 @@ C6,6,Calprotectin home test results,Clinical,C2,12,Abdominal pain,Clinical,37
 C5,7,"IBD (Crohn's disease, ulcerative colitis)",Clinical,C12,43,"Mucus, blood and abdominal pain",Clinical,37
 C9,8,Prednisone,Clinical,C3,11,Medication use and side effects,Clinical,37
 C9,8,Prednisone,Clinical,C2,12,Abdominal pain,Clinical,37
-C2,12,Abdominal pain,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,37
+C2,12,Abdominal pain,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,37
 N4,18,Asking about options or alternatives,Non-Clinical,C8,23,"Duration (months, years)",Clinical,37
 C8,23,"Duration (months, years)",Clinical,C11,63,Feeling unwell,Clinical,37
 C10,44,Stool consistency,Clinical,C37,60,Blood in stool,Clinical,37
@@ -201,7 +201,7 @@ N4,18,Asking about options or alternatives,Non-Clinical,C18,64,Cold symptoms,Cli
 C21,29,Fatigue and sleep,Clinical,C18,64,Cold symptoms,Clinical,32
 C28,35,"Eating, drinking and tube feeding",Clinical,C54,158,"Nausea, vomiting and appetite",Clinical,32
 C12,43,"Mucus, blood and abdominal pain",Clinical,C33,62,Worries and concerns,Clinical,32
-C12,43,"Mucus, blood and abdominal pain",Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,32
+C12,43,"Mucus, blood and abdominal pain",Clinical,C50,153,Bowel complaints and diarrhea,Clinical,32
 C19,45,Improvement / how it is going,Clinical,C11,63,Feeling unwell,Clinical,32
 C16,50,Pharmacy and prescriptions,Clinical,C62,107,"Repeat prescription (Pentasa, azathioprine, mesalazine)",Clinical,32
 C47,59,Fever,Clinical,C18,64,Cold symptoms,Clinical,32
@@ -388,7 +388,7 @@ C21,29,Fatigue and sleep,Clinical,N17,65,Things that went wrong,Non-Clinical,24
 C28,35,"Eating, drinking and tube feeding",Clinical,C20,37,Enemas and laxatives,Clinical,24
 N16,41,What can be done about this,Non-Clinical,C18,64,Cold symptoms,Clinical,24
 C12,43,"Mucus, blood and abdominal pain",Clinical,C70,114,Stool frequency,Clinical,24
-C10,44,Stool consistency,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,24
+C10,44,Stool consistency,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,24
 C11,63,Feeling unwell,Clinical,C55,154,Bowel complaints and their cause,Clinical,24
 C18,64,Cold symptoms,Clinical,C54,158,"Nausea, vomiting and appetite",Clinical,24
 C45,90,Joint pain,Clinical,C34,92,Pain (general),Clinical,24
@@ -583,7 +583,7 @@ C28,35,"Eating, drinking and tube feeding",Clinical,C12,43,"Mucus, blood and abd
 C28,35,"Eating, drinking and tube feeding",Clinical,C35,163,"Unclear (started, sample pot, hard pieces)",Clinical,20
 N11,42,"Acknowledgement (fine, agreed)",Non-Clinical,N10,57,"Planning (next days, weekend)",Non-Clinical,20
 C12,43,"Mucus, blood and abdominal pain",Clinical,C60,111,Inflammation and flares,Clinical,20
-C19,45,Improvement / how it is going,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,20
+C19,45,Improvement / how it is going,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,20
 C19,45,Improvement / how it is going,Clinical,C51,160,Night-time symptoms and sleep,Clinical,20
 C18,64,Cold symptoms,Clinical,C77,93,COVID-19 infection and testing,Clinical,20
 N17,65,Things that went wrong,Non-Clinical,N28,76,Things that went wrong / misunderstandings,Non-Clinical,20
@@ -591,7 +591,7 @@ C29,88,Ordering prescriptions,Clinical,C53,97,Pentasa/mesalazine,Clinical,20
 N1,0,Outpatient/telephone appointments,Non-Clinical,C21,29,Fatigue and sleep,Clinical,19
 N1,0,Outpatient/telephone appointments,Non-Clinical,C32,39,Rectal blood loss and mucus,Clinical,19
 N1,0,Outpatient/telephone appointments,Non-Clinical,C57,151,"Inflammation (bowel, bladder, teeth)",Clinical,19
-N1,0,Outpatient/telephone appointments,Non-Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,19
+N1,0,Outpatient/telephone appointments,Non-Clinical,C50,153,Bowel complaints and diarrhea,Clinical,19
 C1,1,Referrals to specialists,Clinical,C25,25,Vaccinations,Clinical,19
 C1,1,Referrals to specialists,Clinical,N18,85,Agreeing to a proposal or participation,Non-Clinical,19
 N2,2,Inquiry about results (incl. drug levels),Non-Clinical,N6,10,Sending documents,Non-Clinical,19
@@ -700,7 +700,7 @@ C23,28,Repeat prescriptions (incl. Questran),Clinical,C29,88,Ordering prescripti
 C21,29,Fatigue and sleep,Clinical,C19,45,Improvement / how it is going,Clinical,18
 C21,29,Fatigue and sleep,Clinical,C34,92,Pain (general),Clinical,18
 C21,29,Fatigue and sleep,Clinical,C51,160,Night-time symptoms and sleep,Clinical,18
-C22,32,Toilet frequency and urgency,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,18
+C22,32,Toilet frequency and urgency,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,18
 C20,37,Enemas and laxatives,Clinical,C32,39,Rectal blood loss and mucus,Clinical,18
 N29,38,Advice,Non-Clinical,C37,60,Blood in stool,Clinical,18
 N29,38,Advice,Non-Clinical,C54,158,"Nausea, vomiting and appetite",Clinical,18
@@ -761,7 +761,7 @@ N4,18,Asking about options or alternatives,Non-Clinical,N23,34,Inquiry about sto
 N4,18,Asking about options or alternatives,Non-Clinical,C44,53,Analgesics,Clinical,17
 N4,18,Asking about options or alternatives,Non-Clinical,C27,73,"Medication supply (tablets, suppositories)",Clinical,17
 N4,18,Asking about options or alternatives,Non-Clinical,N39,105,Appointments scheduled/confirmed,Non-Clinical,17
-N4,18,Asking about options or alternatives,Non-Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,17
+N4,18,Asking about options or alternatives,Non-Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,17
 N9,20,Telephone contact,Non-Clinical,N10,57,"Planning (next days, weekend)",Non-Clinical,17
 N9,20,Telephone contact,Non-Clinical,C18,64,Cold symptoms,Clinical,17
 N9,20,Telephone contact,Non-Clinical,N40,83,Telephone reachability (times of day),Non-Clinical,17
@@ -776,14 +776,14 @@ C13,27,Biologicals (infusions),Clinical,C10,44,Stool consistency,Clinical,17
 C22,32,Toilet frequency and urgency,Clinical,C18,64,Cold symptoms,Clinical,17
 C22,32,Toilet frequency and urgency,Clinical,C41,110,"Work, school and sick leave",Clinical,17
 C22,32,Toilet frequency and urgency,Clinical,C35,163,"Unclear (started, sample pot, hard pieces)",Clinical,17
-C20,37,Enemas and laxatives,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,17
+C20,37,Enemas and laxatives,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,17
 N29,38,Advice,Non-Clinical,C41,110,"Work, school and sick leave",Clinical,17
-N29,38,Advice,Non-Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,17
+N29,38,Advice,Non-Clinical,C50,153,Bowel complaints and diarrhea,Clinical,17
 C32,39,Rectal blood loss and mucus,Clinical,C51,160,Night-time symptoms and sleep,Clinical,17
 C12,43,"Mucus, blood and abdominal pain",Clinical,C47,59,Fever,Clinical,17
 C10,44,Stool consistency,Clinical,C80,104,Weight change,Clinical,17
 C10,44,Stool consistency,Clinical,C64,108,Symptoms and feeling well/unwell,Clinical,17
-C10,44,Stool consistency,Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,17
+C10,44,Stool consistency,Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,17
 C10,44,Stool consistency,Clinical,C55,154,Bowel complaints and their cause,Clinical,17
 C19,45,Improvement / how it is going,Clinical,C33,62,Worries and concerns,Clinical,17
 C19,45,Improvement / how it is going,Clinical,C52,161,Stopping medication,Clinical,17
@@ -824,7 +824,7 @@ C6,6,Calprotectin home test results,Clinical,N24,36,Delivering stool samples,Non
 C6,6,Calprotectin home test results,Clinical,C40,82,Budesonide/purinethol start and stop,Clinical,16
 C5,7,"IBD (Crohn's disease, ulcerative colitis)",Clinical,C24,26,Changes in complaints,Clinical,16
 C5,7,"IBD (Crohn's disease, ulcerative colitis)",Clinical,C22,32,Toilet frequency and urgency,Clinical,16
-C5,7,"IBD (Crohn's disease, ulcerative colitis)",Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,16
+C5,7,"IBD (Crohn's disease, ulcerative colitis)",Clinical,C50,153,Bowel complaints and diarrhea,Clinical,16
 C9,8,Prednisone,Clinical,N7,16,Good news,Non-Clinical,16
 C9,8,Prednisone,Clinical,C19,45,Improvement / how it is going,Clinical,16
 C9,8,Prednisone,Clinical,N10,57,"Planning (next days, weekend)",Non-Clinical,16
@@ -853,7 +853,7 @@ C15,21,Injections (schedule),Clinical,N10,57,"Planning (next days, weekend)",Non
 C8,23,"Duration (months, years)",Clinical,N29,38,Advice,Non-Clinical,16
 C8,23,"Duration (months, years)",Clinical,N10,57,"Planning (next days, weekend)",Non-Clinical,16
 C8,23,"Duration (months, years)",Clinical,N27,99,Dates and date of birth,Non-Clinical,16
-C8,23,"Duration (months, years)",Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,16
+C8,23,"Duration (months, years)",Clinical,C50,153,Bowel complaints and diarrhea,Clinical,16
 N13,24,Missed calls,Non-Clinical,C33,62,Worries and concerns,Clinical,16
 C24,26,Changes in complaints,Clinical,C21,29,Fatigue and sleep,Clinical,16
 C24,26,Changes in complaints,Clinical,C37,60,Blood in stool,Clinical,16
@@ -880,7 +880,7 @@ C19,45,Improvement / how it is going,Clinical,N10,57,"Planning (next days, weeke
 C19,45,Improvement / how it is going,Clinical,C34,92,Pain (general),Clinical,16
 C26,46,"Skin complaints (itch, rash)",Clinical,C45,90,Joint pain,Clinical,16
 C26,46,"Skin complaints (itch, rash)",Clinical,C34,92,Pain (general),Clinical,16
-C26,46,"Skin complaints (itch, rash)",Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,16
+C26,46,"Skin complaints (itch, rash)",Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,16
 C26,46,"Skin complaints (itch, rash)",Clinical,C57,151,"Inflammation (bowel, bladder, teeth)",Clinical,16
 C30,47,Pharmacy and prescriptions,Clinical,N28,76,Things that went wrong / misunderstandings,Non-Clinical,16
 C16,50,Pharmacy and prescriptions,Clinical,C48,52,Purinethol prescription,Clinical,16
@@ -903,7 +903,7 @@ C1,1,Referrals to specialists,Clinical,N39,105,Appointments scheduled/confirmed,
 C1,1,Referrals to specialists,Clinical,N32,124,Mail/letters received and noted,Non-Clinical,15
 C1,1,Referrals to specialists,Clinical,C85,141,Stress,Clinical,15
 C1,1,Referrals to specialists,Clinical,N38,149,Finding documents,Non-Clinical,15
-C1,1,Referrals to specialists,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,15
+C1,1,Referrals to specialists,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,15
 C1,1,Referrals to specialists,Clinical,C52,161,Stopping medication,Clinical,15
 N2,2,Inquiry about results (incl. drug levels),Non-Clinical,N21,31,Periodic check (IBD coach),Non-Clinical,15
 N2,2,Inquiry about results (incl. drug levels),Non-Clinical,C28,35,"Eating, drinking and tube feeding",Clinical,15
@@ -919,7 +919,7 @@ N5,5,Submitting stool samples and blood tests,Non-Clinical,C5,7,"IBD (Crohn's di
 N5,5,Submitting stool samples and blood tests,Non-Clinical,C37,60,Blood in stool,Clinical,15
 N5,5,Submitting stool samples and blood tests,Non-Clinical,C11,63,Feeling unwell,Clinical,15
 C6,6,Calprotectin home test results,Clinical,N20,94,Telephone consultation with a care provider,Non-Clinical,15
-C6,6,Calprotectin home test results,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,15
+C6,6,Calprotectin home test results,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,15
 C5,7,"IBD (Crohn's disease, ulcerative colitis)",Clinical,C14,15,"Iron, vitamins and folic acid",Clinical,15
 C5,7,"IBD (Crohn's disease, ulcerative colitis)",Clinical,C19,45,Improvement / how it is going,Clinical,15
 C5,7,"IBD (Crohn's disease, ulcerative colitis)",Clinical,N17,65,Things that went wrong,Non-Clinical,15
@@ -958,7 +958,7 @@ C13,27,Biologicals (infusions),Clinical,C12,43,"Mucus, blood and abdominal pain"
 C21,29,Fatigue and sleep,Clinical,N29,38,Advice,Non-Clinical,15
 C21,29,Fatigue and sleep,Clinical,C36,40,Lab values (incl. liver),Clinical,15
 C21,29,Fatigue and sleep,Clinical,N30,75,Keeping informed,Non-Clinical,15
-C21,29,Fatigue and sleep,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,15
+C21,29,Fatigue and sleep,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,15
 N19,30,Travel and holidays,Non-Clinical,C11,63,Feeling unwell,Clinical,15
 N21,31,Periodic check (IBD coach),Non-Clinical,C11,63,Feeling unwell,Clinical,15
 C22,32,Toilet frequency and urgency,Clinical,N29,38,Advice,Non-Clinical,15
@@ -982,8 +982,8 @@ C31,51,Hospital admission,Clinical,N25,77,Hoping for help/clarity,Non-Clinical,1
 C48,52,Purinethol prescription,Clinical,C75,144,Collecting medication,Clinical,15
 C38,58,Surgery,Clinical,N20,94,Telephone consultation with a care provider,Non-Clinical,15
 C47,59,Fever,Clinical,C54,158,"Nausea, vomiting and appetite",Clinical,15
-C37,60,Blood in stool,Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,15
-C37,60,Blood in stool,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,15
+C37,60,Blood in stool,Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,15
+C37,60,Blood in stool,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,15
 C33,62,Worries and concerns,Clinical,C63,122,"Ointments, creams and drops",Clinical,15
 C11,63,Feeling unwell,Clinical,C52,161,Stopping medication,Clinical,15
 C18,64,Cold symptoms,Clinical,N30,75,Keeping informed,Non-Clinical,15
@@ -996,7 +996,7 @@ N17,65,Things that went wrong,Non-Clinical,N26,150,Request to discuss options,No
 C40,82,Budesonide/purinethol start and stop,Clinical,C67,109,Stopping or tapering (incl. smoking),Clinical,15
 C70,114,Stool frequency,Clinical,C51,160,Night-time symptoms and sleep,Clinical,15
 C71,118,"Ultrasound, chest X-ray and CT",Clinical,C57,151,"Inflammation (bowel, bladder, teeth)",Clinical,15
-C63,122,"Ointments, creams and drops",Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,15
+C63,122,"Ointments, creams and drops",Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,15
 N1,0,Outpatient/telephone appointments,Non-Clinical,C36,40,Lab values (incl. liver),Clinical,14
 N1,0,Outpatient/telephone appointments,Non-Clinical,C30,47,Pharmacy and prescriptions,Clinical,14
 N1,0,Outpatient/telephone appointments,Non-Clinical,C33,62,Worries and concerns,Clinical,14
@@ -1063,7 +1063,7 @@ C3,11,Medication use and side effects,Clinical,N11,42,"Acknowledgement (fine, ag
 C3,11,Medication use and side effects,Clinical,N30,75,Keeping informed,Non-Clinical,14
 C3,11,Medication use and side effects,Clinical,N37,80,Periodic questionnaire,Non-Clinical,14
 C3,11,Medication use and side effects,Clinical,C41,110,"Work, school and sick leave",Clinical,14
-C3,11,Medication use and side effects,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,14
+C3,11,Medication use and side effects,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,14
 C2,12,Abdominal pain,Clinical,N15,22,Inquiry about blood results,Non-Clinical,14
 C2,12,Abdominal pain,Clinical,N10,57,"Planning (next days, weekend)",Non-Clinical,14
 C2,12,Abdominal pain,Clinical,C59,81,Research or screening participation,Clinical,14
@@ -1127,7 +1127,7 @@ C33,62,Worries and concerns,Clinical,C55,154,Bowel complaints and their cause,Cl
 C11,63,Feeling unwell,Clinical,C64,108,Symptoms and feeling well/unwell,Clinical,14
 C11,63,Feeling unwell,Clinical,C60,111,Inflammation and flares,Clinical,14
 C11,63,Feeling unwell,Clinical,C70,114,Stool frequency,Clinical,14
-C11,63,Feeling unwell,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,14
+C11,63,Feeling unwell,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,14
 C18,64,Cold symptoms,Clinical,C41,110,"Work, school and sick leave",Clinical,14
 C18,64,Cold symptoms,Clinical,C84,170,Infusion side effects,Clinical,14
 N17,65,Things that went wrong,Non-Clinical,N30,75,Keeping informed,Non-Clinical,14
@@ -1210,7 +1210,7 @@ N4,18,Asking about options or alternatives,Non-Clinical,C67,109,Stopping or tape
 N4,18,Asking about options or alternatives,Non-Clinical,C60,111,Inflammation and flares,Clinical,13
 N4,18,Asking about options or alternatives,Non-Clinical,C82,127,Injection technique and site,Clinical,13
 N4,18,Asking about options or alternatives,Non-Clinical,N26,150,Request to discuss options,Non-Clinical,13
-N4,18,Asking about options or alternatives,Non-Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,13
+N4,18,Asking about options or alternatives,Non-Clinical,C50,153,Bowel complaints and diarrhea,Clinical,13
 N9,20,Telephone contact,Non-Clinical,C24,26,Changes in complaints,Clinical,13
 N9,20,Telephone contact,Non-Clinical,N42,139,Message sent or not received,Non-Clinical,13
 C15,21,Injections (schedule),Clinical,C21,29,Fatigue and sleep,Clinical,13
@@ -1265,11 +1265,11 @@ C37,60,Blood in stool,Clinical,C11,63,Feeling unwell,Clinical,13
 C37,60,Blood in stool,Clinical,N30,75,Keeping informed,Non-Clinical,13
 C33,62,Worries and concerns,Clinical,N25,77,Hoping for help/clarity,Non-Clinical,13
 C33,62,Worries and concerns,Clinical,N26,150,Request to discuss options,Non-Clinical,13
-C33,62,Worries and concerns,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,13
+C33,62,Worries and concerns,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,13
 C11,63,Feeling unwell,Clinical,N30,75,Keeping informed,Non-Clinical,13
 C11,63,Feeling unwell,Clinical,N25,77,Hoping for help/clarity,Non-Clinical,13
 C18,64,Cold symptoms,Clinical,N25,77,Hoping for help/clarity,Non-Clinical,13
-C18,64,Cold symptoms,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,13
+C18,64,Cold symptoms,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,13
 N17,65,Things that went wrong,Non-Clinical,N20,94,Telephone consultation with a care provider,Non-Clinical,13
 N17,65,Things that went wrong,Non-Clinical,N45,103,Home test app: scanning errors,Non-Clinical,13
 C46,72,COVID-19 risk group and measures,Clinical,C76,137,COVID vaccine and immunosuppression,Clinical,13
@@ -1289,7 +1289,7 @@ C1,1,Referrals to specialists,Clinical,C32,39,Rectal blood loss and mucus,Clinic
 C1,1,Referrals to specialists,Clinical,C37,60,Blood in stool,Clinical,12
 C1,1,Referrals to specialists,Clinical,C29,88,Ordering prescriptions,Clinical,12
 C1,1,Referrals to specialists,Clinical,C43,95,Dosage and intake,Clinical,12
-C1,1,Referrals to specialists,Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,12
+C1,1,Referrals to specialists,Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,12
 C1,1,Referrals to specialists,Clinical,C87,147,Surgery and stoma,Clinical,12
 C1,1,Referrals to specialists,Clinical,C84,170,Infusion side effects,Clinical,12
 N2,2,Inquiry about results (incl. drug levels),Non-Clinical,C40,82,Budesonide/purinethol start and stop,Clinical,12
@@ -1344,7 +1344,7 @@ C2,12,Abdominal pain,Clinical,N13,24,Missed calls,Non-Clinical,12
 C2,12,Abdominal pain,Clinical,N34,66,Waiting for a call,Non-Clinical,12
 C2,12,Abdominal pain,Clinical,C53,97,Pentasa/mesalazine,Clinical,12
 C2,12,Abdominal pain,Clinical,C82,127,Injection technique and site,Clinical,12
-C2,12,Abdominal pain,Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,12
+C2,12,Abdominal pain,Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,12
 C2,12,Abdominal pain,Clinical,C79,148,Worsening symptoms and contact,Clinical,12
 N8,13,Home tests / self-tests,Non-Clinical,N16,41,What can be done about this,Non-Clinical,12
 N8,13,Home tests / self-tests,Non-Clinical,N17,65,Things that went wrong,Non-Clinical,12
@@ -1379,7 +1379,7 @@ N13,24,Missed calls,Non-Clinical,C12,43,"Mucus, blood and abdominal pain",Clinic
 N13,24,Missed calls,Non-Clinical,N26,150,Request to discuss options,Non-Clinical,12
 C24,26,Changes in complaints,Clinical,C72,119,Urine and bladder infection,Clinical,12
 C24,26,Changes in complaints,Clinical,N26,150,Request to discuss options,Non-Clinical,12
-C24,26,Changes in complaints,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,12
+C24,26,Changes in complaints,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,12
 C24,26,Changes in complaints,Clinical,C52,161,Stopping medication,Clinical,12
 C23,28,Repeat prescriptions (incl. Questran),Clinical,C20,37,Enemas and laxatives,Clinical,12
 C21,29,Fatigue and sleep,Clinical,C49,89,Hoping for improvement,Clinical,12
@@ -1410,7 +1410,7 @@ C32,39,Rectal blood loss and mucus,Clinical,C55,154,Bowel complaints and their c
 C36,40,Lab values (incl. liver),Clinical,C18,64,Cold symptoms,Clinical,12
 N16,41,What can be done about this,Non-Clinical,N11,42,"Acknowledgement (fine, agreed)",Non-Clinical,12
 N16,41,What can be done about this,Non-Clinical,C82,127,Injection technique and site,Clinical,12
-N16,41,What can be done about this,Non-Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,12
+N16,41,What can be done about this,Non-Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,12
 N16,41,What can be done about this,Non-Clinical,C51,160,Night-time symptoms and sleep,Clinical,12
 N11,42,"Acknowledgement (fine, agreed)",Non-Clinical,N30,75,Keeping informed,Non-Clinical,12
 N11,42,"Acknowledgement (fine, agreed)",Non-Clinical,N18,85,Agreeing to a proposal or participation,Non-Clinical,12
@@ -1456,7 +1456,7 @@ C49,89,Hoping for improvement,Clinical,N26,150,Request to discuss options,Non-Cl
 C45,90,Joint pain,Clinical,C57,151,"Inflammation (bowel, bladder, teeth)",Clinical,12
 C34,92,Pain (general),Clinical,C41,110,"Work, school and sick leave",Clinical,12
 C34,92,Pain (general),Clinical,C55,154,Bowel complaints and their cause,Clinical,12
-C70,114,Stool frequency,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,12
+C70,114,Stool frequency,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,12
 C54,158,"Nausea, vomiting and appetite",Clinical,C51,160,Night-time symptoms and sleep,Clinical,12
 C51,160,Night-time symptoms and sleep,Clinical,C35,163,"Unclear (started, sample pot, hard pieces)",Clinical,12
 C35,163,"Unclear (started, sample pot, hard pieces)",Clinical,N22,173,Asking a question,Non-Clinical,12
@@ -1591,14 +1591,14 @@ C28,35,"Eating, drinking and tube feeding",Clinical,C47,59,Fever,Clinical,11
 C28,35,"Eating, drinking and tube feeding",Clinical,C58,91,Acid inhibitors (PPIs),Clinical,11
 N24,36,Delivering stool samples,Non-Clinical,C10,44,Stool consistency,Clinical,11
 C20,37,Enemas and laxatives,Clinical,N29,38,Advice,Non-Clinical,11
-C20,37,Enemas and laxatives,Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,11
+C20,37,Enemas and laxatives,Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,11
 N29,38,Advice,Non-Clinical,C46,72,COVID-19 risk group and measures,Clinical,11
 N29,38,Advice,Non-Clinical,C40,82,Budesonide/purinethol start and stop,Clinical,11
 N29,38,Advice,Non-Clinical,C45,90,Joint pain,Clinical,11
 N29,38,Advice,Non-Clinical,C55,154,Bowel complaints and their cause,Clinical,11
 C32,39,Rectal blood loss and mucus,Clinical,N16,41,What can be done about this,Non-Clinical,11
 C32,39,Rectal blood loss and mucus,Clinical,C53,97,Pentasa/mesalazine,Clinical,11
-C32,39,Rectal blood loss and mucus,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,11
+C32,39,Rectal blood loss and mucus,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,11
 C36,40,Lab values (incl. liver),Clinical,C10,44,Stool consistency,Clinical,11
 N16,41,What can be done about this,Non-Clinical,C46,72,COVID-19 risk group and measures,Clinical,11
 N16,41,What can be done about this,Non-Clinical,N45,103,Home test app: scanning errors,Non-Clinical,11
@@ -1635,7 +1635,7 @@ C38,58,Surgery,Clinical,C55,154,Bowel complaints and their cause,Clinical,11
 C47,59,Fever,Clinical,N30,75,Keeping informed,Non-Clinical,11
 C47,59,Fever,Clinical,C70,114,Stool frequency,Clinical,11
 C33,62,Worries and concerns,Clinical,C46,72,COVID-19 risk group and measures,Clinical,11
-C33,62,Worries and concerns,Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,11
+C33,62,Worries and concerns,Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,11
 C33,62,Worries and concerns,Clinical,C85,141,Stress,Clinical,11
 C33,62,Worries and concerns,Clinical,C52,161,Stopping medication,Clinical,11
 C11,63,Feeling unwell,Clinical,C46,72,COVID-19 risk group and measures,Clinical,11
@@ -1653,7 +1653,7 @@ N17,65,Things that went wrong,Non-Clinical,C54,158,"Nausea, vomiting and appetit
 N17,65,Things that went wrong,Non-Clinical,C35,163,"Unclear (started, sample pot, hard pieces)",Clinical,11
 N25,77,Hoping for help/clarity,Non-Clinical,N26,150,Request to discuss options,Non-Clinical,11
 C42,78,Antibiotics and infections,Clinical,C60,111,Inflammation and flares,Clinical,11
-C42,78,Antibiotics and infections,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,11
+C42,78,Antibiotics and infections,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,11
 C34,92,Pain (general),Clinical,C63,122,"Ointments, creams and drops",Clinical,11
 C34,92,Pain (general),Clinical,C82,127,Injection technique and site,Clinical,11
 C34,92,Pain (general),Clinical,C57,151,"Inflammation (bowel, bladder, teeth)",Clinical,11
@@ -1698,7 +1698,7 @@ C4,4,Humira/adalimumab injections,Clinical,N13,24,Missed calls,Non-Clinical,10
 C4,4,Humira/adalimumab injections,Clinical,N18,85,Agreeing to a proposal or participation,Non-Clinical,10
 C4,4,Humira/adalimumab injections,Clinical,C60,111,Inflammation and flares,Clinical,10
 C4,4,Humira/adalimumab injections,Clinical,N36,112,Timing questions,Non-Clinical,10
-C4,4,Humira/adalimumab injections,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,10
+C4,4,Humira/adalimumab injections,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,10
 C4,4,Humira/adalimumab injections,Clinical,N52,159,Medical certificate for travel abroad,Non-Clinical,10
 N5,5,Submitting stool samples and blood tests,Non-Clinical,N8,13,Home tests / self-tests,Non-Clinical,10
 N5,5,Submitting stool samples and blood tests,Non-Clinical,N7,16,Good news,Non-Clinical,10
@@ -1712,7 +1712,7 @@ N5,5,Submitting stool samples and blood tests,Non-Clinical,C41,110,"Work, school
 N5,5,Submitting stool samples and blood tests,Non-Clinical,C72,119,Urine and bladder infection,Clinical,10
 N5,5,Submitting stool samples and blood tests,Non-Clinical,N53,138,Having heard news,Non-Clinical,10
 N5,5,Submitting stool samples and blood tests,Non-Clinical,C83,152,Bowel activity,Clinical,10
-N5,5,Submitting stool samples and blood tests,Non-Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,10
+N5,5,Submitting stool samples and blood tests,Non-Clinical,C50,153,Bowel complaints and diarrhea,Clinical,10
 C6,6,Calprotectin home test results,Clinical,C14,15,"Iron, vitamins and folic acid",Clinical,10
 C6,6,Calprotectin home test results,Clinical,C15,21,Injections (schedule),Clinical,10
 C6,6,Calprotectin home test results,Clinical,C31,51,Hospital admission,Clinical,10
@@ -1814,7 +1814,7 @@ C24,26,Changes in complaints,Clinical,C53,97,Pentasa/mesalazine,Clinical,10
 C24,26,Changes in complaints,Clinical,C67,109,Stopping or tapering (incl. smoking),Clinical,10
 C24,26,Changes in complaints,Clinical,C85,141,Stress,Clinical,10
 C13,27,Biologicals (infusions),Clinical,N26,150,Request to discuss options,Non-Clinical,10
-C13,27,Biologicals (infusions),Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,10
+C13,27,Biologicals (infusions),Clinical,C50,153,Bowel complaints and diarrhea,Clinical,10
 C23,28,Repeat prescriptions (incl. Questran),Clinical,N19,30,Travel and holidays,Non-Clinical,10
 C21,29,Fatigue and sleep,Clinical,N25,77,Hoping for help/clarity,Non-Clinical,10
 C21,29,Fatigue and sleep,Clinical,C40,82,Budesonide/purinethol start and stop,Clinical,10
@@ -1834,7 +1834,7 @@ N29,38,Advice,Non-Clinical,N20,94,Telephone consultation with a care provider,No
 N29,38,Advice,Non-Clinical,C52,161,Stopping medication,Clinical,10
 C32,39,Rectal blood loss and mucus,Clinical,N28,76,Things that went wrong / misunderstandings,Non-Clinical,10
 C32,39,Rectal blood loss and mucus,Clinical,C60,111,Inflammation and flares,Clinical,10
-C32,39,Rectal blood loss and mucus,Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,10
+C32,39,Rectal blood loss and mucus,Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,10
 C32,39,Rectal blood loss and mucus,Clinical,C79,148,Worsening symptoms and contact,Clinical,10
 N16,41,What can be done about this,Non-Clinical,C47,59,Fever,Clinical,10
 N16,41,What can be done about this,Non-Clinical,C49,89,Hoping for improvement,Clinical,10
@@ -1872,7 +1872,7 @@ C38,58,Surgery,Clinical,C11,63,Feeling unwell,Clinical,10
 C38,58,Surgery,Clinical,N25,77,Hoping for help/clarity,Non-Clinical,10
 C38,58,Surgery,Clinical,N27,99,Dates and date of birth,Non-Clinical,10
 C38,58,Surgery,Clinical,C57,151,"Inflammation (bowel, bladder, teeth)",Clinical,10
-C47,59,Fever,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,10
+C47,59,Fever,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,10
 C47,59,Fever,Clinical,C51,160,Night-time symptoms and sleep,Clinical,10
 C37,60,Blood in stool,Clinical,C55,154,Bowel complaints and their cause,Clinical,10
 C33,62,Worries and concerns,Clinical,N30,75,Keeping informed,Non-Clinical,10
@@ -1903,11 +1903,11 @@ C29,88,Ordering prescriptions,Clinical,C75,144,Collecting medication,Clinical,10
 C45,90,Joint pain,Clinical,N26,150,Request to discuss options,Non-Clinical,10
 C58,91,Acid inhibitors (PPIs),Clinical,C53,97,Pentasa/mesalazine,Clinical,10
 C34,92,Pain (general),Clinical,C71,118,"Ultrasound, chest X-ray and CT",Clinical,10
-C34,92,Pain (general),Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,10
+C34,92,Pain (general),Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,10
 N20,94,Telephone consultation with a care provider,Non-Clinical,N53,138,Having heard news,Non-Clinical,10
 C43,95,Dosage and intake,Clinical,C53,97,Pentasa/mesalazine,Clinical,10
 C80,104,Weight change,Clinical,C54,158,"Nausea, vomiting and appetite",Clinical,10
-C67,109,Stopping or tapering (incl. smoking),Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,10
+C67,109,Stopping or tapering (incl. smoking),Clinical,C50,153,Bowel complaints and diarrhea,Clinical,10
 C60,111,Inflammation and flares,Clinical,C35,163,"Unclear (started, sample pot, hard pieces)",Clinical,10
 N26,150,Request to discuss options,Non-Clinical,N22,173,Asking a question,Non-Clinical,10
 C55,154,Bowel complaints and their cause,Clinical,C51,160,Night-time symptoms and sleep,Clinical,10
@@ -1973,7 +1973,7 @@ C9,8,Prednisone,Clinical,C42,78,Antibiotics and infections,Clinical,9
 C9,8,Prednisone,Clinical,C80,104,Weight change,Clinical,9
 C9,8,Prednisone,Clinical,C65,117,Pregnancy,Clinical,9
 C9,8,Prednisone,Clinical,N51,128,Asking a question,Non-Clinical,9
-C9,8,Prednisone,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,9
+C9,8,Prednisone,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,9
 C9,8,Prednisone,Clinical,C54,158,"Nausea, vomiting and appetite",Clinical,9
 C7,9,Biological infusions,Clinical,N12,17,Forms and blood draws,Non-Clinical,9
 C7,9,Biological infusions,Clinical,N9,20,Telephone contact,Non-Clinical,9
@@ -2100,14 +2100,14 @@ N21,31,Periodic check (IBD coach),Non-Clinical,C54,158,"Nausea, vomiting and app
 C22,32,Toilet frequency and urgency,Clinical,C45,90,Joint pain,Clinical,9
 C22,32,Toilet frequency and urgency,Clinical,C53,97,Pentasa/mesalazine,Clinical,9
 C22,32,Toilet frequency and urgency,Clinical,C64,108,Symptoms and feeling well/unwell,Clinical,9
-C22,32,Toilet frequency and urgency,Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,9
+C22,32,Toilet frequency and urgency,Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,9
 C39,33,MRI and DEXA scans,Clinical,N10,57,"Planning (next days, weekend)",Non-Clinical,9
 C39,33,MRI and DEXA scans,Clinical,N26,150,Request to discuss options,Non-Clinical,9
 C28,35,"Eating, drinking and tube feeding",Clinical,C64,108,Symptoms and feeling well/unwell,Clinical,9
 C28,35,"Eating, drinking and tube feeding",Clinical,C71,118,"Ultrasound, chest X-ray and CT",Clinical,9
 C28,35,"Eating, drinking and tube feeding",Clinical,C61,120,Contact if symptoms change,Clinical,9
 C28,35,"Eating, drinking and tube feeding",Clinical,C85,141,Stress,Clinical,9
-C28,35,"Eating, drinking and tube feeding",Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,9
+C28,35,"Eating, drinking and tube feeding",Clinical,C50,153,Bowel complaints and diarrhea,Clinical,9
 N24,36,Delivering stool samples,Non-Clinical,C49,89,Hoping for improvement,Clinical,9
 N24,36,Delivering stool samples,Non-Clinical,N32,124,Mail/letters received and noted,Non-Clinical,9
 C20,37,Enemas and laxatives,Clinical,N11,42,"Acknowledgement (fine, agreed)",Non-Clinical,9
@@ -2132,7 +2132,7 @@ C36,40,Lab values (incl. liver),Clinical,N22,173,Asking a question,Non-Clinical,
 N16,41,What can be done about this,Non-Clinical,N10,57,"Planning (next days, weekend)",Non-Clinical,9
 N16,41,What can be done about this,Non-Clinical,C63,122,"Ointments, creams and drops",Clinical,9
 N16,41,What can be done about this,Non-Clinical,C87,147,Surgery and stoma,Clinical,9
-N16,41,What can be done about this,Non-Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,9
+N16,41,What can be done about this,Non-Clinical,C50,153,Bowel complaints and diarrhea,Clinical,9
 N11,42,"Acknowledgement (fine, agreed)",Non-Clinical,C18,64,Cold symptoms,Clinical,9
 N11,42,"Acknowledgement (fine, agreed)",Non-Clinical,C55,154,Bowel complaints and their cause,Clinical,9
 C12,43,"Mucus, blood and abdominal pain",Clinical,N34,66,Waiting for a call,Non-Clinical,9
@@ -2178,7 +2178,7 @@ N17,65,Things that went wrong,Non-Clinical,C46,72,COVID-19 risk group and measur
 N17,65,Things that went wrong,Non-Clinical,C49,89,Hoping for improvement,Clinical,9
 N17,65,Things that went wrong,Non-Clinical,C45,90,Joint pain,Clinical,9
 N17,65,Things that went wrong,Non-Clinical,N32,124,Mail/letters received and noted,Non-Clinical,9
-N17,65,Things that went wrong,Non-Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,9
+N17,65,Things that went wrong,Non-Clinical,C50,153,Bowel complaints and diarrhea,Clinical,9
 N17,65,Things that went wrong,Non-Clinical,C55,154,Bowel complaints and their cause,Clinical,9
 N17,65,Things that went wrong,Non-Clinical,C52,161,Stopping medication,Clinical,9
 C56,70,Bowel examination scheduling,Clinical,N27,99,Dates and date of birth,Non-Clinical,9
@@ -2201,8 +2201,8 @@ C62,107,"Repeat prescription (Pentasa, azathioprine, mesalazine)",Clinical,C35,1
 C41,110,"Work, school and sick leave",Clinical,C51,160,Night-time symptoms and sleep,Clinical,9
 C41,110,"Work, school and sick leave",Clinical,N22,173,Asking a question,Non-Clinical,9
 C72,119,Urine and bladder infection,Clinical,C57,151,"Inflammation (bowel, bladder, teeth)",Clinical,9
-C50,153,Bowel complaints and diarrhoea,Clinical,C54,158,"Nausea, vomiting and appetite",Clinical,9
-C50,153,Bowel complaints and diarrhoea,Clinical,C52,161,Stopping medication,Clinical,9
+C50,153,Bowel complaints and diarrhea,Clinical,C54,158,"Nausea, vomiting and appetite",Clinical,9
+C50,153,Bowel complaints and diarrhea,Clinical,C52,161,Stopping medication,Clinical,9
 N1,0,Outpatient/telephone appointments,Non-Clinical,C80,104,Weight change,Clinical,8
 N1,0,Outpatient/telephone appointments,Non-Clinical,C72,119,Urine and bladder infection,Clinical,8
 C1,1,Referrals to specialists,Clinical,N33,49,Inquiry about blood/stool results,Non-Clinical,8
@@ -2363,7 +2363,7 @@ C8,23,"Duration (months, years)",Clinical,C65,117,Pregnancy,Clinical,8
 C8,23,"Duration (months, years)",Clinical,C61,120,Contact if symptoms change,Clinical,8
 C8,23,"Duration (months, years)",Clinical,C82,127,Injection technique and site,Clinical,8
 C8,23,"Duration (months, years)",Clinical,N56,134,Periodic sessions / health check,Non-Clinical,8
-C8,23,"Duration (months, years)",Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,8
+C8,23,"Duration (months, years)",Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,8
 C8,23,"Duration (months, years)",Clinical,C85,141,Stress,Clinical,8
 C8,23,"Duration (months, years)",Clinical,C51,160,Night-time symptoms and sleep,Clinical,8
 N13,24,Missed calls,Non-Clinical,C13,27,Biologicals (infusions),Clinical,8
@@ -2377,7 +2377,7 @@ C24,26,Changes in complaints,Clinical,N17,65,Things that went wrong,Non-Clinical
 C24,26,Changes in complaints,Clinical,C58,91,Acid inhibitors (PPIs),Clinical,8
 C24,26,Changes in complaints,Clinical,C64,108,Symptoms and feeling well/unwell,Clinical,8
 C24,26,Changes in complaints,Clinical,C88,129,Corticosteroid suppositories,Clinical,8
-C24,26,Changes in complaints,Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,8
+C24,26,Changes in complaints,Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,8
 C13,27,Biologicals (infusions),Clinical,N28,76,Things that went wrong / misunderstandings,Non-Clinical,8
 C13,27,Biologicals (infusions),Clinical,N27,99,Dates and date of birth,Non-Clinical,8
 C13,27,Biologicals (infusions),Clinical,C72,119,Urine and bladder infection,Clinical,8
@@ -2432,7 +2432,7 @@ C20,37,Enemas and laxatives,Clinical,C34,92,Pain (general),Clinical,8
 N29,38,Advice,Non-Clinical,N25,77,Hoping for help/clarity,Non-Clinical,8
 N29,38,Advice,Non-Clinical,C34,92,Pain (general),Clinical,8
 N29,38,Advice,Non-Clinical,C70,114,Stool frequency,Clinical,8
-N29,38,Advice,Non-Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,8
+N29,38,Advice,Non-Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,8
 N29,38,Advice,Non-Clinical,C76,137,COVID vaccine and immunosuppression,Clinical,8
 N29,38,Advice,Non-Clinical,C85,141,Stress,Clinical,8
 N29,38,Advice,Non-Clinical,C51,160,Night-time symptoms and sleep,Clinical,8
@@ -2479,7 +2479,7 @@ C44,53,Analgesics,Clinical,C35,163,"Unclear (started, sample pot, hard pieces)",
 N10,57,"Planning (next days, weekend)",Non-Clinical,C38,58,Surgery,Clinical,8
 N10,57,"Planning (next days, weekend)",Non-Clinical,C37,60,Blood in stool,Clinical,8
 N10,57,"Planning (next days, weekend)",Non-Clinical,N38,149,Finding documents,Non-Clinical,8
-N10,57,"Planning (next days, weekend)",Non-Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,8
+N10,57,"Planning (next days, weekend)",Non-Clinical,C50,153,Bowel complaints and diarrhea,Clinical,8
 C38,58,Surgery,Clinical,N30,75,Keeping informed,Non-Clinical,8
 C38,58,Surgery,Clinical,N36,112,Timing questions,Non-Clinical,8
 C38,58,Surgery,Clinical,N22,173,Asking a question,Non-Clinical,8
@@ -2519,7 +2519,7 @@ N30,75,Keeping informed,Non-Clinical,C52,161,Stopping medication,Clinical,8
 N30,75,Keeping informed,Non-Clinical,C35,163,"Unclear (started, sample pot, hard pieces)",Clinical,8
 N28,76,Things that went wrong / misunderstandings,Non-Clinical,N18,85,Agreeing to a proposal or participation,Non-Clinical,8
 N28,76,Things that went wrong / misunderstandings,Non-Clinical,C49,89,Hoping for improvement,Clinical,8
-N28,76,Things that went wrong / misunderstandings,Non-Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,8
+N28,76,Things that went wrong / misunderstandings,Non-Clinical,C50,153,Bowel complaints and diarrhea,Clinical,8
 N25,77,Hoping for help/clarity,Non-Clinical,C40,82,Budesonide/purinethol start and stop,Clinical,8
 N25,77,Hoping for help/clarity,Non-Clinical,C29,88,Ordering prescriptions,Clinical,8
 N25,77,Hoping for help/clarity,Non-Clinical,C41,110,"Work, school and sick leave",Clinical,8
@@ -2564,11 +2564,11 @@ N42,139,Message sent or not received,Non-Clinical,C90,140,Attachments and photos
 C87,147,Surgery and stoma,Clinical,C55,154,Bowel complaints and their cause,Clinical,8
 C79,148,Worsening symptoms and contact,Clinical,N26,150,Request to discuss options,Non-Clinical,8
 N26,150,Request to discuss options,Non-Clinical,C57,151,"Inflammation (bowel, bladder, teeth)",Clinical,8
-N26,150,Request to discuss options,Non-Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,8
+N26,150,Request to discuss options,Non-Clinical,C50,153,Bowel complaints and diarrhea,Clinical,8
 C57,151,"Inflammation (bowel, bladder, teeth)",Clinical,C55,154,Bowel complaints and their cause,Clinical,8
 C57,151,"Inflammation (bowel, bladder, teeth)",Clinical,C54,158,"Nausea, vomiting and appetite",Clinical,8
-C50,153,Bowel complaints and diarrhoea,Clinical,C55,154,Bowel complaints and their cause,Clinical,8
-C50,153,Bowel complaints and diarrhoea,Clinical,N22,173,Asking a question,Non-Clinical,8
+C50,153,Bowel complaints and diarrhea,Clinical,C55,154,Bowel complaints and their cause,Clinical,8
+C50,153,Bowel complaints and diarrhea,Clinical,N22,173,Asking a question,Non-Clinical,8
 C55,154,Bowel complaints and their cause,Clinical,C54,158,"Nausea, vomiting and appetite",Clinical,8
 C55,154,Bowel complaints and their cause,Clinical,C35,163,"Unclear (started, sample pot, hard pieces)",Clinical,8
 N47,157,Follow-up (check-up) appointments,Non-Clinical,N22,173,Asking a question,Non-Clinical,8
@@ -2645,7 +2645,7 @@ C9,8,Prednisone,Clinical,C57,151,"Inflammation (bowel, bladder, teeth)",Clinical
 C7,9,Biological infusions,Clinical,C39,33,MRI and DEXA scans,Clinical,7
 C7,9,Biological infusions,Clinical,C36,40,Lab values (incl. liver),Clinical,7
 C7,9,Biological infusions,Clinical,C44,53,Analgesics,Clinical,7
-C7,9,Biological infusions,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,7
+C7,9,Biological infusions,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,7
 N6,10,Sending documents,Non-Clinical,C24,26,Changes in complaints,Clinical,7
 N6,10,Sending documents,Non-Clinical,C19,45,Improvement / how it is going,Clinical,7
 N6,10,Sending documents,Non-Clinical,N33,49,Inquiry about blood/stool results,Non-Clinical,7
@@ -2672,7 +2672,7 @@ N8,13,Home tests / self-tests,Non-Clinical,N14,19,"Forms (consent, lab)",Non-Cli
 N8,13,Home tests / self-tests,Non-Clinical,C28,35,"Eating, drinking and tube feeding",Clinical,7
 N8,13,Home tests / self-tests,Non-Clinical,C46,72,COVID-19 risk group and measures,Clinical,7
 N8,13,Home tests / self-tests,Non-Clinical,N42,139,Message sent or not received,Non-Clinical,7
-N8,13,Home tests / self-tests,Non-Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,7
+N8,13,Home tests / self-tests,Non-Clinical,C50,153,Bowel complaints and diarrhea,Clinical,7
 C17,14,Endoscopy scheduling,Clinical,N19,30,Travel and holidays,Non-Clinical,7
 C17,14,Endoscopy scheduling,Clinical,C32,39,Rectal blood loss and mucus,Clinical,7
 C17,14,Endoscopy scheduling,Clinical,C12,43,"Mucus, blood and abdominal pain",Clinical,7
@@ -2696,7 +2696,7 @@ N7,16,Good news,Non-Clinical,C68,87,Endoscopy sedation and anaesthesia,Clinical,
 N7,16,Good news,Non-Clinical,C29,88,Ordering prescriptions,Clinical,7
 N7,16,Good news,Non-Clinical,C45,90,Joint pain,Clinical,7
 N7,16,Good news,Non-Clinical,C60,111,Inflammation and flares,Clinical,7
-N7,16,Good news,Non-Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,7
+N7,16,Good news,Non-Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,7
 N12,17,Forms and blood draws,Non-Clinical,C8,23,"Duration (months, years)",Clinical,7
 N12,17,Forms and blood draws,Non-Clinical,C23,28,Repeat prescriptions (incl. Questran),Clinical,7
 N12,17,Forms and blood draws,Non-Clinical,N21,31,Periodic check (IBD coach),Non-Clinical,7
@@ -2718,9 +2718,9 @@ N9,20,Telephone contact,Non-Clinical,C32,39,Rectal blood loss and mucus,Clinical
 N9,20,Telephone contact,Non-Clinical,C30,47,Pharmacy and prescriptions,Clinical,7
 N9,20,Telephone contact,Non-Clinical,C47,59,Fever,Clinical,7
 N9,20,Telephone contact,Non-Clinical,N39,105,Appointments scheduled/confirmed,Non-Clinical,7
-N9,20,Telephone contact,Non-Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,7
+N9,20,Telephone contact,Non-Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,7
 N9,20,Telephone contact,Non-Clinical,N38,149,Finding documents,Non-Clinical,7
-N9,20,Telephone contact,Non-Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,7
+N9,20,Telephone contact,Non-Clinical,C50,153,Bowel complaints and diarrhea,Clinical,7
 N9,20,Telephone contact,Non-Clinical,C35,163,"Unclear (started, sample pot, hard pieces)",Clinical,7
 C15,21,Injections (schedule),Clinical,N15,22,Inquiry about blood results,Non-Clinical,7
 C15,21,Injections (schedule),Clinical,C24,26,Changes in complaints,Clinical,7
@@ -2859,7 +2859,7 @@ C12,43,"Mucus, blood and abdominal pain",Clinical,C26,46,"Skin complaints (itch,
 C12,43,"Mucus, blood and abdominal pain",Clinical,N28,76,Things that went wrong / misunderstandings,Non-Clinical,7
 C12,43,"Mucus, blood and abdominal pain",Clinical,N37,80,Periodic questionnaire,Non-Clinical,7
 C12,43,"Mucus, blood and abdominal pain",Clinical,C63,122,"Ointments, creams and drops",Clinical,7
-C12,43,"Mucus, blood and abdominal pain",Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,7
+C12,43,"Mucus, blood and abdominal pain",Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,7
 C12,43,"Mucus, blood and abdominal pain",Clinical,C83,152,Bowel activity,Clinical,7
 C10,44,Stool consistency,Clinical,C88,129,Corticosteroid suppositories,Clinical,7
 C10,44,Stool consistency,Clinical,C73,171,Recent outpatient visit,Clinical,7
@@ -2872,11 +2872,11 @@ C19,45,Improvement / how it is going,Clinical,C67,109,Stopping or tapering (incl
 C19,45,Improvement / how it is going,Clinical,N43,116,"Collecting items (counter, tomorrow)",Non-Clinical,7
 C19,45,Improvement / how it is going,Clinical,C65,117,Pregnancy,Clinical,7
 C19,45,Improvement / how it is going,Clinical,C63,122,"Ointments, creams and drops",Clinical,7
-C19,45,Improvement / how it is going,Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,7
+C19,45,Improvement / how it is going,Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,7
 C26,46,"Skin complaints (itch, rash)",Clinical,C44,53,Analgesics,Clinical,7
 C26,46,"Skin complaints (itch, rash)",Clinical,N10,57,"Planning (next days, weekend)",Non-Clinical,7
 C26,46,"Skin complaints (itch, rash)",Clinical,N26,150,Request to discuss options,Non-Clinical,7
-C26,46,"Skin complaints (itch, rash)",Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,7
+C26,46,"Skin complaints (itch, rash)",Clinical,C50,153,Bowel complaints and diarrhea,Clinical,7
 C30,47,Pharmacy and prescriptions,Clinical,N20,94,Telephone consultation with a care provider,Non-Clinical,7
 C30,47,Pharmacy and prescriptions,Clinical,N43,116,"Collecting items (counter, tomorrow)",Non-Clinical,7
 C30,47,Pharmacy and prescriptions,Clinical,N38,149,Finding documents,Non-Clinical,7
@@ -2891,7 +2891,7 @@ C31,51,Hospital admission,Clinical,N22,173,Asking a question,Non-Clinical,7
 C44,53,Analgesics,Clinical,N28,76,Things that went wrong / misunderstandings,Non-Clinical,7
 C44,53,Analgesics,Clinical,C49,89,Hoping for improvement,Clinical,7
 C44,53,Analgesics,Clinical,C43,95,Dosage and intake,Clinical,7
-C44,53,Analgesics,Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,7
+C44,53,Analgesics,Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,7
 C44,53,Analgesics,Clinical,C79,148,Worsening symptoms and contact,Clinical,7
 N35,55,Change of address,Non-Clinical,C29,88,Ordering prescriptions,Clinical,7
 N10,57,"Planning (next days, weekend)",Non-Clinical,C47,59,Fever,Clinical,7
@@ -2900,7 +2900,7 @@ N10,57,"Planning (next days, weekend)",Non-Clinical,C60,111,Inflammation and fla
 C38,58,Surgery,Clinical,C49,89,Hoping for improvement,Clinical,7
 C38,58,Surgery,Clinical,N39,105,Appointments scheduled/confirmed,Non-Clinical,7
 C38,58,Surgery,Clinical,C60,111,Inflammation and flares,Clinical,7
-C38,58,Surgery,Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,7
+C38,58,Surgery,Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,7
 C47,59,Fever,Clinical,C45,90,Joint pain,Clinical,7
 C47,59,Fever,Clinical,C80,104,Weight change,Clinical,7
 C37,60,Blood in stool,Clinical,N22,173,Asking a question,Non-Clinical,7
@@ -2908,7 +2908,7 @@ C33,62,Worries and concerns,Clinical,C42,78,Antibiotics and infections,Clinical,
 C33,62,Worries and concerns,Clinical,C71,118,"Ultrasound, chest X-ray and CT",Clinical,7
 C11,63,Feeling unwell,Clinical,C68,87,Endoscopy sedation and anaesthesia,Clinical,7
 C11,63,Feeling unwell,Clinical,C66,132,Dosage and tapering,Clinical,7
-C11,63,Feeling unwell,Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,7
+C11,63,Feeling unwell,Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,7
 C11,63,Feeling unwell,Clinical,N44,164,Asking a question,Non-Clinical,7
 C11,63,Feeling unwell,Clinical,N46,168,Message reminders and follow-ups,Non-Clinical,7
 C11,63,Feeling unwell,Clinical,C84,170,Infusion side effects,Clinical,7
@@ -2937,7 +2937,7 @@ C27,73,"Medication supply (tablets, suppositories)",Clinical,C57,151,"Inflammati
 C27,73,"Medication supply (tablets, suppositories)",Clinical,C54,158,"Nausea, vomiting and appetite",Clinical,7
 N30,75,Keeping informed,Non-Clinical,C49,89,Hoping for improvement,Clinical,7
 N30,75,Keeping informed,Non-Clinical,C61,120,Contact if symptoms change,Clinical,7
-N30,75,Keeping informed,Non-Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,7
+N30,75,Keeping informed,Non-Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,7
 N30,75,Keeping informed,Non-Clinical,C51,160,Night-time symptoms and sleep,Clinical,7
 N30,75,Keeping informed,Non-Clinical,N22,173,Asking a question,Non-Clinical,7
 N28,76,Things that went wrong / misunderstandings,Non-Clinical,C45,90,Joint pain,Clinical,7
@@ -2951,7 +2951,7 @@ N25,77,Hoping for help/clarity,Non-Clinical,C82,127,Injection technique and site
 N25,77,Hoping for help/clarity,Non-Clinical,N53,138,Having heard news,Non-Clinical,7
 N25,77,Hoping for help/clarity,Non-Clinical,N44,164,Asking a question,Non-Clinical,7
 N25,77,Hoping for help/clarity,Non-Clinical,C73,171,Recent outpatient visit,Clinical,7
-C42,78,Antibiotics and infections,Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,7
+C42,78,Antibiotics and infections,Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,7
 C42,78,Antibiotics and infections,Clinical,N52,159,Medical certificate for travel abroad,Non-Clinical,7
 N37,80,Periodic questionnaire,Non-Clinical,N38,149,Finding documents,Non-Clinical,7
 C59,81,Research or screening participation,Clinical,C68,87,Endoscopy sedation and anaesthesia,Clinical,7
@@ -2982,38 +2982,38 @@ N45,103,Home test app: scanning errors,Non-Clinical,N38,149,Finding documents,No
 N39,105,Appointments scheduled/confirmed,Non-Clinical,N22,173,Asking a question,Non-Clinical,7
 C64,108,Symptoms and feeling well/unwell,Clinical,C35,163,"Unclear (started, sample pot, hard pieces)",Clinical,7
 C67,109,Stopping or tapering (incl. smoking),Clinical,C35,163,"Unclear (started, sample pot, hard pieces)",Clinical,7
-C41,110,"Work, school and sick leave",Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,7
+C41,110,"Work, school and sick leave",Clinical,C50,153,Bowel complaints and diarrhea,Clinical,7
 C60,111,Inflammation and flares,Clinical,C71,118,"Ultrasound, chest X-ray and CT",Clinical,7
 C60,111,Inflammation and flares,Clinical,C63,122,"Ointments, creams and drops",Clinical,7
 C60,111,Inflammation and flares,Clinical,C88,129,Corticosteroid suppositories,Clinical,7
-C60,111,Inflammation and flares,Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,7
+C60,111,Inflammation and flares,Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,7
 C60,111,Inflammation and flares,Clinical,C85,141,Stress,Clinical,7
 C60,111,Inflammation and flares,Clinical,C57,151,"Inflammation (bowel, bladder, teeth)",Clinical,7
-C60,111,Inflammation and flares,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,7
+C60,111,Inflammation and flares,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,7
 C60,111,Inflammation and flares,Clinical,C54,158,"Nausea, vomiting and appetite",Clinical,7
 C60,111,Inflammation and flares,Clinical,C51,160,Night-time symptoms and sleep,Clinical,7
 C70,114,Stool frequency,Clinical,C79,148,Worsening symptoms and contact,Clinical,7
 C71,118,"Ultrasound, chest X-ray and CT",Clinical,C79,148,Worsening symptoms and contact,Clinical,7
 C71,118,"Ultrasound, chest X-ray and CT",Clinical,C35,163,"Unclear (started, sample pot, hard pieces)",Clinical,7
 C72,119,Urine and bladder infection,Clinical,N26,150,Request to discuss options,Non-Clinical,7
-C61,120,Contact if symptoms change,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,7
+C61,120,Contact if symptoms change,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,7
 C81,126,Calcium/vitamin and sulfasalazine prescription,Clinical,C78,143,Pharmacy and prescriptions,Clinical,7
-C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,C55,154,Bowel complaints and their cause,Clinical,7
-C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,N22,173,Asking a question,Non-Clinical,7
+C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,C55,154,Bowel complaints and their cause,Clinical,7
+C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,N22,173,Asking a question,Non-Clinical,7
 C76,137,COVID vaccine and immunosuppression,Clinical,N22,173,Asking a question,Non-Clinical,7
 C85,141,Stress,Clinical,N26,150,Request to discuss options,Non-Clinical,7
 C87,147,Surgery and stoma,Clinical,C57,151,"Inflammation (bowel, bladder, teeth)",Clinical,7
 N38,149,Finding documents,Non-Clinical,N22,173,Asking a question,Non-Clinical,7
 N26,150,Request to discuss options,Non-Clinical,C54,158,"Nausea, vomiting and appetite",Clinical,7
 C57,151,"Inflammation (bowel, bladder, teeth)",Clinical,C51,160,Night-time symptoms and sleep,Clinical,7
-C50,153,Bowel complaints and diarrhoea,Clinical,C35,163,"Unclear (started, sample pot, hard pieces)",Clinical,7
+C50,153,Bowel complaints and diarrhea,Clinical,C35,163,"Unclear (started, sample pot, hard pieces)",Clinical,7
 C54,158,"Nausea, vomiting and appetite",Clinical,N22,173,Asking a question,Non-Clinical,7
 C51,160,Night-time symptoms and sleep,Clinical,C52,161,Stopping medication,Clinical,7
 C52,161,Stopping medication,Clinical,N22,173,Asking a question,Non-Clinical,7
 N1,0,Outpatient/telephone appointments,Non-Clinical,C48,52,Purinethol prescription,Clinical,6
 N1,0,Outpatient/telephone appointments,Non-Clinical,C58,91,Acid inhibitors (PPIs),Clinical,6
 N1,0,Outpatient/telephone appointments,Non-Clinical,C89,121,Blood results are fine,Clinical,6
-N1,0,Outpatient/telephone appointments,Non-Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,6
+N1,0,Outpatient/telephone appointments,Non-Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,6
 N1,0,Outpatient/telephone appointments,Non-Clinical,C76,137,COVID vaccine and immunosuppression,Clinical,6
 N1,0,Outpatient/telephone appointments,Non-Clinical,C83,152,Bowel activity,Clinical,6
 C1,1,Referrals to specialists,Clinical,C83,152,Bowel activity,Clinical,6
@@ -3038,7 +3038,7 @@ N3,3,Blood draws (incl. thyroid),Non-Clinical,C70,114,Stool frequency,Clinical,6
 N3,3,Blood draws (incl. thyroid),Non-Clinical,C63,122,"Ointments, creams and drops",Clinical,6
 N3,3,Blood draws (incl. thyroid),Non-Clinical,C66,132,Dosage and tapering,Clinical,6
 N3,3,Blood draws (incl. thyroid),Non-Clinical,N42,139,Message sent or not received,Non-Clinical,6
-N3,3,Blood draws (incl. thyroid),Non-Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,6
+N3,3,Blood draws (incl. thyroid),Non-Clinical,C50,153,Bowel complaints and diarrhea,Clinical,6
 C4,4,Humira/adalimumab injections,Clinical,N24,36,Delivering stool samples,Non-Clinical,6
 C4,4,Humira/adalimumab injections,Clinical,C20,37,Enemas and laxatives,Clinical,6
 C4,4,Humira/adalimumab injections,Clinical,N43,116,"Collecting items (counter, tomorrow)",Non-Clinical,6
@@ -3143,7 +3143,7 @@ C17,14,Endoscopy scheduling,Clinical,N39,105,Appointments scheduled/confirmed,No
 C17,14,Endoscopy scheduling,Clinical,N36,112,Timing questions,Non-Clinical,6
 C17,14,Endoscopy scheduling,Clinical,N51,128,Asking a question,Non-Clinical,6
 C17,14,Endoscopy scheduling,Clinical,N48,130,Inquiry about Humira drug level results,Non-Clinical,6
-C17,14,Endoscopy scheduling,Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,6
+C17,14,Endoscopy scheduling,Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,6
 C17,14,Endoscopy scheduling,Clinical,N42,139,Message sent or not received,Non-Clinical,6
 C14,15,"Iron, vitamins and folic acid",Clinical,N13,24,Missed calls,Non-Clinical,6
 C14,15,"Iron, vitamins and folic acid",Clinical,C23,28,Repeat prescriptions (incl. Questran),Clinical,6
@@ -3168,7 +3168,7 @@ N7,16,Good news,Non-Clinical,C92,131,Dietitian,Clinical,6
 N7,16,Good news,Non-Clinical,C79,148,Worsening symptoms and contact,Clinical,6
 N7,16,Good news,Non-Clinical,N38,149,Finding documents,Non-Clinical,6
 N7,16,Good news,Non-Clinical,C83,152,Bowel activity,Clinical,6
-N7,16,Good news,Non-Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,6
+N7,16,Good news,Non-Clinical,C50,153,Bowel complaints and diarrhea,Clinical,6
 N12,17,Forms and blood draws,Non-Clinical,N15,22,Inquiry about blood results,Non-Clinical,6
 N12,17,Forms and blood draws,Non-Clinical,C24,26,Changes in complaints,Clinical,6
 N12,17,Forms and blood draws,Non-Clinical,N19,30,Travel and holidays,Non-Clinical,6
@@ -3306,7 +3306,7 @@ C39,33,MRI and DEXA scans,Clinical,C18,64,Cold symptoms,Clinical,6
 C39,33,MRI and DEXA scans,Clinical,N30,75,Keeping informed,Non-Clinical,6
 C39,33,MRI and DEXA scans,Clinical,C34,92,Pain (general),Clinical,6
 C39,33,MRI and DEXA scans,Clinical,C72,119,Urine and bladder infection,Clinical,6
-C39,33,MRI and DEXA scans,Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,6
+C39,33,MRI and DEXA scans,Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,6
 C39,33,MRI and DEXA scans,Clinical,N53,138,Having heard news,Non-Clinical,6
 N23,34,Inquiry about stool test results,Non-Clinical,N24,36,Delivering stool samples,Non-Clinical,6
 N23,34,Inquiry about stool test results,Non-Clinical,C32,39,Rectal blood loss and mucus,Clinical,6
@@ -3364,7 +3364,7 @@ N11,42,"Acknowledgement (fine, agreed)",Non-Clinical,N20,94,Telephone consultati
 N11,42,"Acknowledgement (fine, agreed)",Non-Clinical,N32,124,Mail/letters received and noted,Non-Clinical,6
 N11,42,"Acknowledgement (fine, agreed)",Non-Clinical,N42,139,Message sent or not received,Non-Clinical,6
 N11,42,"Acknowledgement (fine, agreed)",Non-Clinical,C57,151,"Inflammation (bowel, bladder, teeth)",Clinical,6
-N11,42,"Acknowledgement (fine, agreed)",Non-Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,6
+N11,42,"Acknowledgement (fine, agreed)",Non-Clinical,C50,153,Bowel complaints and diarrhea,Clinical,6
 N11,42,"Acknowledgement (fine, agreed)",Non-Clinical,C35,163,"Unclear (started, sample pot, hard pieces)",Clinical,6
 C12,43,"Mucus, blood and abdominal pain",Clinical,C46,72,COVID-19 risk group and measures,Clinical,6
 C12,43,"Mucus, blood and abdominal pain",Clinical,N18,85,Agreeing to a proposal or participation,Non-Clinical,6
@@ -3406,7 +3406,7 @@ C44,53,Analgesics,Clinical,N30,75,Keeping informed,Non-Clinical,6
 C44,53,Analgesics,Clinical,N25,77,Hoping for help/clarity,Non-Clinical,6
 C44,53,Analgesics,Clinical,C40,82,Budesonide/purinethol start and stop,Clinical,6
 C44,53,Analgesics,Clinical,N20,94,Telephone consultation with a care provider,Non-Clinical,6
-C44,53,Analgesics,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,6
+C44,53,Analgesics,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,6
 C44,53,Analgesics,Clinical,N22,173,Asking a question,Non-Clinical,6
 N10,57,"Planning (next days, weekend)",Non-Clinical,N28,76,Things that went wrong / misunderstandings,Non-Clinical,6
 N10,57,"Planning (next days, weekend)",Non-Clinical,C40,82,Budesonide/purinethol start and stop,Clinical,6
@@ -3445,7 +3445,7 @@ N17,65,Things that went wrong,Non-Clinical,C90,140,Attachments and photos,Clinic
 N17,65,Things that went wrong,Non-Clinical,C85,141,Stress,Clinical,6
 N34,66,Waiting for a call,Non-Clinical,N25,77,Hoping for help/clarity,Non-Clinical,6
 N34,66,Waiting for a call,Non-Clinical,C92,131,Dietitian,Clinical,6
-N34,66,Waiting for a call,Non-Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,6
+N34,66,Waiting for a call,Non-Clinical,C50,153,Bowel complaints and diarrhea,Clinical,6
 C69,69,Thiosix and calcium prescription,Clinical,C35,163,"Unclear (started, sample pot, hard pieces)",Clinical,6
 C56,70,Bowel examination scheduling,Clinical,C43,95,Dosage and intake,Clinical,6
 C56,70,Bowel examination scheduling,Clinical,N36,112,Timing questions,Non-Clinical,6
@@ -3512,7 +3512,7 @@ C58,91,Acid inhibitors (PPIs),Clinical,C66,132,Dosage and tapering,Clinical,6
 C58,91,Acid inhibitors (PPIs),Clinical,C54,158,"Nausea, vomiting and appetite",Clinical,6
 C34,92,Pain (general),Clinical,N20,94,Telephone consultation with a care provider,Non-Clinical,6
 C34,92,Pain (general),Clinical,C87,147,Surgery and stoma,Clinical,6
-C34,92,Pain (general),Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,6
+C34,92,Pain (general),Clinical,C50,153,Bowel complaints and diarrhea,Clinical,6
 C77,93,COVID-19 infection and testing,Clinical,N22,173,Asking a question,Non-Clinical,6
 N20,94,Telephone consultation with a care provider,Non-Clinical,N27,99,Dates and date of birth,Non-Clinical,6
 N20,94,Telephone consultation with a care provider,Non-Clinical,C70,114,Stool frequency,Clinical,6
@@ -3521,7 +3521,7 @@ C43,95,Dosage and intake,Clinical,C67,109,Stopping or tapering (incl. smoking),C
 C43,95,Dosage and intake,Clinical,C75,144,Collecting medication,Clinical,6
 C53,97,Pentasa/mesalazine,Clinical,C75,144,Collecting medication,Clinical,6
 N27,99,Dates and date of birth,Non-Clinical,N55,133,QuantOnCal app (calprotectin home test),Non-Clinical,6
-C80,104,Weight change,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,6
+C80,104,Weight change,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,6
 C80,104,Weight change,Clinical,C51,160,Night-time symptoms and sleep,Clinical,6
 C80,104,Weight change,Clinical,C35,163,"Unclear (started, sample pot, hard pieces)",Clinical,6
 C80,104,Weight change,Clinical,N22,173,Asking a question,Non-Clinical,6
@@ -3538,7 +3538,7 @@ C60,111,Inflammation and flares,Clinical,C61,120,Contact if symptoms change,Clin
 C60,111,Inflammation and flares,Clinical,C55,154,Bowel complaints and their cause,Clinical,6
 C60,111,Inflammation and flares,Clinical,C52,161,Stopping medication,Clinical,6
 N50,113,Home test app: download and phones,Non-Clinical,N38,149,Finding documents,Non-Clinical,6
-C70,114,Stool frequency,Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,6
+C70,114,Stool frequency,Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,6
 C70,114,Stool frequency,Clinical,C57,151,"Inflammation (bowel, bladder, teeth)",Clinical,6
 C70,114,Stool frequency,Clinical,C35,163,"Unclear (started, sample pot, hard pieces)",Clinical,6
 C65,117,Pregnancy,Clinical,C83,152,Bowel activity,Clinical,6
@@ -3559,16 +3559,16 @@ N32,124,Mail/letters received and noted,Non-Clinical,N47,157,Follow-up (check-up
 N32,124,Mail/letters received and noted,Non-Clinical,C35,163,"Unclear (started, sample pot, hard pieces)",Clinical,6
 C82,127,Injection technique and site,Clinical,N22,173,Asking a question,Non-Clinical,6
 N51,128,Asking a question,Non-Clinical,N22,173,Asking a question,Non-Clinical,6
-C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,C35,163,"Unclear (started, sample pot, hard pieces)",Clinical,6
+C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,C35,163,"Unclear (started, sample pot, hard pieces)",Clinical,6
 N53,138,Having heard news,Non-Clinical,C73,171,Recent outpatient visit,Clinical,6
-C85,141,Stress,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,6
-C79,148,Worsening symptoms and contact,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,6
+C85,141,Stress,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,6
+C79,148,Worsening symptoms and contact,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,6
 N26,150,Request to discuss options,Non-Clinical,C86,166,Insurance and applications,Clinical,6
 N26,150,Request to discuss options,Non-Clinical,N46,168,Message reminders and follow-ups,Non-Clinical,6
-C57,151,"Inflammation (bowel, bladder, teeth)",Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,6
+C57,151,"Inflammation (bowel, bladder, teeth)",Clinical,C50,153,Bowel complaints and diarrhea,Clinical,6
 C57,151,"Inflammation (bowel, bladder, teeth)",Clinical,C35,163,"Unclear (started, sample pot, hard pieces)",Clinical,6
-C50,153,Bowel complaints and diarrhoea,Clinical,C51,160,Night-time symptoms and sleep,Clinical,6
-C50,153,Bowel complaints and diarrhoea,Clinical,N46,168,Message reminders and follow-ups,Non-Clinical,6
+C50,153,Bowel complaints and diarrhea,Clinical,C51,160,Night-time symptoms and sleep,Clinical,6
+C50,153,Bowel complaints and diarrhea,Clinical,N46,168,Message reminders and follow-ups,Non-Clinical,6
 C54,158,"Nausea, vomiting and appetite",Clinical,C35,163,"Unclear (started, sample pot, hard pieces)",Clinical,6
 C54,158,"Nausea, vomiting and appetite",Clinical,N44,164,Asking a question,Non-Clinical,6
 C73,171,Recent outpatient visit,Clinical,N22,173,Asking a question,Non-Clinical,6
@@ -3586,7 +3586,7 @@ N2,2,Inquiry about results (incl. drug levels),Non-Clinical,C70,114,Stool freque
 N2,2,Inquiry about results (incl. drug levels),Non-Clinical,N55,133,QuantOnCal app (calprotectin home test),Non-Clinical,5
 N2,2,Inquiry about results (incl. drug levels),Non-Clinical,C85,141,Stress,Clinical,5
 N2,2,Inquiry about results (incl. drug levels),Non-Clinical,C79,148,Worsening symptoms and contact,Clinical,5
-N2,2,Inquiry about results (incl. drug levels),Non-Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,5
+N2,2,Inquiry about results (incl. drug levels),Non-Clinical,C50,153,Bowel complaints and diarrhea,Clinical,5
 N2,2,Inquiry about results (incl. drug levels),Non-Clinical,C93,155,Stoma complications,Clinical,5
 N2,2,Inquiry about results (incl. drug levels),Non-Clinical,C54,158,"Nausea, vomiting and appetite",Clinical,5
 N2,2,Inquiry about results (incl. drug levels),Non-Clinical,C35,163,"Unclear (started, sample pot, hard pieces)",Clinical,5
@@ -3606,7 +3606,7 @@ C4,4,Humira/adalimumab injections,Clinical,C29,88,Ordering prescriptions,Clinica
 C4,4,Humira/adalimumab injections,Clinical,C58,91,Acid inhibitors (PPIs),Clinical,5
 C4,4,Humira/adalimumab injections,Clinical,C43,95,Dosage and intake,Clinical,5
 C4,4,Humira/adalimumab injections,Clinical,C80,104,Weight change,Clinical,5
-C4,4,Humira/adalimumab injections,Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,5
+C4,4,Humira/adalimumab injections,Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,5
 C4,4,Humira/adalimumab injections,Clinical,N42,139,Message sent or not received,Non-Clinical,5
 C4,4,Humira/adalimumab injections,Clinical,C90,140,Attachments and photos,Clinical,5
 C4,4,Humira/adalimumab injections,Clinical,C57,151,"Inflammation (bowel, bladder, teeth)",Clinical,5
@@ -3632,7 +3632,7 @@ C6,6,Calprotectin home test results,Clinical,C45,90,Joint pain,Clinical,5
 C6,6,Calprotectin home test results,Clinical,C71,118,"Ultrasound, chest X-ray and CT",Clinical,5
 C6,6,Calprotectin home test results,Clinical,N48,130,Inquiry about Humira drug level results,Non-Clinical,5
 C6,6,Calprotectin home test results,Clinical,C66,132,Dosage and tapering,Clinical,5
-C6,6,Calprotectin home test results,Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,5
+C6,6,Calprotectin home test results,Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,5
 C6,6,Calprotectin home test results,Clinical,N42,139,Message sent or not received,Non-Clinical,5
 C6,6,Calprotectin home test results,Clinical,C54,158,"Nausea, vomiting and appetite",Clinical,5
 C6,6,Calprotectin home test results,Clinical,N46,168,Message reminders and follow-ups,Non-Clinical,5
@@ -3642,7 +3642,7 @@ C5,7,"IBD (Crohn's disease, ulcerative colitis)",Clinical,N23,34,Inquiry about s
 C5,7,"IBD (Crohn's disease, ulcerative colitis)",Clinical,N39,105,Appointments scheduled/confirmed,Non-Clinical,5
 C5,7,"IBD (Crohn's disease, ulcerative colitis)",Clinical,C89,121,Blood results are fine,Clinical,5
 C5,7,"IBD (Crohn's disease, ulcerative colitis)",Clinical,N51,128,Asking a question,Non-Clinical,5
-C5,7,"IBD (Crohn's disease, ulcerative colitis)",Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,5
+C5,7,"IBD (Crohn's disease, ulcerative colitis)",Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,5
 C5,7,"IBD (Crohn's disease, ulcerative colitis)",Clinical,C83,152,Bowel activity,Clinical,5
 C5,7,"IBD (Crohn's disease, ulcerative colitis)",Clinical,C93,155,Stoma complications,Clinical,5
 C5,7,"IBD (Crohn's disease, ulcerative colitis)",Clinical,C73,171,Recent outpatient visit,Clinical,5
@@ -3678,7 +3678,7 @@ C3,11,Medication use and side effects,Clinical,C48,52,Purinethol prescription,Cl
 C3,11,Medication use and side effects,Clinical,N31,71,Letters/emails received,Non-Clinical,5
 C3,11,Medication use and side effects,Clinical,N41,86,Phone/fax number and reachability,Non-Clinical,5
 C3,11,Medication use and side effects,Clinical,N43,116,"Collecting items (counter, tomorrow)",Non-Clinical,5
-C3,11,Medication use and side effects,Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,5
+C3,11,Medication use and side effects,Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,5
 C3,11,Medication use and side effects,Clinical,N54,165,"Questions (incl. UWV, personal)",Non-Clinical,5
 C2,12,Abdominal pain,Clinical,C30,47,Pharmacy and prescriptions,Clinical,5
 C2,12,Abdominal pain,Clinical,C69,69,Thiosix and calcium prescription,Clinical,5
@@ -3814,7 +3814,7 @@ N13,24,Missed calls,Non-Clinical,C67,109,Stopping or tapering (incl. smoking),Cl
 N13,24,Missed calls,Non-Clinical,N36,112,Timing questions,Non-Clinical,5
 N13,24,Missed calls,Non-Clinical,N43,116,"Collecting items (counter, tomorrow)",Non-Clinical,5
 N13,24,Missed calls,Non-Clinical,C83,152,Bowel activity,Clinical,5
-N13,24,Missed calls,Non-Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,5
+N13,24,Missed calls,Non-Clinical,C50,153,Bowel complaints and diarrhea,Clinical,5
 N13,24,Missed calls,Non-Clinical,C54,158,"Nausea, vomiting and appetite",Clinical,5
 C25,25,Vaccinations,Clinical,N41,86,Phone/fax number and reachability,Non-Clinical,5
 C25,25,Vaccinations,Clinical,C77,93,COVID-19 infection and testing,Clinical,5
@@ -3854,7 +3854,7 @@ C21,29,Fatigue and sleep,Clinical,C58,91,Acid inhibitors (PPIs),Clinical,5
 C21,29,Fatigue and sleep,Clinical,C64,108,Symptoms and feeling well/unwell,Clinical,5
 C21,29,Fatigue and sleep,Clinical,C71,118,"Ultrasound, chest X-ray and CT",Clinical,5
 C21,29,Fatigue and sleep,Clinical,C89,121,Blood results are fine,Clinical,5
-C21,29,Fatigue and sleep,Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,5
+C21,29,Fatigue and sleep,Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,5
 C21,29,Fatigue and sleep,Clinical,C79,148,Worsening symptoms and contact,Clinical,5
 N19,30,Travel and holidays,Non-Clinical,N24,36,Delivering stool samples,Non-Clinical,5
 N19,30,Travel and holidays,Non-Clinical,C20,37,Enemas and laxatives,Clinical,5
@@ -3987,7 +3987,7 @@ N11,42,"Acknowledgement (fine, agreed)",Non-Clinical,C80,104,Weight change,Clini
 N11,42,"Acknowledgement (fine, agreed)",Non-Clinical,C64,108,Symptoms and feeling well/unwell,Clinical,5
 N11,42,"Acknowledgement (fine, agreed)",Non-Clinical,C41,110,"Work, school and sick leave",Clinical,5
 N11,42,"Acknowledgement (fine, agreed)",Non-Clinical,C61,120,Contact if symptoms change,Clinical,5
-N11,42,"Acknowledgement (fine, agreed)",Non-Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,5
+N11,42,"Acknowledgement (fine, agreed)",Non-Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,5
 N11,42,"Acknowledgement (fine, agreed)",Non-Clinical,C85,141,Stress,Clinical,5
 N11,42,"Acknowledgement (fine, agreed)",Non-Clinical,C93,155,Stoma complications,Clinical,5
 N11,42,"Acknowledgement (fine, agreed)",Non-Clinical,N47,157,Follow-up (check-up) appointments,Non-Clinical,5
@@ -4041,7 +4041,7 @@ C16,50,Pharmacy and prescriptions,Clinical,C49,89,Hoping for improvement,Clinica
 C16,50,Pharmacy and prescriptions,Clinical,N42,139,Message sent or not received,Non-Clinical,5
 C16,50,Pharmacy and prescriptions,Clinical,C52,161,Stopping medication,Clinical,5
 C31,51,Hospital admission,Clinical,C71,118,"Ultrasound, chest X-ray and CT",Clinical,5
-C31,51,Hospital admission,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,5
+C31,51,Hospital admission,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,5
 C31,51,Hospital admission,Clinical,C55,154,Bowel complaints and their cause,Clinical,5
 C44,53,Analgesics,Clinical,N10,57,"Planning (next days, weekend)",Non-Clinical,5
 C44,53,Analgesics,Clinical,N18,85,Agreeing to a proposal or participation,Non-Clinical,5
@@ -4151,11 +4151,11 @@ N28,76,Things that went wrong / misunderstandings,Non-Clinical,N37,80,Periodic q
 N28,76,Things that went wrong / misunderstandings,Non-Clinical,C40,82,Budesonide/purinethol start and stop,Clinical,5
 N28,76,Things that went wrong / misunderstandings,Non-Clinical,C80,104,Weight change,Clinical,5
 N28,76,Things that went wrong / misunderstandings,Non-Clinical,C61,120,Contact if symptoms change,Clinical,5
-N28,76,Things that went wrong / misunderstandings,Non-Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,5
+N28,76,Things that went wrong / misunderstandings,Non-Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,5
 N25,77,Hoping for help/clarity,Non-Clinical,N32,124,Mail/letters received and noted,Non-Clinical,5
 N25,77,Hoping for help/clarity,Non-Clinical,N51,128,Asking a question,Non-Clinical,5
-N25,77,Hoping for help/clarity,Non-Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,5
-N25,77,Hoping for help/clarity,Non-Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,5
+N25,77,Hoping for help/clarity,Non-Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,5
+N25,77,Hoping for help/clarity,Non-Clinical,C50,153,Bowel complaints and diarrhea,Clinical,5
 N25,77,Hoping for help/clarity,Non-Clinical,C51,160,Night-time symptoms and sleep,Clinical,5
 N25,77,Hoping for help/clarity,Non-Clinical,N46,168,Message reminders and follow-ups,Non-Clinical,5
 C42,78,Antibiotics and infections,Clinical,N49,98,Apologies,Non-Clinical,5
@@ -4179,7 +4179,7 @@ N18,85,Agreeing to a proposal or participation,Non-Clinical,C41,110,"Work, schoo
 N18,85,Agreeing to a proposal or participation,Non-Clinical,C63,122,"Ointments, creams and drops",Clinical,5
 N18,85,Agreeing to a proposal or participation,Non-Clinical,N42,139,Message sent or not received,Non-Clinical,5
 N18,85,Agreeing to a proposal or participation,Non-Clinical,C54,158,"Nausea, vomiting and appetite",Clinical,5
-N41,86,Phone/fax number and reachability,Non-Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,5
+N41,86,Phone/fax number and reachability,Non-Clinical,C50,153,Bowel complaints and diarrhea,Clinical,5
 C68,87,Endoscopy sedation and anaesthesia,Clinical,N36,112,Timing questions,Non-Clinical,5
 C68,87,Endoscopy sedation and anaesthesia,Clinical,C93,155,Stoma complications,Clinical,5
 C68,87,Endoscopy sedation and anaesthesia,Clinical,N46,168,Message reminders and follow-ups,Non-Clinical,5
@@ -4187,11 +4187,11 @@ C68,87,Endoscopy sedation and anaesthesia,Clinical,N22,173,Asking a question,Non
 C29,88,Ordering prescriptions,Clinical,N26,150,Request to discuss options,Non-Clinical,5
 C49,89,Hoping for improvement,Clinical,C60,111,Inflammation and flares,Clinical,5
 C49,89,Hoping for improvement,Clinical,N42,139,Message sent or not received,Non-Clinical,5
-C49,89,Hoping for improvement,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,5
+C49,89,Hoping for improvement,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,5
 C45,90,Joint pain,Clinical,C58,91,Acid inhibitors (PPIs),Clinical,5
 C45,90,Joint pain,Clinical,N27,99,Dates and date of birth,Non-Clinical,5
 C45,90,Joint pain,Clinical,C79,148,Worsening symptoms and contact,Clinical,5
-C45,90,Joint pain,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,5
+C45,90,Joint pain,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,5
 C45,90,Joint pain,Clinical,C51,160,Night-time symptoms and sleep,Clinical,5
 C45,90,Joint pain,Clinical,C52,161,Stopping medication,Clinical,5
 C58,91,Acid inhibitors (PPIs),Clinical,C67,109,Stopping or tapering (incl. smoking),Clinical,5
@@ -4207,7 +4207,7 @@ C43,95,Dosage and intake,Clinical,C52,161,Stopping medication,Clinical,5
 C53,97,Pentasa/mesalazine,Clinical,N27,99,Dates and date of birth,Non-Clinical,5
 C53,97,Pentasa/mesalazine,Clinical,C64,108,Symptoms and feeling well/unwell,Clinical,5
 C53,97,Pentasa/mesalazine,Clinical,C66,132,Dosage and tapering,Clinical,5
-C53,97,Pentasa/mesalazine,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,5
+C53,97,Pentasa/mesalazine,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,5
 C53,97,Pentasa/mesalazine,Clinical,C52,161,Stopping medication,Clinical,5
 N49,98,Apologies,Non-Clinical,C64,108,Symptoms and feeling well/unwell,Clinical,5
 N49,98,Apologies,Non-Clinical,C41,110,"Work, school and sick leave",Clinical,5
@@ -4241,17 +4241,17 @@ N50,113,Home test app: download and phones,Non-Clinical,N55,133,QuantOnCal app (
 C70,114,Stool frequency,Clinical,C85,141,Stress,Clinical,5
 C70,114,Stool frequency,Clinical,C52,161,Stopping medication,Clinical,5
 C72,119,Urine and bladder infection,Clinical,N46,168,Message reminders and follow-ups,Non-Clinical,5
-C61,120,Contact if symptoms change,Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,5
+C61,120,Contact if symptoms change,Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,5
 C61,120,Contact if symptoms change,Clinical,C55,154,Bowel complaints and their cause,Clinical,5
 C89,121,Blood results are fine,Clinical,C51,160,Night-time symptoms and sleep,Clinical,5
 C63,122,"Ointments, creams and drops",Clinical,C84,170,Infusion side effects,Clinical,5
 N32,124,Mail/letters received and noted,Non-Clinical,N38,149,Finding documents,Non-Clinical,5
 N32,124,Mail/letters received and noted,Non-Clinical,C86,166,Insurance and applications,Clinical,5
-C66,132,Dosage and tapering,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,5
+C66,132,Dosage and tapering,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,5
 C66,132,Dosage and tapering,Clinical,C35,163,"Unclear (started, sample pot, hard pieces)",Clinical,5
 N55,133,QuantOnCal app (calprotectin home test),Non-Clinical,N22,173,Asking a question,Non-Clinical,5
-C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,C57,151,"Inflammation (bowel, bladder, teeth)",Clinical,5
-C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,C51,160,Night-time symptoms and sleep,Clinical,5
+C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,C57,151,"Inflammation (bowel, bladder, teeth)",Clinical,5
+C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,C51,160,Night-time symptoms and sleep,Clinical,5
 C90,140,Attachments and photos,Clinical,C35,163,"Unclear (started, sample pot, hard pieces)",Clinical,5
 C85,141,Stress,Clinical,C35,163,"Unclear (started, sample pot, hard pieces)",Clinical,5
 C85,141,Stress,Clinical,N46,168,Message reminders and follow-ups,Non-Clinical,5
@@ -4263,7 +4263,7 @@ N26,150,Request to discuss options,Non-Clinical,C52,161,Stopping medication,Clin
 N26,150,Request to discuss options,Non-Clinical,C35,163,"Unclear (started, sample pot, hard pieces)",Clinical,5
 N26,150,Request to discuss options,Non-Clinical,N44,164,Asking a question,Non-Clinical,5
 C57,151,"Inflammation (bowel, bladder, teeth)",Clinical,N46,168,Message reminders and follow-ups,Non-Clinical,5
-C83,152,Bowel activity,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,5
+C83,152,Bowel activity,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,5
 C83,152,Bowel activity,Clinical,C54,158,"Nausea, vomiting and appetite",Clinical,5
 C83,152,Bowel activity,Clinical,C52,161,Stopping medication,Clinical,5
 C51,160,Night-time symptoms and sleep,Clinical,N44,164,Asking a question,Non-Clinical,5
@@ -4285,7 +4285,7 @@ N2,2,Inquiry about results (incl. drug levels),Non-Clinical,C80,104,Weight chang
 N2,2,Inquiry about results (incl. drug levels),Non-Clinical,N43,116,"Collecting items (counter, tomorrow)",Non-Clinical,4
 N2,2,Inquiry about results (incl. drug levels),Non-Clinical,C63,122,"Ointments, creams and drops",Clinical,4
 N2,2,Inquiry about results (incl. drug levels),Non-Clinical,C88,129,Corticosteroid suppositories,Clinical,4
-N2,2,Inquiry about results (incl. drug levels),Non-Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,4
+N2,2,Inquiry about results (incl. drug levels),Non-Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,4
 N2,2,Inquiry about results (incl. drug levels),Non-Clinical,N42,139,Message sent or not received,Non-Clinical,4
 N2,2,Inquiry about results (incl. drug levels),Non-Clinical,C90,140,Attachments and photos,Clinical,4
 N2,2,Inquiry about results (incl. drug levels),Non-Clinical,C83,152,Bowel activity,Clinical,4
@@ -4480,10 +4480,10 @@ C15,21,Injections (schedule),Clinical,N43,116,"Collecting items (counter, tomorr
 C15,21,Injections (schedule),Clinical,C65,117,Pregnancy,Clinical,4
 C15,21,Injections (schedule),Clinical,N32,124,Mail/letters received and noted,Non-Clinical,4
 C15,21,Injections (schedule),Clinical,N51,128,Asking a question,Non-Clinical,4
-C15,21,Injections (schedule),Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,4
+C15,21,Injections (schedule),Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,4
 C15,21,Injections (schedule),Clinical,C91,142,Inflammatory markers,Clinical,4
 C15,21,Injections (schedule),Clinical,N38,149,Finding documents,Non-Clinical,4
-C15,21,Injections (schedule),Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,4
+C15,21,Injections (schedule),Clinical,C50,153,Bowel complaints and diarrhea,Clinical,4
 C15,21,Injections (schedule),Clinical,C52,161,Stopping medication,Clinical,4
 C15,21,Injections (schedule),Clinical,N44,164,Asking a question,Non-Clinical,4
 N15,22,Inquiry about blood results,Non-Clinical,C8,23,"Duration (months, years)",Clinical,4
@@ -4683,7 +4683,7 @@ C36,40,Lab values (incl. liver),Clinical,N32,124,Mail/letters received and noted
 C36,40,Lab values (incl. liver),Clinical,C82,127,Injection technique and site,Clinical,4
 C36,40,Lab values (incl. liver),Clinical,N51,128,Asking a question,Non-Clinical,4
 C36,40,Lab values (incl. liver),Clinical,C79,148,Worsening symptoms and contact,Clinical,4
-C36,40,Lab values (incl. liver),Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,4
+C36,40,Lab values (incl. liver),Clinical,C50,153,Bowel complaints and diarrhea,Clinical,4
 C36,40,Lab values (incl. liver),Clinical,N54,165,"Questions (incl. UWV, personal)",Non-Clinical,4
 N16,41,What can be done about this,Non-Clinical,N34,66,Waiting for a call,Non-Clinical,4
 N16,41,What can be done about this,Non-Clinical,C56,70,Bowel examination scheduling,Clinical,4
@@ -4804,7 +4804,7 @@ N10,57,"Planning (next days, weekend)",Non-Clinical,N39,105,Appointments schedul
 N10,57,"Planning (next days, weekend)",Non-Clinical,C67,109,Stopping or tapering (incl. smoking),Clinical,4
 N10,57,"Planning (next days, weekend)",Non-Clinical,N50,113,Home test app: download and phones,Non-Clinical,4
 N10,57,"Planning (next days, weekend)",Non-Clinical,C89,121,Blood results are fine,Clinical,4
-N10,57,"Planning (next days, weekend)",Non-Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,4
+N10,57,"Planning (next days, weekend)",Non-Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,4
 N10,57,"Planning (next days, weekend)",Non-Clinical,C75,144,Collecting medication,Clinical,4
 N10,57,"Planning (next days, weekend)",Non-Clinical,C87,147,Surgery and stoma,Clinical,4
 N10,57,"Planning (next days, weekend)",Non-Clinical,C79,148,Worsening symptoms and contact,Clinical,4
@@ -4891,7 +4891,7 @@ C46,72,COVID-19 risk group and measures,Clinical,N27,99,Dates and date of birth,
 C46,72,COVID-19 risk group and measures,Clinical,N39,105,Appointments scheduled/confirmed,Non-Clinical,4
 C46,72,COVID-19 risk group and measures,Clinical,N32,124,Mail/letters received and noted,Non-Clinical,4
 C46,72,COVID-19 risk group and measures,Clinical,C79,148,Worsening symptoms and contact,Clinical,4
-C46,72,COVID-19 risk group and measures,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,4
+C46,72,COVID-19 risk group and measures,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,4
 C46,72,COVID-19 risk group and measures,Clinical,N44,164,Asking a question,Non-Clinical,4
 C27,73,"Medication supply (tablets, suppositories)",Clinical,C68,87,Endoscopy sedation and anaesthesia,Clinical,4
 C27,73,"Medication supply (tablets, suppositories)",Clinical,N27,99,Dates and date of birth,Non-Clinical,4
@@ -4952,7 +4952,7 @@ C40,82,Budesonide/purinethol start and stop,Clinical,C61,120,Contact if symptoms
 C40,82,Budesonide/purinethol start and stop,Clinical,C63,122,"Ointments, creams and drops",Clinical,4
 C40,82,Budesonide/purinethol start and stop,Clinical,C88,129,Corticosteroid suppositories,Clinical,4
 C40,82,Budesonide/purinethol start and stop,Clinical,C91,142,Inflammatory markers,Clinical,4
-C40,82,Budesonide/purinethol start and stop,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,4
+C40,82,Budesonide/purinethol start and stop,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,4
 C40,82,Budesonide/purinethol start and stop,Clinical,N44,164,Asking a question,Non-Clinical,4
 N40,83,Telephone reachability (times of day),Non-Clinical,C34,92,Pain (general),Clinical,4
 N40,83,Telephone reachability (times of day),Non-Clinical,N20,94,Telephone consultation with a care provider,Non-Clinical,4
@@ -4990,7 +4990,7 @@ C49,89,Hoping for improvement,Clinical,C70,114,Stool frequency,Clinical,4
 C49,89,Hoping for improvement,Clinical,C61,120,Contact if symptoms change,Clinical,4
 C49,89,Hoping for improvement,Clinical,C88,129,Corticosteroid suppositories,Clinical,4
 C49,89,Hoping for improvement,Clinical,C66,132,Dosage and tapering,Clinical,4
-C49,89,Hoping for improvement,Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,4
+C49,89,Hoping for improvement,Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,4
 C49,89,Hoping for improvement,Clinical,N47,157,Follow-up (check-up) appointments,Non-Clinical,4
 C49,89,Hoping for improvement,Clinical,C52,161,Stopping medication,Clinical,4
 C45,90,Joint pain,Clinical,C43,95,Dosage and intake,Clinical,4
@@ -5022,7 +5022,7 @@ N20,94,Telephone consultation with a care provider,Non-Clinical,N48,130,Inquiry 
 N20,94,Telephone consultation with a care provider,Non-Clinical,C66,132,Dosage and tapering,Clinical,4
 N20,94,Telephone consultation with a care provider,Non-Clinical,N38,149,Finding documents,Non-Clinical,4
 N20,94,Telephone consultation with a care provider,Non-Clinical,C57,151,"Inflammation (bowel, bladder, teeth)",Clinical,4
-N20,94,Telephone consultation with a care provider,Non-Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,4
+N20,94,Telephone consultation with a care provider,Non-Clinical,C50,153,Bowel complaints and diarrhea,Clinical,4
 N20,94,Telephone consultation with a care provider,Non-Clinical,C55,154,Bowel complaints and their cause,Clinical,4
 N20,94,Telephone consultation with a care provider,Non-Clinical,C35,163,"Unclear (started, sample pot, hard pieces)",Clinical,4
 N20,94,Telephone consultation with a care provider,Non-Clinical,N54,165,"Questions (incl. UWV, personal)",Non-Clinical,4
@@ -5095,7 +5095,7 @@ C92,131,Dietitian,Clinical,C57,151,"Inflammation (bowel, bladder, teeth)",Clinic
 C66,132,Dosage and tapering,Clinical,C75,144,Collecting medication,Clinical,4
 C66,132,Dosage and tapering,Clinical,C52,161,Stopping medication,Clinical,4
 N55,133,QuantOnCal app (calprotectin home test),Non-Clinical,N38,149,Finding documents,Non-Clinical,4
-C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,C79,148,Worsening symptoms and contact,Clinical,4
+C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,C79,148,Worsening symptoms and contact,Clinical,4
 N53,138,Having heard news,Non-Clinical,N26,150,Request to discuss options,Non-Clinical,4
 N53,138,Having heard news,Non-Clinical,N47,157,Follow-up (check-up) appointments,Non-Clinical,4
 N42,139,Message sent or not received,Non-Clinical,C93,155,Stoma complications,Clinical,4
@@ -5122,7 +5122,7 @@ C57,151,"Inflammation (bowel, bladder, teeth)",Clinical,N22,173,Asking a questio
 C83,152,Bowel activity,Clinical,C55,154,Bowel complaints and their cause,Clinical,4
 C83,152,Bowel activity,Clinical,C51,160,Night-time symptoms and sleep,Clinical,4
 C83,152,Bowel activity,Clinical,C73,171,Recent outpatient visit,Clinical,4
-C50,153,Bowel complaints and diarrhoea,Clinical,C73,171,Recent outpatient visit,Clinical,4
+C50,153,Bowel complaints and diarrhea,Clinical,C73,171,Recent outpatient visit,Clinical,4
 C55,154,Bowel complaints and their cause,Clinical,C93,155,Stoma complications,Clinical,4
 C55,154,Bowel complaints and their cause,Clinical,C52,161,Stopping medication,Clinical,4
 C55,154,Bowel complaints and their cause,Clinical,N46,168,Message reminders and follow-ups,Non-Clinical,4
@@ -5226,7 +5226,7 @@ N6,10,Sending documents,Non-Clinical,C65,117,Pregnancy,Clinical,3
 N6,10,Sending documents,Non-Clinical,C72,119,Urine and bladder infection,Clinical,3
 N6,10,Sending documents,Non-Clinical,C61,120,Contact if symptoms change,Clinical,3
 N6,10,Sending documents,Non-Clinical,C89,121,Blood results are fine,Clinical,3
-N6,10,Sending documents,Non-Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,3
+N6,10,Sending documents,Non-Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,3
 N6,10,Sending documents,Non-Clinical,C85,141,Stress,Clinical,3
 N6,10,Sending documents,Non-Clinical,C93,155,Stoma complications,Clinical,3
 C3,11,Medication use and side effects,Clinical,N33,49,Inquiry about blood/stool results,Non-Clinical,3
@@ -5264,7 +5264,7 @@ C17,14,Endoscopy scheduling,Clinical,C53,97,Pentasa/mesalazine,Clinical,3
 C17,14,Endoscopy scheduling,Clinical,N43,116,"Collecting items (counter, tomorrow)",Non-Clinical,3
 C17,14,Endoscopy scheduling,Clinical,C72,119,Urine and bladder infection,Clinical,3
 C17,14,Endoscopy scheduling,Clinical,C78,143,Pharmacy and prescriptions,Clinical,3
-C17,14,Endoscopy scheduling,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,3
+C17,14,Endoscopy scheduling,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,3
 C17,14,Endoscopy scheduling,Clinical,C52,161,Stopping medication,Clinical,3
 C17,14,Endoscopy scheduling,Clinical,N54,165,"Questions (incl. UWV, personal)",Non-Clinical,3
 C14,15,"Iron, vitamins and folic acid",Clinical,C12,43,"Mucus, blood and abdominal pain",Clinical,3
@@ -5366,7 +5366,7 @@ N15,22,Inquiry about blood results,Non-Clinical,C41,110,"Work, school and sick l
 N15,22,Inquiry about blood results,Non-Clinical,N36,112,Timing questions,Non-Clinical,3
 N15,22,Inquiry about blood results,Non-Clinical,N32,124,Mail/letters received and noted,Non-Clinical,3
 N15,22,Inquiry about blood results,Non-Clinical,C82,127,Injection technique and site,Clinical,3
-N15,22,Inquiry about blood results,Non-Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,3
+N15,22,Inquiry about blood results,Non-Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,3
 N15,22,Inquiry about blood results,Non-Clinical,C90,140,Attachments and photos,Clinical,3
 N15,22,Inquiry about blood results,Non-Clinical,N26,150,Request to discuss options,Non-Clinical,3
 N15,22,Inquiry about blood results,Non-Clinical,C84,170,Infusion side effects,Clinical,3
@@ -5510,7 +5510,7 @@ N23,34,Inquiry about stool test results,Non-Clinical,C41,110,"Work, school and s
 N23,34,Inquiry about stool test results,Non-Clinical,C70,114,Stool frequency,Clinical,3
 N23,34,Inquiry about stool test results,Non-Clinical,C91,142,Inflammatory markers,Clinical,3
 N23,34,Inquiry about stool test results,Non-Clinical,C83,152,Bowel activity,Clinical,3
-N23,34,Inquiry about stool test results,Non-Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,3
+N23,34,Inquiry about stool test results,Non-Clinical,C50,153,Bowel complaints and diarrhea,Clinical,3
 N23,34,Inquiry about stool test results,Non-Clinical,C35,163,"Unclear (started, sample pot, hard pieces)",Clinical,3
 C28,35,"Eating, drinking and tube feeding",Clinical,C31,51,Hospital admission,Clinical,3
 C28,35,"Eating, drinking and tube feeding",Clinical,C56,70,Bowel examination scheduling,Clinical,3
@@ -5520,7 +5520,7 @@ C28,35,"Eating, drinking and tube feeding",Clinical,N45,103,Home test app: scann
 C28,35,"Eating, drinking and tube feeding",Clinical,C67,109,Stopping or tapering (incl. smoking),Clinical,3
 C28,35,"Eating, drinking and tube feeding",Clinical,N43,116,"Collecting items (counter, tomorrow)",Non-Clinical,3
 C28,35,"Eating, drinking and tube feeding",Clinical,C72,119,Urine and bladder infection,Clinical,3
-C28,35,"Eating, drinking and tube feeding",Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,3
+C28,35,"Eating, drinking and tube feeding",Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,3
 C28,35,"Eating, drinking and tube feeding",Clinical,C91,142,Inflammatory markers,Clinical,3
 C28,35,"Eating, drinking and tube feeding",Clinical,C87,147,Surgery and stoma,Clinical,3
 N24,36,Delivering stool samples,Non-Clinical,C30,47,Pharmacy and prescriptions,Clinical,3
@@ -5790,7 +5790,7 @@ C18,64,Cold symptoms,Clinical,C53,97,Pentasa/mesalazine,Clinical,3
 C18,64,Cold symptoms,Clinical,N27,99,Dates and date of birth,Non-Clinical,3
 C18,64,Cold symptoms,Clinical,N45,103,Home test app: scanning errors,Non-Clinical,3
 C18,64,Cold symptoms,Clinical,N48,130,Inquiry about Humira drug level results,Non-Clinical,3
-C18,64,Cold symptoms,Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,3
+C18,64,Cold symptoms,Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,3
 C18,64,Cold symptoms,Clinical,C90,140,Attachments and photos,Clinical,3
 C18,64,Cold symptoms,Clinical,C93,155,Stoma complications,Clinical,3
 C18,64,Cold symptoms,Clinical,N47,157,Follow-up (check-up) appointments,Non-Clinical,3
@@ -5818,13 +5818,13 @@ N34,66,Waiting for a call,Non-Clinical,N36,112,Timing questions,Non-Clinical,3
 N34,66,Waiting for a call,Non-Clinical,C72,119,Urine and bladder infection,Clinical,3
 N34,66,Waiting for a call,Non-Clinical,C89,121,Blood results are fine,Clinical,3
 N34,66,Waiting for a call,Non-Clinical,N32,124,Mail/letters received and noted,Non-Clinical,3
-N34,66,Waiting for a call,Non-Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,3
+N34,66,Waiting for a call,Non-Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,3
 N34,66,Waiting for a call,Non-Clinical,C85,141,Stress,Clinical,3
 N34,66,Waiting for a call,Non-Clinical,C52,161,Stopping medication,Clinical,3
 C69,69,Thiosix and calcium prescription,Clinical,C40,82,Budesonide/purinethol start and stop,Clinical,3
 C69,69,Thiosix and calcium prescription,Clinical,N27,99,Dates and date of birth,Non-Clinical,3
 C69,69,Thiosix and calcium prescription,Clinical,N32,124,Mail/letters received and noted,Non-Clinical,3
-C69,69,Thiosix and calcium prescription,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,3
+C69,69,Thiosix and calcium prescription,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,3
 C69,69,Thiosix and calcium prescription,Clinical,C55,154,Bowel complaints and their cause,Clinical,3
 C56,70,Bowel examination scheduling,Clinical,N41,86,Phone/fax number and reachability,Non-Clinical,3
 C56,70,Bowel examination scheduling,Clinical,C29,88,Ordering prescriptions,Clinical,3
@@ -5836,7 +5836,7 @@ C56,70,Bowel examination scheduling,Clinical,C72,119,Urine and bladder infection
 C56,70,Bowel examination scheduling,Clinical,N32,124,Mail/letters received and noted,Non-Clinical,3
 C56,70,Bowel examination scheduling,Clinical,C57,151,"Inflammation (bowel, bladder, teeth)",Clinical,3
 C56,70,Bowel examination scheduling,Clinical,C83,152,Bowel activity,Clinical,3
-C56,70,Bowel examination scheduling,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,3
+C56,70,Bowel examination scheduling,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,3
 C56,70,Bowel examination scheduling,Clinical,C35,163,"Unclear (started, sample pot, hard pieces)",Clinical,3
 C56,70,Bowel examination scheduling,Clinical,N44,164,Asking a question,Non-Clinical,3
 N31,71,Letters/emails received,Non-Clinical,N37,80,Periodic questionnaire,Non-Clinical,3
@@ -5868,13 +5868,13 @@ C27,73,"Medication supply (tablets, suppositories)",Clinical,C65,117,Pregnancy,C
 C27,73,"Medication supply (tablets, suppositories)",Clinical,C82,127,Injection technique and site,Clinical,3
 C27,73,"Medication supply (tablets, suppositories)",Clinical,C91,142,Inflammatory markers,Clinical,3
 C27,73,"Medication supply (tablets, suppositories)",Clinical,C78,143,Pharmacy and prescriptions,Clinical,3
-C27,73,"Medication supply (tablets, suppositories)",Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,3
+C27,73,"Medication supply (tablets, suppositories)",Clinical,C50,153,Bowel complaints and diarrhea,Clinical,3
 C27,73,"Medication supply (tablets, suppositories)",Clinical,N46,168,Message reminders and follow-ups,Non-Clinical,3
 N30,75,Keeping informed,Non-Clinical,C29,88,Ordering prescriptions,Clinical,3
 N30,75,Keeping informed,Non-Clinical,C58,91,Acid inhibitors (PPIs),Clinical,3
 N30,75,Keeping informed,Non-Clinical,N39,105,Appointments scheduled/confirmed,Non-Clinical,3
 N30,75,Keeping informed,Non-Clinical,C87,147,Surgery and stoma,Clinical,3
-N30,75,Keeping informed,Non-Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,3
+N30,75,Keeping informed,Non-Clinical,C50,153,Bowel complaints and diarrhea,Clinical,3
 N30,75,Keeping informed,Non-Clinical,C86,166,Insurance and applications,Clinical,3
 N30,75,Keeping informed,Non-Clinical,C84,170,Infusion side effects,Clinical,3
 N28,76,Things that went wrong / misunderstandings,Non-Clinical,C59,81,Research or screening participation,Clinical,3
@@ -5917,7 +5917,7 @@ N37,80,Periodic questionnaire,Non-Clinical,C64,108,Symptoms and feeling well/unw
 N37,80,Periodic questionnaire,Non-Clinical,N56,134,Periodic sessions / health check,Non-Clinical,3
 N37,80,Periodic questionnaire,Non-Clinical,C90,140,Attachments and photos,Clinical,3
 N37,80,Periodic questionnaire,Non-Clinical,C57,151,"Inflammation (bowel, bladder, teeth)",Clinical,3
-N37,80,Periodic questionnaire,Non-Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,3
+N37,80,Periodic questionnaire,Non-Clinical,C50,153,Bowel complaints and diarrhea,Clinical,3
 N37,80,Periodic questionnaire,Non-Clinical,N47,157,Follow-up (check-up) appointments,Non-Clinical,3
 N37,80,Periodic questionnaire,Non-Clinical,C52,161,Stopping medication,Clinical,3
 C59,81,Research or screening participation,Clinical,N18,85,Agreeing to a proposal or participation,Non-Clinical,3
@@ -5947,7 +5947,7 @@ N18,85,Agreeing to a proposal or participation,Non-Clinical,N54,165,"Questions (
 N41,86,Phone/fax number and reachability,Non-Clinical,N36,112,Timing questions,Non-Clinical,3
 N41,86,Phone/fax number and reachability,Non-Clinical,C70,114,Stool frequency,Clinical,3
 N41,86,Phone/fax number and reachability,Non-Clinical,N55,133,QuantOnCal app (calprotectin home test),Non-Clinical,3
-N41,86,Phone/fax number and reachability,Non-Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,3
+N41,86,Phone/fax number and reachability,Non-Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,3
 N41,86,Phone/fax number and reachability,Non-Clinical,C85,141,Stress,Clinical,3
 N41,86,Phone/fax number and reachability,Non-Clinical,N38,149,Finding documents,Non-Clinical,3
 N41,86,Phone/fax number and reachability,Non-Clinical,N26,150,Request to discuss options,Non-Clinical,3
@@ -6009,7 +6009,7 @@ N20,94,Telephone consultation with a care provider,Non-Clinical,C60,111,Inflamma
 N20,94,Telephone consultation with a care provider,Non-Clinical,C72,119,Urine and bladder infection,Clinical,3
 N20,94,Telephone consultation with a care provider,Non-Clinical,C63,122,"Ointments, creams and drops",Clinical,3
 N20,94,Telephone consultation with a care provider,Non-Clinical,N56,134,Periodic sessions / health check,Non-Clinical,3
-N20,94,Telephone consultation with a care provider,Non-Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,3
+N20,94,Telephone consultation with a care provider,Non-Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,3
 N20,94,Telephone consultation with a care provider,Non-Clinical,N42,139,Message sent or not received,Non-Clinical,3
 N20,94,Telephone consultation with a care provider,Non-Clinical,N44,164,Asking a question,Non-Clinical,3
 C43,95,Dosage and intake,Clinical,N49,98,Apologies,Non-Clinical,3
@@ -6017,7 +6017,7 @@ C43,95,Dosage and intake,Clinical,N39,105,Appointments scheduled/confirmed,Non-C
 C43,95,Dosage and intake,Clinical,C41,110,"Work, school and sick leave",Clinical,3
 C43,95,Dosage and intake,Clinical,C63,122,"Ointments, creams and drops",Clinical,3
 C43,95,Dosage and intake,Clinical,C88,129,Corticosteroid suppositories,Clinical,3
-C43,95,Dosage and intake,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,3
+C43,95,Dosage and intake,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,3
 C43,95,Dosage and intake,Clinical,C55,154,Bowel complaints and their cause,Clinical,3
 C43,95,Dosage and intake,Clinical,C35,163,"Unclear (started, sample pot, hard pieces)",Clinical,3
 C43,95,Dosage and intake,Clinical,N44,164,Asking a question,Non-Clinical,3
@@ -6048,7 +6048,7 @@ N39,105,Appointments scheduled/confirmed,Non-Clinical,C41,110,"Work, school and 
 N39,105,Appointments scheduled/confirmed,Non-Clinical,N51,128,Asking a question,Non-Clinical,3
 N39,105,Appointments scheduled/confirmed,Non-Clinical,N48,130,Inquiry about Humira drug level results,Non-Clinical,3
 N39,105,Appointments scheduled/confirmed,Non-Clinical,C79,148,Worsening symptoms and contact,Clinical,3
-N39,105,Appointments scheduled/confirmed,Non-Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,3
+N39,105,Appointments scheduled/confirmed,Non-Clinical,C50,153,Bowel complaints and diarrhea,Clinical,3
 N39,105,Appointments scheduled/confirmed,Non-Clinical,C54,158,"Nausea, vomiting and appetite",Clinical,3
 N39,105,Appointments scheduled/confirmed,Non-Clinical,C51,160,Night-time symptoms and sleep,Clinical,3
 N39,105,Appointments scheduled/confirmed,Non-Clinical,C35,163,"Unclear (started, sample pot, hard pieces)",Clinical,3
@@ -6062,7 +6062,7 @@ C64,108,Symptoms and feeling well/unwell,Clinical,C76,137,COVID vaccine and immu
 C64,108,Symptoms and feeling well/unwell,Clinical,C85,141,Stress,Clinical,3
 C64,108,Symptoms and feeling well/unwell,Clinical,C79,148,Worsening symptoms and contact,Clinical,3
 C64,108,Symptoms and feeling well/unwell,Clinical,N26,150,Request to discuss options,Non-Clinical,3
-C64,108,Symptoms and feeling well/unwell,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,3
+C64,108,Symptoms and feeling well/unwell,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,3
 C64,108,Symptoms and feeling well/unwell,Clinical,C54,158,"Nausea, vomiting and appetite",Clinical,3
 C64,108,Symptoms and feeling well/unwell,Clinical,N22,173,Asking a question,Non-Clinical,3
 C67,109,Stopping or tapering (incl. smoking),Clinical,C70,114,Stool frequency,Clinical,3
@@ -6100,9 +6100,9 @@ C65,117,Pregnancy,Clinical,C89,121,Blood results are fine,Clinical,3
 C65,117,Pregnancy,Clinical,C88,129,Corticosteroid suppositories,Clinical,3
 C65,117,Pregnancy,Clinical,C91,142,Inflammatory markers,Clinical,3
 C65,117,Pregnancy,Clinical,N26,150,Request to discuss options,Non-Clinical,3
-C65,117,Pregnancy,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,3
+C65,117,Pregnancy,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,3
 C65,117,Pregnancy,Clinical,N22,173,Asking a question,Non-Clinical,3
-C71,118,"Ultrasound, chest X-ray and CT",Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,3
+C71,118,"Ultrasound, chest X-ray and CT",Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,3
 C71,118,"Ultrasound, chest X-ray and CT",Clinical,C90,140,Attachments and photos,Clinical,3
 C71,118,"Ultrasound, chest X-ray and CT",Clinical,C85,141,Stress,Clinical,3
 C71,118,"Ultrasound, chest X-ray and CT",Clinical,C87,147,Surgery and stoma,Clinical,3
@@ -6111,7 +6111,7 @@ C71,118,"Ultrasound, chest X-ray and CT",Clinical,N46,168,Message reminders and 
 C71,118,"Ultrasound, chest X-ray and CT",Clinical,N22,173,Asking a question,Non-Clinical,3
 C72,119,Urine and bladder infection,Clinical,C89,121,Blood results are fine,Clinical,3
 C72,119,Urine and bladder infection,Clinical,C90,140,Attachments and photos,Clinical,3
-C72,119,Urine and bladder infection,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,3
+C72,119,Urine and bladder infection,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,3
 C72,119,Urine and bladder infection,Clinical,C55,154,Bowel complaints and their cause,Clinical,3
 C72,119,Urine and bladder infection,Clinical,N47,157,Follow-up (check-up) appointments,Non-Clinical,3
 C72,119,Urine and bladder infection,Clinical,C51,160,Night-time symptoms and sleep,Clinical,3
@@ -6132,7 +6132,7 @@ C89,121,Blood results are fine,Clinical,C57,151,"Inflammation (bowel, bladder, t
 C89,121,Blood results are fine,Clinical,C35,163,"Unclear (started, sample pot, hard pieces)",Clinical,3
 C63,122,"Ointments, creams and drops",Clinical,N48,130,Inquiry about Humira drug level results,Non-Clinical,3
 C63,122,"Ointments, creams and drops",Clinical,C79,148,Worsening symptoms and contact,Clinical,3
-C63,122,"Ointments, creams and drops",Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,3
+C63,122,"Ointments, creams and drops",Clinical,C50,153,Bowel complaints and diarrhea,Clinical,3
 C63,122,"Ointments, creams and drops",Clinical,C54,158,"Nausea, vomiting and appetite",Clinical,3
 C63,122,"Ointments, creams and drops",Clinical,C73,171,Recent outpatient visit,Clinical,3
 N32,124,Mail/letters received and noted,Non-Clinical,N51,128,Asking a question,Non-Clinical,3
@@ -6150,9 +6150,9 @@ N51,128,Asking a question,Non-Clinical,N47,157,Follow-up (check-up) appointments
 N51,128,Asking a question,Non-Clinical,N52,159,Medical certificate for travel abroad,Non-Clinical,3
 N51,128,Asking a question,Non-Clinical,N44,164,Asking a question,Non-Clinical,3
 N51,128,Asking a question,Non-Clinical,C73,171,Recent outpatient visit,Clinical,3
-C88,129,Corticosteroid suppositories,Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,3
+C88,129,Corticosteroid suppositories,Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,3
 C88,129,Corticosteroid suppositories,Clinical,C78,143,Pharmacy and prescriptions,Clinical,3
-C88,129,Corticosteroid suppositories,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,3
+C88,129,Corticosteroid suppositories,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,3
 N48,130,Inquiry about Humira drug level results,Non-Clinical,C55,154,Bowel complaints and their cause,Clinical,3
 N48,130,Inquiry about Humira drug level results,Non-Clinical,C35,163,"Unclear (started, sample pot, hard pieces)",Clinical,3
 C92,131,Dietitian,Clinical,C79,148,Worsening symptoms and contact,Clinical,3
@@ -6164,11 +6164,11 @@ C66,132,Dosage and tapering,Clinical,N46,168,Message reminders and follow-ups,No
 C66,132,Dosage and tapering,Clinical,C84,170,Infusion side effects,Clinical,3
 C66,132,Dosage and tapering,Clinical,C73,171,Recent outpatient visit,Clinical,3
 N55,133,QuantOnCal app (calprotectin home test),Non-Clinical,C73,171,Recent outpatient visit,Clinical,3
-C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,C90,140,Attachments and photos,Clinical,3
-C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,C87,147,Surgery and stoma,Clinical,3
-C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,N26,150,Request to discuss options,Non-Clinical,3
-C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,3
-C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,C73,171,Recent outpatient visit,Clinical,3
+C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,C90,140,Attachments and photos,Clinical,3
+C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,C87,147,Surgery and stoma,Clinical,3
+C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,N26,150,Request to discuss options,Non-Clinical,3
+C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,C50,153,Bowel complaints and diarrhea,Clinical,3
+C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,C73,171,Recent outpatient visit,Clinical,3
 C76,137,COVID vaccine and immunosuppression,Clinical,N38,149,Finding documents,Non-Clinical,3
 N53,138,Having heard news,Non-Clinical,N42,139,Message sent or not received,Non-Clinical,3
 N53,138,Having heard news,Non-Clinical,N38,149,Finding documents,Non-Clinical,3
@@ -6177,7 +6177,7 @@ N53,138,Having heard news,Non-Clinical,C35,163,"Unclear (started, sample pot, ha
 N53,138,Having heard news,Non-Clinical,N22,173,Asking a question,Non-Clinical,3
 N42,139,Message sent or not received,Non-Clinical,N38,149,Finding documents,Non-Clinical,3
 N42,139,Message sent or not received,Non-Clinical,N26,150,Request to discuss options,Non-Clinical,3
-N42,139,Message sent or not received,Non-Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,3
+N42,139,Message sent or not received,Non-Clinical,C50,153,Bowel complaints and diarrhea,Clinical,3
 N42,139,Message sent or not received,Non-Clinical,C54,158,"Nausea, vomiting and appetite",Clinical,3
 C90,140,Attachments and photos,Clinical,C57,151,"Inflammation (bowel, bladder, teeth)",Clinical,3
 C90,140,Attachments and photos,Clinical,C86,166,Insurance and applications,Clinical,3
@@ -6201,7 +6201,7 @@ N26,150,Request to discuss options,Non-Clinical,C55,154,Bowel complaints and the
 N26,150,Request to discuss options,Non-Clinical,N47,157,Follow-up (check-up) appointments,Non-Clinical,3
 C57,151,"Inflammation (bowel, bladder, teeth)",Clinical,C93,155,Stoma complications,Clinical,3
 C83,152,Bowel activity,Clinical,N46,168,Message reminders and follow-ups,Non-Clinical,3
-C50,153,Bowel complaints and diarrhoea,Clinical,C84,170,Infusion side effects,Clinical,3
+C50,153,Bowel complaints and diarrhea,Clinical,C84,170,Infusion side effects,Clinical,3
 C55,154,Bowel complaints and their cause,Clinical,N44,164,Asking a question,Non-Clinical,3
 C93,155,Stoma complications,Clinical,N22,173,Asking a question,Non-Clinical,3
 N47,157,Follow-up (check-up) appointments,Non-Clinical,C86,166,Insurance and applications,Clinical,3
@@ -6232,7 +6232,7 @@ N2,2,Inquiry about results (incl. drug levels),Non-Clinical,C76,137,COVID vaccin
 N3,3,Blood draws (incl. thyroid),Non-Clinical,N40,83,Telephone reachability (times of day),Non-Clinical,2
 N3,3,Blood draws (incl. thyroid),Non-Clinical,N41,86,Phone/fax number and reachability,Non-Clinical,2
 N3,3,Blood draws (incl. thyroid),Non-Clinical,C58,91,Acid inhibitors (PPIs),Clinical,2
-N3,3,Blood draws (incl. thyroid),Non-Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,2
+N3,3,Blood draws (incl. thyroid),Non-Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,2
 N3,3,Blood draws (incl. thyroid),Non-Clinical,C90,140,Attachments and photos,Clinical,2
 C4,4,Humira/adalimumab injections,Clinical,C48,52,Purinethol prescription,Clinical,2
 C4,4,Humira/adalimumab injections,Clinical,N40,83,Telephone reachability (times of day),Non-Clinical,2
@@ -6303,7 +6303,7 @@ C7,9,Biological infusions,Clinical,N46,168,Message reminders and follow-ups,Non-
 N6,10,Sending documents,Non-Clinical,C44,53,Analgesics,Clinical,2
 N6,10,Sending documents,Non-Clinical,C70,114,Stool frequency,Clinical,2
 N6,10,Sending documents,Non-Clinical,C91,142,Inflammatory markers,Clinical,2
-N6,10,Sending documents,Non-Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,2
+N6,10,Sending documents,Non-Clinical,C50,153,Bowel complaints and diarrhea,Clinical,2
 C3,11,Medication use and side effects,Clinical,N55,133,QuantOnCal app (calprotectin home test),Non-Clinical,2
 C3,11,Medication use and side effects,Clinical,C78,143,Pharmacy and prescriptions,Clinical,2
 C2,12,Abdominal pain,Clinical,C25,25,Vaccinations,Clinical,2
@@ -6415,7 +6415,7 @@ N14,19,"Forms (consent, lab)",Non-Clinical,N56,134,Periodic sessions / health ch
 N14,19,"Forms (consent, lab)",Non-Clinical,C90,140,Attachments and photos,Clinical,2
 N14,19,"Forms (consent, lab)",Non-Clinical,C75,144,Collecting medication,Clinical,2
 N14,19,"Forms (consent, lab)",Non-Clinical,C57,151,"Inflammation (bowel, bladder, teeth)",Clinical,2
-N14,19,"Forms (consent, lab)",Non-Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,2
+N14,19,"Forms (consent, lab)",Non-Clinical,C50,153,Bowel complaints and diarrhea,Clinical,2
 N14,19,"Forms (consent, lab)",Non-Clinical,C55,154,Bowel complaints and their cause,Clinical,2
 N14,19,"Forms (consent, lab)",Non-Clinical,N52,159,Medical certificate for travel abroad,Non-Clinical,2
 N14,19,"Forms (consent, lab)",Non-Clinical,C51,160,Night-time symptoms and sleep,Clinical,2
@@ -6488,7 +6488,7 @@ N13,24,Missed calls,Non-Clinical,N45,103,Home test app: scanning errors,Non-Clin
 N13,24,Missed calls,Non-Clinical,C63,122,"Ointments, creams and drops",Clinical,2
 N13,24,Missed calls,Non-Clinical,C82,127,Injection technique and site,Clinical,2
 N13,24,Missed calls,Non-Clinical,C66,132,Dosage and tapering,Clinical,2
-N13,24,Missed calls,Non-Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,2
+N13,24,Missed calls,Non-Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,2
 N13,24,Missed calls,Non-Clinical,C78,143,Pharmacy and prescriptions,Clinical,2
 N13,24,Missed calls,Non-Clinical,C79,148,Worsening symptoms and contact,Clinical,2
 N13,24,Missed calls,Non-Clinical,C93,155,Stoma complications,Clinical,2
@@ -6540,7 +6540,7 @@ C23,28,Repeat prescriptions (incl. Questran),Clinical,N45,103,Home test app: sca
 C23,28,Repeat prescriptions (incl. Questran),Clinical,C41,110,"Work, school and sick leave",Clinical,2
 C23,28,Repeat prescriptions (incl. Questran),Clinical,N36,112,Timing questions,Non-Clinical,2
 C23,28,Repeat prescriptions (incl. Questran),Clinical,C63,122,"Ointments, creams and drops",Clinical,2
-C23,28,Repeat prescriptions (incl. Questran),Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,2
+C23,28,Repeat prescriptions (incl. Questran),Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,2
 C23,28,Repeat prescriptions (incl. Questran),Clinical,C54,158,"Nausea, vomiting and appetite",Clinical,2
 C23,28,Repeat prescriptions (incl. Questran),Clinical,C86,166,Insurance and applications,Clinical,2
 C21,29,Fatigue and sleep,Clinical,C39,33,MRI and DEXA scans,Clinical,2
@@ -6571,12 +6571,12 @@ N19,30,Travel and holidays,Non-Clinical,C82,127,Injection technique and site,Cli
 N19,30,Travel and holidays,Non-Clinical,C88,129,Corticosteroid suppositories,Clinical,2
 N19,30,Travel and holidays,Non-Clinical,C66,132,Dosage and tapering,Clinical,2
 N19,30,Travel and holidays,Non-Clinical,N55,133,QuantOnCal app (calprotectin home test),Non-Clinical,2
-N19,30,Travel and holidays,Non-Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,2
+N19,30,Travel and holidays,Non-Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,2
 N19,30,Travel and holidays,Non-Clinical,N53,138,Having heard news,Non-Clinical,2
 N19,30,Travel and holidays,Non-Clinical,N42,139,Message sent or not received,Non-Clinical,2
 N19,30,Travel and holidays,Non-Clinical,C90,140,Attachments and photos,Clinical,2
 N19,30,Travel and holidays,Non-Clinical,C57,151,"Inflammation (bowel, bladder, teeth)",Clinical,2
-N19,30,Travel and holidays,Non-Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,2
+N19,30,Travel and holidays,Non-Clinical,C50,153,Bowel complaints and diarrhea,Clinical,2
 N19,30,Travel and holidays,Non-Clinical,C84,170,Infusion side effects,Clinical,2
 N21,31,Periodic check (IBD coach),Non-Clinical,C16,50,Pharmacy and prescriptions,Clinical,2
 N21,31,Periodic check (IBD coach),Non-Clinical,N34,66,Waiting for a call,Non-Clinical,2
@@ -6613,7 +6613,7 @@ C39,33,MRI and DEXA scans,Clinical,N51,128,Asking a question,Non-Clinical,2
 C39,33,MRI and DEXA scans,Clinical,N55,133,QuantOnCal app (calprotectin home test),Non-Clinical,2
 C39,33,MRI and DEXA scans,Clinical,C90,140,Attachments and photos,Clinical,2
 C39,33,MRI and DEXA scans,Clinical,C83,152,Bowel activity,Clinical,2
-C39,33,MRI and DEXA scans,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,2
+C39,33,MRI and DEXA scans,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,2
 C39,33,MRI and DEXA scans,Clinical,C54,158,"Nausea, vomiting and appetite",Clinical,2
 C39,33,MRI and DEXA scans,Clinical,C52,161,Stopping medication,Clinical,2
 C39,33,MRI and DEXA scans,Clinical,N44,164,Asking a question,Non-Clinical,2
@@ -6821,7 +6821,7 @@ N33,49,Inquiry about blood/stool results,Non-Clinical,N51,128,Asking a question,
 N33,49,Inquiry about blood/stool results,Non-Clinical,C85,141,Stress,Clinical,2
 N33,49,Inquiry about blood/stool results,Non-Clinical,C91,142,Inflammatory markers,Clinical,2
 N33,49,Inquiry about blood/stool results,Non-Clinical,C79,148,Worsening symptoms and contact,Clinical,2
-N33,49,Inquiry about blood/stool results,Non-Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,2
+N33,49,Inquiry about blood/stool results,Non-Clinical,C50,153,Bowel complaints and diarrhea,Clinical,2
 N33,49,Inquiry about blood/stool results,Non-Clinical,C52,161,Stopping medication,Clinical,2
 C16,50,Pharmacy and prescriptions,Clinical,C11,63,Feeling unwell,Clinical,2
 C16,50,Pharmacy and prescriptions,Clinical,C56,70,Bowel examination scheduling,Clinical,2
@@ -6834,7 +6834,7 @@ C16,50,Pharmacy and prescriptions,Clinical,N36,112,Timing questions,Non-Clinical
 C16,50,Pharmacy and prescriptions,Clinical,C65,117,Pregnancy,Clinical,2
 C16,50,Pharmacy and prescriptions,Clinical,C72,119,Urine and bladder infection,Clinical,2
 C16,50,Pharmacy and prescriptions,Clinical,N51,128,Asking a question,Non-Clinical,2
-C16,50,Pharmacy and prescriptions,Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,2
+C16,50,Pharmacy and prescriptions,Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,2
 C16,50,Pharmacy and prescriptions,Clinical,C85,141,Stress,Clinical,2
 C16,50,Pharmacy and prescriptions,Clinical,C78,143,Pharmacy and prescriptions,Clinical,2
 C16,50,Pharmacy and prescriptions,Clinical,N38,149,Finding documents,Non-Clinical,2
@@ -6869,7 +6869,7 @@ C48,52,Purinethol prescription,Clinical,C88,129,Corticosteroid suppositories,Cli
 C48,52,Purinethol prescription,Clinical,N42,139,Message sent or not received,Non-Clinical,2
 C48,52,Purinethol prescription,Clinical,N26,150,Request to discuss options,Non-Clinical,2
 C48,52,Purinethol prescription,Clinical,C83,152,Bowel activity,Clinical,2
-C48,52,Purinethol prescription,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,2
+C48,52,Purinethol prescription,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,2
 C48,52,Purinethol prescription,Clinical,C54,158,"Nausea, vomiting and appetite",Clinical,2
 C48,52,Purinethol prescription,Clinical,N44,164,Asking a question,Non-Clinical,2
 C44,53,Analgesics,Clinical,C37,60,Blood in stool,Clinical,2
@@ -6922,7 +6922,7 @@ C38,58,Surgery,Clinical,N51,128,Asking a question,Non-Clinical,2
 C38,58,Surgery,Clinical,C92,131,Dietitian,Clinical,2
 C38,58,Surgery,Clinical,C75,144,Collecting medication,Clinical,2
 C38,58,Surgery,Clinical,C79,148,Worsening symptoms and contact,Clinical,2
-C38,58,Surgery,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,2
+C38,58,Surgery,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,2
 C38,58,Surgery,Clinical,N47,157,Follow-up (check-up) appointments,Non-Clinical,2
 C38,58,Surgery,Clinical,C51,160,Night-time symptoms and sleep,Clinical,2
 C38,58,Surgery,Clinical,N46,168,Message reminders and follow-ups,Non-Clinical,2
@@ -6939,7 +6939,7 @@ C47,59,Fever,Clinical,N36,112,Timing questions,Non-Clinical,2
 C47,59,Fever,Clinical,N43,116,"Collecting items (counter, tomorrow)",Non-Clinical,2
 C47,59,Fever,Clinical,N32,124,Mail/letters received and noted,Non-Clinical,2
 C47,59,Fever,Clinical,C82,127,Injection technique and site,Clinical,2
-C47,59,Fever,Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,2
+C47,59,Fever,Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,2
 C47,59,Fever,Clinical,C79,148,Worsening symptoms and contact,Clinical,2
 C47,59,Fever,Clinical,N54,165,"Questions (incl. UWV, personal)",Non-Clinical,2
 C37,60,Blood in stool,Clinical,N37,80,Periodic questionnaire,Non-Clinical,2
@@ -6991,7 +6991,7 @@ N17,65,Things that went wrong,Non-Clinical,C81,126,Calcium/vitamin and sulfasala
 N17,65,Things that went wrong,Non-Clinical,N48,130,Inquiry about Humira drug level results,Non-Clinical,2
 N17,65,Things that went wrong,Non-Clinical,C66,132,Dosage and tapering,Clinical,2
 N17,65,Things that went wrong,Non-Clinical,N56,134,Periodic sessions / health check,Non-Clinical,2
-N17,65,Things that went wrong,Non-Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,2
+N17,65,Things that went wrong,Non-Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,2
 N17,65,Things that went wrong,Non-Clinical,N53,138,Having heard news,Non-Clinical,2
 N17,65,Things that went wrong,Non-Clinical,C75,144,Collecting medication,Clinical,2
 N17,65,Things that went wrong,Non-Clinical,N52,159,Medical certificate for travel abroad,Non-Clinical,2
@@ -7131,7 +7131,7 @@ N37,80,Periodic questionnaire,Non-Clinical,C70,114,Stool frequency,Clinical,2
 N37,80,Periodic questionnaire,Non-Clinical,C61,120,Contact if symptoms change,Clinical,2
 N37,80,Periodic questionnaire,Non-Clinical,N51,128,Asking a question,Non-Clinical,2
 N37,80,Periodic questionnaire,Non-Clinical,N55,133,QuantOnCal app (calprotectin home test),Non-Clinical,2
-N37,80,Periodic questionnaire,Non-Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,2
+N37,80,Periodic questionnaire,Non-Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,2
 N37,80,Periodic questionnaire,Non-Clinical,N53,138,Having heard news,Non-Clinical,2
 N37,80,Periodic questionnaire,Non-Clinical,C87,147,Surgery and stoma,Clinical,2
 N37,80,Periodic questionnaire,Non-Clinical,C83,152,Bowel activity,Clinical,2
@@ -7157,7 +7157,7 @@ C40,82,Budesonide/purinethol start and stop,Clinical,N39,105,Appointments schedu
 C40,82,Budesonide/purinethol start and stop,Clinical,C62,107,"Repeat prescription (Pentasa, azathioprine, mesalazine)",Clinical,2
 C40,82,Budesonide/purinethol start and stop,Clinical,N48,130,Inquiry about Humira drug level results,Non-Clinical,2
 C40,82,Budesonide/purinethol start and stop,Clinical,C66,132,Dosage and tapering,Clinical,2
-C40,82,Budesonide/purinethol start and stop,Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,2
+C40,82,Budesonide/purinethol start and stop,Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,2
 C40,82,Budesonide/purinethol start and stop,Clinical,N42,139,Message sent or not received,Non-Clinical,2
 C40,82,Budesonide/purinethol start and stop,Clinical,N38,149,Finding documents,Non-Clinical,2
 C40,82,Budesonide/purinethol start and stop,Clinical,N54,165,"Questions (incl. UWV, personal)",Non-Clinical,2
@@ -7180,7 +7180,7 @@ N18,85,Agreeing to a proposal or participation,Non-Clinical,C82,127,Injection te
 N18,85,Agreeing to a proposal or participation,Non-Clinical,N26,150,Request to discuss options,Non-Clinical,2
 N18,85,Agreeing to a proposal or participation,Non-Clinical,C57,151,"Inflammation (bowel, bladder, teeth)",Clinical,2
 N18,85,Agreeing to a proposal or participation,Non-Clinical,C83,152,Bowel activity,Clinical,2
-N18,85,Agreeing to a proposal or participation,Non-Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,2
+N18,85,Agreeing to a proposal or participation,Non-Clinical,C50,153,Bowel complaints and diarrhea,Clinical,2
 N18,85,Agreeing to a proposal or participation,Non-Clinical,C51,160,Night-time symptoms and sleep,Clinical,2
 N18,85,Agreeing to a proposal or participation,Non-Clinical,C86,166,Insurance and applications,Clinical,2
 N18,85,Agreeing to a proposal or participation,Non-Clinical,N46,168,Message reminders and follow-ups,Non-Clinical,2
@@ -7217,7 +7217,7 @@ C29,88,Ordering prescriptions,Clinical,C89,121,Blood results are fine,Clinical,2
 C29,88,Ordering prescriptions,Clinical,N32,124,Mail/letters received and noted,Non-Clinical,2
 C29,88,Ordering prescriptions,Clinical,N51,128,Asking a question,Non-Clinical,2
 C29,88,Ordering prescriptions,Clinical,N42,139,Message sent or not received,Non-Clinical,2
-C29,88,Ordering prescriptions,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,2
+C29,88,Ordering prescriptions,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,2
 C29,88,Ordering prescriptions,Clinical,C55,154,Bowel complaints and their cause,Clinical,2
 C29,88,Ordering prescriptions,Clinical,N46,168,Message reminders and follow-ups,Non-Clinical,2
 C49,89,Hoping for improvement,Clinical,C58,91,Acid inhibitors (PPIs),Clinical,2
@@ -7237,7 +7237,7 @@ C45,90,Joint pain,Clinical,N36,112,Timing questions,Non-Clinical,2
 C45,90,Joint pain,Clinical,C71,118,"Ultrasound, chest X-ray and CT",Clinical,2
 C45,90,Joint pain,Clinical,C89,121,Blood results are fine,Clinical,2
 C45,90,Joint pain,Clinical,C66,132,Dosage and tapering,Clinical,2
-C45,90,Joint pain,Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,2
+C45,90,Joint pain,Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,2
 C45,90,Joint pain,Clinical,N38,149,Finding documents,Non-Clinical,2
 C45,90,Joint pain,Clinical,C54,158,"Nausea, vomiting and appetite",Clinical,2
 C45,90,Joint pain,Clinical,N46,168,Message reminders and follow-ups,Non-Clinical,2
@@ -7265,7 +7265,7 @@ C77,93,COVID-19 infection and testing,Clinical,C67,109,Stopping or tapering (inc
 C77,93,COVID-19 infection and testing,Clinical,C60,111,Inflammation and flares,Clinical,2
 C77,93,COVID-19 infection and testing,Clinical,C71,118,"Ultrasound, chest X-ray and CT",Clinical,2
 C77,93,COVID-19 infection and testing,Clinical,C72,119,Urine and bladder infection,Clinical,2
-C77,93,COVID-19 infection and testing,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,2
+C77,93,COVID-19 infection and testing,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,2
 C77,93,COVID-19 infection and testing,Clinical,C54,158,"Nausea, vomiting and appetite",Clinical,2
 C77,93,COVID-19 infection and testing,Clinical,C51,160,Night-time symptoms and sleep,Clinical,2
 C77,93,COVID-19 infection and testing,Clinical,C73,171,Recent outpatient visit,Clinical,2
@@ -7282,7 +7282,7 @@ C43,95,Dosage and intake,Clinical,C80,104,Weight change,Clinical,2
 C43,95,Dosage and intake,Clinical,C64,108,Symptoms and feeling well/unwell,Clinical,2
 C43,95,Dosage and intake,Clinical,C61,120,Contact if symptoms change,Clinical,2
 C43,95,Dosage and intake,Clinical,N51,128,Asking a question,Non-Clinical,2
-C43,95,Dosage and intake,Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,2
+C43,95,Dosage and intake,Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,2
 C43,95,Dosage and intake,Clinical,C87,147,Surgery and stoma,Clinical,2
 C43,95,Dosage and intake,Clinical,C79,148,Worsening symptoms and contact,Clinical,2
 C43,95,Dosage and intake,Clinical,N54,165,"Questions (incl. UWV, personal)",Non-Clinical,2
@@ -7291,7 +7291,7 @@ C53,97,Pentasa/mesalazine,Clinical,N49,98,Apologies,Non-Clinical,2
 C53,97,Pentasa/mesalazine,Clinical,C41,110,"Work, school and sick leave",Clinical,2
 C53,97,Pentasa/mesalazine,Clinical,N36,112,Timing questions,Non-Clinical,2
 C53,97,Pentasa/mesalazine,Clinical,C61,120,Contact if symptoms change,Clinical,2
-C53,97,Pentasa/mesalazine,Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,2
+C53,97,Pentasa/mesalazine,Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,2
 C53,97,Pentasa/mesalazine,Clinical,N52,159,Medical certificate for travel abroad,Non-Clinical,2
 N49,98,Apologies,Non-Clinical,N39,105,Appointments scheduled/confirmed,Non-Clinical,2
 N49,98,Apologies,Non-Clinical,C70,114,Stool frequency,Clinical,2
@@ -7299,7 +7299,7 @@ N49,98,Apologies,Non-Clinical,C71,118,"Ultrasound, chest X-ray and CT",Clinical,
 N49,98,Apologies,Non-Clinical,N51,128,Asking a question,Non-Clinical,2
 N49,98,Apologies,Non-Clinical,C66,132,Dosage and tapering,Clinical,2
 N49,98,Apologies,Non-Clinical,N42,139,Message sent or not received,Non-Clinical,2
-N49,98,Apologies,Non-Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,2
+N49,98,Apologies,Non-Clinical,C50,153,Bowel complaints and diarrhea,Clinical,2
 N49,98,Apologies,Non-Clinical,C52,161,Stopping medication,Clinical,2
 N49,98,Apologies,Non-Clinical,C35,163,"Unclear (started, sample pot, hard pieces)",Clinical,2
 N49,98,Apologies,Non-Clinical,C73,171,Recent outpatient visit,Clinical,2
@@ -7313,7 +7313,7 @@ N27,99,Dates and date of birth,Non-Clinical,C81,126,Calcium/vitamin and sulfasal
 N27,99,Dates and date of birth,Non-Clinical,C85,141,Stress,Clinical,2
 N27,99,Dates and date of birth,Non-Clinical,C78,143,Pharmacy and prescriptions,Clinical,2
 N27,99,Dates and date of birth,Non-Clinical,C83,152,Bowel activity,Clinical,2
-N27,99,Dates and date of birth,Non-Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,2
+N27,99,Dates and date of birth,Non-Clinical,C50,153,Bowel complaints and diarrhea,Clinical,2
 N27,99,Dates and date of birth,Non-Clinical,C54,158,"Nausea, vomiting and appetite",Clinical,2
 N45,103,Home test app: scanning errors,Non-Clinical,C72,119,Urine and bladder infection,Clinical,2
 N45,103,Home test app: scanning errors,Non-Clinical,N51,128,Asking a question,Non-Clinical,2
@@ -7349,7 +7349,7 @@ C64,108,Symptoms and feeling well/unwell,Clinical,C71,118,"Ultrasound, chest X-r
 C64,108,Symptoms and feeling well/unwell,Clinical,C61,120,Contact if symptoms change,Clinical,2
 C64,108,Symptoms and feeling well/unwell,Clinical,N32,124,Mail/letters received and noted,Non-Clinical,2
 C64,108,Symptoms and feeling well/unwell,Clinical,N51,128,Asking a question,Non-Clinical,2
-C64,108,Symptoms and feeling well/unwell,Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,2
+C64,108,Symptoms and feeling well/unwell,Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,2
 C64,108,Symptoms and feeling well/unwell,Clinical,C90,140,Attachments and photos,Clinical,2
 C64,108,Symptoms and feeling well/unwell,Clinical,C91,142,Inflammatory markers,Clinical,2
 C64,108,Symptoms and feeling well/unwell,Clinical,C75,144,Collecting medication,Clinical,2
@@ -7371,7 +7371,7 @@ C41,110,"Work, school and sick leave",Clinical,C70,114,Stool frequency,Clinical,
 C41,110,"Work, school and sick leave",Clinical,C65,117,Pregnancy,Clinical,2
 C41,110,"Work, school and sick leave",Clinical,C71,118,"Ultrasound, chest X-ray and CT",Clinical,2
 C41,110,"Work, school and sick leave",Clinical,N56,134,Periodic sessions / health check,Non-Clinical,2
-C41,110,"Work, school and sick leave",Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,2
+C41,110,"Work, school and sick leave",Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,2
 C41,110,"Work, school and sick leave",Clinical,C87,147,Surgery and stoma,Clinical,2
 C41,110,"Work, school and sick leave",Clinical,N47,157,Follow-up (check-up) appointments,Non-Clinical,2
 C41,110,"Work, school and sick leave",Clinical,N46,168,Message reminders and follow-ups,Non-Clinical,2
@@ -7405,7 +7405,7 @@ C70,114,Stool frequency,Clinical,C84,170,Infusion side effects,Clinical,2
 N43,116,"Collecting items (counter, tomorrow)",Non-Clinical,C71,118,"Ultrasound, chest X-ray and CT",Clinical,2
 N43,116,"Collecting items (counter, tomorrow)",Non-Clinical,C61,120,Contact if symptoms change,Clinical,2
 N43,116,"Collecting items (counter, tomorrow)",Non-Clinical,C63,122,"Ointments, creams and drops",Clinical,2
-N43,116,"Collecting items (counter, tomorrow)",Non-Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,2
+N43,116,"Collecting items (counter, tomorrow)",Non-Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,2
 N43,116,"Collecting items (counter, tomorrow)",Non-Clinical,N42,139,Message sent or not received,Non-Clinical,2
 N43,116,"Collecting items (counter, tomorrow)",Non-Clinical,C90,140,Attachments and photos,Clinical,2
 N43,116,"Collecting items (counter, tomorrow)",Non-Clinical,C52,161,Stopping medication,Clinical,2
@@ -7476,14 +7476,14 @@ C82,127,Injection technique and site,Clinical,N26,150,Request to discuss options
 C82,127,Injection technique and site,Clinical,C57,151,"Inflammation (bowel, bladder, teeth)",Clinical,2
 C82,127,Injection technique and site,Clinical,C55,154,Bowel complaints and their cause,Clinical,2
 C82,127,Injection technique and site,Clinical,N46,168,Message reminders and follow-ups,Non-Clinical,2
-N51,128,Asking a question,Non-Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,2
+N51,128,Asking a question,Non-Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,2
 N51,128,Asking a question,Non-Clinical,N42,139,Message sent or not received,Non-Clinical,2
 N51,128,Asking a question,Non-Clinical,C85,141,Stress,Clinical,2
 N51,128,Asking a question,Non-Clinical,C78,143,Pharmacy and prescriptions,Clinical,2
 N51,128,Asking a question,Non-Clinical,C75,144,Collecting medication,Clinical,2
 N51,128,Asking a question,Non-Clinical,C87,147,Surgery and stoma,Clinical,2
 N51,128,Asking a question,Non-Clinical,N26,150,Request to discuss options,Non-Clinical,2
-N51,128,Asking a question,Non-Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,2
+N51,128,Asking a question,Non-Clinical,C50,153,Bowel complaints and diarrhea,Clinical,2
 N51,128,Asking a question,Non-Clinical,C55,154,Bowel complaints and their cause,Clinical,2
 N51,128,Asking a question,Non-Clinical,C51,160,Night-time symptoms and sleep,Clinical,2
 N51,128,Asking a question,Non-Clinical,C52,161,Stopping medication,Clinical,2
@@ -7514,11 +7514,11 @@ N56,134,Periodic sessions / health check,Non-Clinical,N42,139,Message sent or no
 N56,134,Periodic sessions / health check,Non-Clinical,N26,150,Request to discuss options,Non-Clinical,2
 N56,134,Periodic sessions / health check,Non-Clinical,C55,154,Bowel complaints and their cause,Clinical,2
 N56,134,Periodic sessions / health check,Non-Clinical,N47,157,Follow-up (check-up) appointments,Non-Clinical,2
-C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,C85,141,Stress,Clinical,2
-C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,C91,142,Inflammatory markers,Clinical,2
-C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,C52,161,Stopping medication,Clinical,2
-C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,N44,164,Asking a question,Non-Clinical,2
-C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,N54,165,"Questions (incl. UWV, personal)",Non-Clinical,2
+C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,C85,141,Stress,Clinical,2
+C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,C91,142,Inflammatory markers,Clinical,2
+C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,C52,161,Stopping medication,Clinical,2
+C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,N44,164,Asking a question,Non-Clinical,2
+C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,N54,165,"Questions (incl. UWV, personal)",Non-Clinical,2
 C76,137,COVID vaccine and immunosuppression,Clinical,C79,148,Worsening symptoms and contact,Clinical,2
 C76,137,COVID vaccine and immunosuppression,Clinical,C52,161,Stopping medication,Clinical,2
 N53,138,Having heard news,Non-Clinical,C52,161,Stopping medication,Clinical,2
@@ -7544,7 +7544,7 @@ C75,144,Collecting medication,Clinical,C57,151,"Inflammation (bowel, bladder, te
 C75,144,Collecting medication,Clinical,N44,164,Asking a question,Non-Clinical,2
 C87,147,Surgery and stoma,Clinical,N26,150,Request to discuss options,Non-Clinical,2
 C87,147,Surgery and stoma,Clinical,C83,152,Bowel activity,Clinical,2
-C87,147,Surgery and stoma,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,2
+C87,147,Surgery and stoma,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,2
 C87,147,Surgery and stoma,Clinical,C51,160,Night-time symptoms and sleep,Clinical,2
 C79,148,Worsening symptoms and contact,Clinical,C83,152,Bowel activity,Clinical,2
 C79,148,Worsening symptoms and contact,Clinical,N54,165,"Questions (incl. UWV, personal)",Non-Clinical,2
@@ -7556,7 +7556,7 @@ N26,150,Request to discuss options,Non-Clinical,N54,165,"Questions (incl. UWV, p
 C57,151,"Inflammation (bowel, bladder, teeth)",Clinical,N47,157,Follow-up (check-up) appointments,Non-Clinical,2
 C57,151,"Inflammation (bowel, bladder, teeth)",Clinical,N44,164,Asking a question,Non-Clinical,2
 C83,152,Bowel activity,Clinical,C84,170,Infusion side effects,Clinical,2
-C50,153,Bowel complaints and diarrhoea,Clinical,N47,157,Follow-up (check-up) appointments,Non-Clinical,2
+C50,153,Bowel complaints and diarrhea,Clinical,N47,157,Follow-up (check-up) appointments,Non-Clinical,2
 C55,154,Bowel complaints and their cause,Clinical,C73,171,Recent outpatient visit,Clinical,2
 C93,155,Stoma complications,Clinical,N47,157,Follow-up (check-up) appointments,Non-Clinical,2
 C93,155,Stoma complications,Clinical,C54,158,"Nausea, vomiting and appetite",Clinical,2
@@ -7602,7 +7602,7 @@ N5,5,Submitting stool samples and blood tests,Non-Clinical,C30,47,Pharmacy and p
 N5,5,Submitting stool samples and blood tests,Non-Clinical,N41,86,Phone/fax number and reachability,Non-Clinical,1
 N5,5,Submitting stool samples and blood tests,Non-Clinical,C62,107,"Repeat prescription (Pentasa, azathioprine, mesalazine)",Clinical,1
 N5,5,Submitting stool samples and blood tests,Non-Clinical,N50,113,Home test app: download and phones,Non-Clinical,1
-N5,5,Submitting stool samples and blood tests,Non-Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,1
+N5,5,Submitting stool samples and blood tests,Non-Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,1
 N5,5,Submitting stool samples and blood tests,Non-Clinical,C76,137,COVID vaccine and immunosuppression,Clinical,1
 N5,5,Submitting stool samples and blood tests,Non-Clinical,C87,147,Surgery and stoma,Clinical,1
 C6,6,Calprotectin home test results,Clinical,N35,55,Change of address,Non-Clinical,1
@@ -7628,13 +7628,13 @@ C9,8,Prednisone,Clinical,C82,127,Injection technique and site,Clinical,1
 C9,8,Prednisone,Clinical,C88,129,Corticosteroid suppositories,Clinical,1
 C9,8,Prednisone,Clinical,N48,130,Inquiry about Humira drug level results,Non-Clinical,1
 C9,8,Prednisone,Clinical,C92,131,Dietitian,Clinical,1
-C9,8,Prednisone,Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,1
+C9,8,Prednisone,Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,1
 C9,8,Prednisone,Clinical,N52,159,Medical certificate for travel abroad,Non-Clinical,1
 C7,9,Biological infusions,Clinical,N40,83,Telephone reachability (times of day),Non-Clinical,1
 C7,9,Biological infusions,Clinical,C53,97,Pentasa/mesalazine,Clinical,1
 C7,9,Biological infusions,Clinical,N50,113,Home test app: download and phones,Non-Clinical,1
 C7,9,Biological infusions,Clinical,N55,133,QuantOnCal app (calprotectin home test),Non-Clinical,1
-C7,9,Biological infusions,Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,1
+C7,9,Biological infusions,Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,1
 C7,9,Biological infusions,Clinical,C85,141,Stress,Clinical,1
 C7,9,Biological infusions,Clinical,C78,143,Pharmacy and prescriptions,Clinical,1
 N6,10,Sending documents,Non-Clinical,C80,104,Weight change,Clinical,1
@@ -7683,7 +7683,7 @@ C14,15,"Iron, vitamins and folic acid",Clinical,N43,116,"Collecting items (count
 C14,15,"Iron, vitamins and folic acid",Clinical,C61,120,Contact if symptoms change,Clinical,1
 C14,15,"Iron, vitamins and folic acid",Clinical,C82,127,Injection technique and site,Clinical,1
 C14,15,"Iron, vitamins and folic acid",Clinical,N55,133,QuantOnCal app (calprotectin home test),Non-Clinical,1
-C14,15,"Iron, vitamins and folic acid",Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,1
+C14,15,"Iron, vitamins and folic acid",Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,1
 C14,15,"Iron, vitamins and folic acid",Clinical,N52,159,Medical certificate for travel abroad,Non-Clinical,1
 C14,15,"Iron, vitamins and folic acid",Clinical,C52,161,Stopping medication,Clinical,1
 C14,15,"Iron, vitamins and folic acid",Clinical,N54,165,"Questions (incl. UWV, personal)",Non-Clinical,1
@@ -7723,7 +7723,7 @@ N12,17,Forms and blood draws,Non-Clinical,C66,132,Dosage and tapering,Clinical,1
 N12,17,Forms and blood draws,Non-Clinical,N56,134,Periodic sessions / health check,Non-Clinical,1
 N12,17,Forms and blood draws,Non-Clinical,C76,137,COVID vaccine and immunosuppression,Clinical,1
 N12,17,Forms and blood draws,Non-Clinical,C87,147,Surgery and stoma,Clinical,1
-N12,17,Forms and blood draws,Non-Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,1
+N12,17,Forms and blood draws,Non-Clinical,C50,153,Bowel complaints and diarrhea,Clinical,1
 N12,17,Forms and blood draws,Non-Clinical,C93,155,Stoma complications,Clinical,1
 N12,17,Forms and blood draws,Non-Clinical,N54,165,"Questions (incl. UWV, personal)",Non-Clinical,1
 N4,18,Asking about options or alternatives,Non-Clinical,C62,107,"Repeat prescription (Pentasa, azathioprine, mesalazine)",Clinical,1
@@ -7748,7 +7748,7 @@ N14,19,"Forms (consent, lab)",Non-Clinical,C71,118,"Ultrasound, chest X-ray and 
 N14,19,"Forms (consent, lab)",Non-Clinical,C89,121,Blood results are fine,Clinical,1
 N14,19,"Forms (consent, lab)",Non-Clinical,C81,126,Calcium/vitamin and sulfasalazine prescription,Clinical,1
 N14,19,"Forms (consent, lab)",Non-Clinical,C92,131,Dietitian,Clinical,1
-N14,19,"Forms (consent, lab)",Non-Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,1
+N14,19,"Forms (consent, lab)",Non-Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,1
 N14,19,"Forms (consent, lab)",Non-Clinical,C76,137,COVID vaccine and immunosuppression,Clinical,1
 N14,19,"Forms (consent, lab)",Non-Clinical,C87,147,Surgery and stoma,Clinical,1
 N14,19,"Forms (consent, lab)",Non-Clinical,C93,155,Stoma complications,Clinical,1
@@ -7792,7 +7792,7 @@ N15,22,Inquiry about blood results,Non-Clinical,C76,137,COVID vaccine and immuno
 N15,22,Inquiry about blood results,Non-Clinical,N42,139,Message sent or not received,Non-Clinical,1
 N15,22,Inquiry about blood results,Non-Clinical,C85,141,Stress,Clinical,1
 N15,22,Inquiry about blood results,Non-Clinical,C75,144,Collecting medication,Clinical,1
-N15,22,Inquiry about blood results,Non-Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,1
+N15,22,Inquiry about blood results,Non-Clinical,C50,153,Bowel complaints and diarrhea,Clinical,1
 N15,22,Inquiry about blood results,Non-Clinical,N52,159,Medical certificate for travel abroad,Non-Clinical,1
 N15,22,Inquiry about blood results,Non-Clinical,C51,160,Night-time symptoms and sleep,Clinical,1
 N15,22,Inquiry about blood results,Non-Clinical,C52,161,Stopping medication,Clinical,1
@@ -7845,7 +7845,7 @@ C13,27,Biologicals (infusions),Clinical,C69,69,Thiosix and calcium prescription,
 C13,27,Biologicals (infusions),Clinical,C68,87,Endoscopy sedation and anaesthesia,Clinical,1
 C13,27,Biologicals (infusions),Clinical,C62,107,"Repeat prescription (Pentasa, azathioprine, mesalazine)",Clinical,1
 C13,27,Biologicals (infusions),Clinical,N32,124,Mail/letters received and noted,Non-Clinical,1
-C13,27,Biologicals (infusions),Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,1
+C13,27,Biologicals (infusions),Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,1
 C13,27,Biologicals (infusions),Clinical,N53,138,Having heard news,Non-Clinical,1
 C13,27,Biologicals (infusions),Clinical,C85,141,Stress,Clinical,1
 C13,27,Biologicals (infusions),Clinical,C78,143,Pharmacy and prescriptions,Clinical,1
@@ -7873,7 +7873,7 @@ C23,28,Repeat prescriptions (incl. Questran),Clinical,N55,133,QuantOnCal app (ca
 C23,28,Repeat prescriptions (incl. Questran),Clinical,C85,141,Stress,Clinical,1
 C23,28,Repeat prescriptions (incl. Questran),Clinical,C91,142,Inflammatory markers,Clinical,1
 C23,28,Repeat prescriptions (incl. Questran),Clinical,N26,150,Request to discuss options,Non-Clinical,1
-C23,28,Repeat prescriptions (incl. Questran),Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,1
+C23,28,Repeat prescriptions (incl. Questran),Clinical,C50,153,Bowel complaints and diarrhea,Clinical,1
 C23,28,Repeat prescriptions (incl. Questran),Clinical,C55,154,Bowel complaints and their cause,Clinical,1
 C23,28,Repeat prescriptions (incl. Questran),Clinical,C51,160,Night-time symptoms and sleep,Clinical,1
 C23,28,Repeat prescriptions (incl. Questran),Clinical,N44,164,Asking a question,Non-Clinical,1
@@ -7911,9 +7911,9 @@ N21,31,Periodic check (IBD coach),Non-Clinical,C89,121,Blood results are fine,Cl
 N21,31,Periodic check (IBD coach),Non-Clinical,C81,126,Calcium/vitamin and sulfasalazine prescription,Clinical,1
 N21,31,Periodic check (IBD coach),Non-Clinical,C82,127,Injection technique and site,Clinical,1
 N21,31,Periodic check (IBD coach),Non-Clinical,N51,128,Asking a question,Non-Clinical,1
-N21,31,Periodic check (IBD coach),Non-Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,1
+N21,31,Periodic check (IBD coach),Non-Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,1
 N21,31,Periodic check (IBD coach),Non-Clinical,C90,140,Attachments and photos,Clinical,1
-N21,31,Periodic check (IBD coach),Non-Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,1
+N21,31,Periodic check (IBD coach),Non-Clinical,C50,153,Bowel complaints and diarrhea,Clinical,1
 N21,31,Periodic check (IBD coach),Non-Clinical,N44,164,Asking a question,Non-Clinical,1
 N21,31,Periodic check (IBD coach),Non-Clinical,C84,170,Infusion side effects,Clinical,1
 C22,32,Toilet frequency and urgency,Clinical,C31,51,Hospital admission,Clinical,1
@@ -7959,7 +7959,7 @@ N23,34,Inquiry about stool test results,Non-Clinical,N32,124,Mail/letters receiv
 N23,34,Inquiry about stool test results,Non-Clinical,C81,126,Calcium/vitamin and sulfasalazine prescription,Clinical,1
 N23,34,Inquiry about stool test results,Non-Clinical,C82,127,Injection technique and site,Clinical,1
 N23,34,Inquiry about stool test results,Non-Clinical,C66,132,Dosage and tapering,Clinical,1
-N23,34,Inquiry about stool test results,Non-Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,1
+N23,34,Inquiry about stool test results,Non-Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,1
 N23,34,Inquiry about stool test results,Non-Clinical,N42,139,Message sent or not received,Non-Clinical,1
 N23,34,Inquiry about stool test results,Non-Clinical,C79,148,Worsening symptoms and contact,Clinical,1
 N23,34,Inquiry about stool test results,Non-Clinical,C55,154,Bowel complaints and their cause,Clinical,1
@@ -7991,7 +7991,7 @@ N24,36,Delivering stool samples,Non-Clinical,C61,120,Contact if symptoms change,
 N24,36,Delivering stool samples,Non-Clinical,C88,129,Corticosteroid suppositories,Clinical,1
 N24,36,Delivering stool samples,Non-Clinical,C85,141,Stress,Clinical,1
 N24,36,Delivering stool samples,Non-Clinical,C91,142,Inflammatory markers,Clinical,1
-N24,36,Delivering stool samples,Non-Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,1
+N24,36,Delivering stool samples,Non-Clinical,C50,153,Bowel complaints and diarrhea,Clinical,1
 N24,36,Delivering stool samples,Non-Clinical,C93,155,Stoma complications,Clinical,1
 N24,36,Delivering stool samples,Non-Clinical,N54,165,"Questions (incl. UWV, personal)",Non-Clinical,1
 C20,37,Enemas and laxatives,Clinical,C48,52,Purinethol prescription,Clinical,1
@@ -8114,7 +8114,7 @@ C30,47,Pharmacy and prescriptions,Clinical,C67,109,Stopping or tapering (incl. s
 C30,47,Pharmacy and prescriptions,Clinical,C61,120,Contact if symptoms change,Clinical,1
 C30,47,Pharmacy and prescriptions,Clinical,C63,122,"Ointments, creams and drops",Clinical,1
 C30,47,Pharmacy and prescriptions,Clinical,N56,134,Periodic sessions / health check,Non-Clinical,1
-C30,47,Pharmacy and prescriptions,Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,1
+C30,47,Pharmacy and prescriptions,Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,1
 C30,47,Pharmacy and prescriptions,Clinical,N42,139,Message sent or not received,Non-Clinical,1
 C30,47,Pharmacy and prescriptions,Clinical,C91,142,Inflammatory markers,Clinical,1
 C30,47,Pharmacy and prescriptions,Clinical,C57,151,"Inflammation (bowel, bladder, teeth)",Clinical,1
@@ -8145,7 +8145,7 @@ N33,49,Inquiry about blood/stool results,Non-Clinical,C63,122,"Ointments, creams
 N33,49,Inquiry about blood/stool results,Non-Clinical,N32,124,Mail/letters received and noted,Non-Clinical,1
 N33,49,Inquiry about blood/stool results,Non-Clinical,C66,132,Dosage and tapering,Clinical,1
 N33,49,Inquiry about blood/stool results,Non-Clinical,N56,134,Periodic sessions / health check,Non-Clinical,1
-N33,49,Inquiry about blood/stool results,Non-Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,1
+N33,49,Inquiry about blood/stool results,Non-Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,1
 N33,49,Inquiry about blood/stool results,Non-Clinical,N42,139,Message sent or not received,Non-Clinical,1
 N33,49,Inquiry about blood/stool results,Non-Clinical,C90,140,Attachments and photos,Clinical,1
 N33,49,Inquiry about blood/stool results,Non-Clinical,C78,143,Pharmacy and prescriptions,Clinical,1
@@ -8171,7 +8171,7 @@ C16,50,Pharmacy and prescriptions,Clinical,N53,138,Having heard news,Non-Clinica
 C16,50,Pharmacy and prescriptions,Clinical,C91,142,Inflammatory markers,Clinical,1
 C16,50,Pharmacy and prescriptions,Clinical,C57,151,"Inflammation (bowel, bladder, teeth)",Clinical,1
 C16,50,Pharmacy and prescriptions,Clinical,C83,152,Bowel activity,Clinical,1
-C16,50,Pharmacy and prescriptions,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,1
+C16,50,Pharmacy and prescriptions,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,1
 C16,50,Pharmacy and prescriptions,Clinical,C55,154,Bowel complaints and their cause,Clinical,1
 C16,50,Pharmacy and prescriptions,Clinical,C86,166,Insurance and applications,Clinical,1
 C16,50,Pharmacy and prescriptions,Clinical,C84,170,Infusion side effects,Clinical,1
@@ -8184,7 +8184,7 @@ C31,51,Hospital admission,Clinical,C64,108,Symptoms and feeling well/unwell,Clin
 C31,51,Hospital admission,Clinical,C61,120,Contact if symptoms change,Clinical,1
 C31,51,Hospital admission,Clinical,C88,129,Corticosteroid suppositories,Clinical,1
 C31,51,Hospital admission,Clinical,C92,131,Dietitian,Clinical,1
-C31,51,Hospital admission,Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,1
+C31,51,Hospital admission,Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,1
 C31,51,Hospital admission,Clinical,C91,142,Inflammatory markers,Clinical,1
 C31,51,Hospital admission,Clinical,C78,143,Pharmacy and prescriptions,Clinical,1
 C31,51,Hospital admission,Clinical,C79,148,Worsening symptoms and contact,Clinical,1
@@ -8245,7 +8245,7 @@ N35,55,Change of address,Non-Clinical,C65,117,Pregnancy,Clinical,1
 N35,55,Change of address,Non-Clinical,C88,129,Corticosteroid suppositories,Clinical,1
 N35,55,Change of address,Non-Clinical,C92,131,Dietitian,Clinical,1
 N35,55,Change of address,Non-Clinical,N56,134,Periodic sessions / health check,Non-Clinical,1
-N35,55,Change of address,Non-Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,1
+N35,55,Change of address,Non-Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,1
 N35,55,Change of address,Non-Clinical,C76,137,COVID vaccine and immunosuppression,Clinical,1
 N35,55,Change of address,Non-Clinical,C90,140,Attachments and photos,Clinical,1
 N35,55,Change of address,Non-Clinical,C78,143,Pharmacy and prescriptions,Clinical,1
@@ -8399,7 +8399,7 @@ C56,70,Bowel examination scheduling,Clinical,C89,121,Blood results are fine,Clin
 C56,70,Bowel examination scheduling,Clinical,C63,122,"Ointments, creams and drops",Clinical,1
 C56,70,Bowel examination scheduling,Clinical,N48,130,Inquiry about Humira drug level results,Non-Clinical,1
 C56,70,Bowel examination scheduling,Clinical,N55,133,QuantOnCal app (calprotectin home test),Non-Clinical,1
-C56,70,Bowel examination scheduling,Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,1
+C56,70,Bowel examination scheduling,Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,1
 C56,70,Bowel examination scheduling,Clinical,C76,137,COVID vaccine and immunosuppression,Clinical,1
 C56,70,Bowel examination scheduling,Clinical,N53,138,Having heard news,Non-Clinical,1
 C56,70,Bowel examination scheduling,Clinical,C90,140,Attachments and photos,Clinical,1
@@ -8427,7 +8427,7 @@ N31,71,Letters/emails received,Non-Clinical,C81,126,Calcium/vitamin and sulfasal
 N31,71,Letters/emails received,Non-Clinical,N51,128,Asking a question,Non-Clinical,1
 N31,71,Letters/emails received,Non-Clinical,C88,129,Corticosteroid suppositories,Clinical,1
 N31,71,Letters/emails received,Non-Clinical,N56,134,Periodic sessions / health check,Non-Clinical,1
-N31,71,Letters/emails received,Non-Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,1
+N31,71,Letters/emails received,Non-Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,1
 N31,71,Letters/emails received,Non-Clinical,C76,137,COVID vaccine and immunosuppression,Clinical,1
 N31,71,Letters/emails received,Non-Clinical,N53,138,Having heard news,Non-Clinical,1
 N31,71,Letters/emails received,Non-Clinical,C85,141,Stress,Clinical,1
@@ -8450,7 +8450,7 @@ C46,72,COVID-19 risk group and measures,Clinical,C89,121,Blood results are fine,
 C46,72,COVID-19 risk group and measures,Clinical,N48,130,Inquiry about Humira drug level results,Non-Clinical,1
 C46,72,COVID-19 risk group and measures,Clinical,C92,131,Dietitian,Clinical,1
 C46,72,COVID-19 risk group and measures,Clinical,C66,132,Dosage and tapering,Clinical,1
-C46,72,COVID-19 risk group and measures,Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,1
+C46,72,COVID-19 risk group and measures,Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,1
 C46,72,COVID-19 risk group and measures,Clinical,N42,139,Message sent or not received,Non-Clinical,1
 C46,72,COVID-19 risk group and measures,Clinical,C90,140,Attachments and photos,Clinical,1
 C46,72,COVID-19 risk group and measures,Clinical,C75,144,Collecting medication,Clinical,1
@@ -8565,7 +8565,7 @@ C59,81,Research or screening participation,Clinical,N53,138,Having heard news,No
 C59,81,Research or screening participation,Clinical,N42,139,Message sent or not received,Non-Clinical,1
 C59,81,Research or screening participation,Clinical,C91,142,Inflammatory markers,Clinical,1
 C59,81,Research or screening participation,Clinical,C83,152,Bowel activity,Clinical,1
-C59,81,Research or screening participation,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,1
+C59,81,Research or screening participation,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,1
 C59,81,Research or screening participation,Clinical,C93,155,Stoma complications,Clinical,1
 C59,81,Research or screening participation,Clinical,N47,157,Follow-up (check-up) appointments,Non-Clinical,1
 C59,81,Research or screening participation,Clinical,C52,161,Stopping medication,Clinical,1
@@ -8596,9 +8596,9 @@ N40,83,Telephone reachability (times of day),Non-Clinical,N36,112,Timing questio
 N40,83,Telephone reachability (times of day),Non-Clinical,C61,120,Contact if symptoms change,Clinical,1
 N40,83,Telephone reachability (times of day),Non-Clinical,N32,124,Mail/letters received and noted,Non-Clinical,1
 N40,83,Telephone reachability (times of day),Non-Clinical,C92,131,Dietitian,Clinical,1
-N40,83,Telephone reachability (times of day),Non-Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,1
+N40,83,Telephone reachability (times of day),Non-Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,1
 N40,83,Telephone reachability (times of day),Non-Clinical,C57,151,"Inflammation (bowel, bladder, teeth)",Clinical,1
-N40,83,Telephone reachability (times of day),Non-Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,1
+N40,83,Telephone reachability (times of day),Non-Clinical,C50,153,Bowel complaints and diarrhea,Clinical,1
 N40,83,Telephone reachability (times of day),Non-Clinical,C54,158,"Nausea, vomiting and appetite",Clinical,1
 N40,83,Telephone reachability (times of day),Non-Clinical,N54,165,"Questions (incl. UWV, personal)",Non-Clinical,1
 N18,85,Agreeing to a proposal or participation,Non-Clinical,C80,104,Weight change,Clinical,1
@@ -8610,7 +8610,7 @@ N18,85,Agreeing to a proposal or participation,Non-Clinical,C72,119,Urine and bl
 N18,85,Agreeing to a proposal or participation,Non-Clinical,N32,124,Mail/letters received and noted,Non-Clinical,1
 N18,85,Agreeing to a proposal or participation,Non-Clinical,C81,126,Calcium/vitamin and sulfasalazine prescription,Clinical,1
 N18,85,Agreeing to a proposal or participation,Non-Clinical,C66,132,Dosage and tapering,Clinical,1
-N18,85,Agreeing to a proposal or participation,Non-Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,1
+N18,85,Agreeing to a proposal or participation,Non-Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,1
 N18,85,Agreeing to a proposal or participation,Non-Clinical,C85,141,Stress,Clinical,1
 N18,85,Agreeing to a proposal or participation,Non-Clinical,C78,143,Pharmacy and prescriptions,Clinical,1
 N18,85,Agreeing to a proposal or participation,Non-Clinical,C75,144,Collecting medication,Clinical,1
@@ -8646,12 +8646,12 @@ C68,87,Endoscopy sedation and anaesthesia,Clinical,C63,122,"Ointments, creams an
 C68,87,Endoscopy sedation and anaesthesia,Clinical,C81,126,Calcium/vitamin and sulfasalazine prescription,Clinical,1
 C68,87,Endoscopy sedation and anaesthesia,Clinical,C82,127,Injection technique and site,Clinical,1
 C68,87,Endoscopy sedation and anaesthesia,Clinical,C92,131,Dietitian,Clinical,1
-C68,87,Endoscopy sedation and anaesthesia,Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,1
+C68,87,Endoscopy sedation and anaesthesia,Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,1
 C68,87,Endoscopy sedation and anaesthesia,Clinical,C76,137,COVID vaccine and immunosuppression,Clinical,1
 C68,87,Endoscopy sedation and anaesthesia,Clinical,C90,140,Attachments and photos,Clinical,1
 C68,87,Endoscopy sedation and anaesthesia,Clinical,C91,142,Inflammatory markers,Clinical,1
 C68,87,Endoscopy sedation and anaesthesia,Clinical,C79,148,Worsening symptoms and contact,Clinical,1
-C68,87,Endoscopy sedation and anaesthesia,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,1
+C68,87,Endoscopy sedation and anaesthesia,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,1
 C68,87,Endoscopy sedation and anaesthesia,Clinical,N54,165,"Questions (incl. UWV, personal)",Non-Clinical,1
 C68,87,Endoscopy sedation and anaesthesia,Clinical,C73,171,Recent outpatient visit,Clinical,1
 C29,88,Ordering prescriptions,Clinical,C49,89,Hoping for improvement,Clinical,1
@@ -8661,7 +8661,7 @@ C29,88,Ordering prescriptions,Clinical,C67,109,Stopping or tapering (incl. smoki
 C29,88,Ordering prescriptions,Clinical,C61,120,Contact if symptoms change,Clinical,1
 C29,88,Ordering prescriptions,Clinical,C63,122,"Ointments, creams and drops",Clinical,1
 C29,88,Ordering prescriptions,Clinical,C92,131,Dietitian,Clinical,1
-C29,88,Ordering prescriptions,Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,1
+C29,88,Ordering prescriptions,Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,1
 C29,88,Ordering prescriptions,Clinical,C76,137,COVID vaccine and immunosuppression,Clinical,1
 C29,88,Ordering prescriptions,Clinical,C91,142,Inflammatory markers,Clinical,1
 C29,88,Ordering prescriptions,Clinical,C79,148,Worsening symptoms and contact,Clinical,1
@@ -8712,7 +8712,7 @@ C58,91,Acid inhibitors (PPIs),Clinical,C91,142,Inflammatory markers,Clinical,1
 C58,91,Acid inhibitors (PPIs),Clinical,N38,149,Finding documents,Non-Clinical,1
 C58,91,Acid inhibitors (PPIs),Clinical,N26,150,Request to discuss options,Non-Clinical,1
 C58,91,Acid inhibitors (PPIs),Clinical,C57,151,"Inflammation (bowel, bladder, teeth)",Clinical,1
-C58,91,Acid inhibitors (PPIs),Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,1
+C58,91,Acid inhibitors (PPIs),Clinical,C50,153,Bowel complaints and diarrhea,Clinical,1
 C58,91,Acid inhibitors (PPIs),Clinical,N52,159,Medical certificate for travel abroad,Non-Clinical,1
 C58,91,Acid inhibitors (PPIs),Clinical,N44,164,Asking a question,Non-Clinical,1
 C58,91,Acid inhibitors (PPIs),Clinical,N46,168,Message reminders and follow-ups,Non-Clinical,1
@@ -8823,11 +8823,11 @@ N45,103,Home test app: scanning errors,Non-Clinical,C82,127,Injection technique 
 N45,103,Home test app: scanning errors,Non-Clinical,N48,130,Inquiry about Humira drug level results,Non-Clinical,1
 N45,103,Home test app: scanning errors,Non-Clinical,C92,131,Dietitian,Clinical,1
 N45,103,Home test app: scanning errors,Non-Clinical,C66,132,Dosage and tapering,Clinical,1
-N45,103,Home test app: scanning errors,Non-Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,1
+N45,103,Home test app: scanning errors,Non-Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,1
 N45,103,Home test app: scanning errors,Non-Clinical,C75,144,Collecting medication,Clinical,1
 N45,103,Home test app: scanning errors,Non-Clinical,N26,150,Request to discuss options,Non-Clinical,1
 N45,103,Home test app: scanning errors,Non-Clinical,C57,151,"Inflammation (bowel, bladder, teeth)",Clinical,1
-N45,103,Home test app: scanning errors,Non-Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,1
+N45,103,Home test app: scanning errors,Non-Clinical,C50,153,Bowel complaints and diarrhea,Clinical,1
 N45,103,Home test app: scanning errors,Non-Clinical,N47,157,Follow-up (check-up) appointments,Non-Clinical,1
 N45,103,Home test app: scanning errors,Non-Clinical,C54,158,"Nausea, vomiting and appetite",Clinical,1
 N45,103,Home test app: scanning errors,Non-Clinical,C51,160,Night-time symptoms and sleep,Clinical,1
@@ -8839,7 +8839,7 @@ C80,104,Weight change,Clinical,C72,119,Urine and bladder infection,Clinical,1
 C80,104,Weight change,Clinical,C89,121,Blood results are fine,Clinical,1
 C80,104,Weight change,Clinical,N32,124,Mail/letters received and noted,Non-Clinical,1
 C80,104,Weight change,Clinical,N51,128,Asking a question,Non-Clinical,1
-C80,104,Weight change,Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,1
+C80,104,Weight change,Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,1
 C80,104,Weight change,Clinical,C90,140,Attachments and photos,Clinical,1
 C80,104,Weight change,Clinical,C85,141,Stress,Clinical,1
 C80,104,Weight change,Clinical,C78,143,Pharmacy and prescriptions,Clinical,1
@@ -8853,7 +8853,7 @@ N39,105,Appointments scheduled/confirmed,Non-Clinical,C92,131,Dietitian,Clinical
 N39,105,Appointments scheduled/confirmed,Non-Clinical,C66,132,Dosage and tapering,Clinical,1
 N39,105,Appointments scheduled/confirmed,Non-Clinical,N55,133,QuantOnCal app (calprotectin home test),Non-Clinical,1
 N39,105,Appointments scheduled/confirmed,Non-Clinical,N56,134,Periodic sessions / health check,Non-Clinical,1
-N39,105,Appointments scheduled/confirmed,Non-Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,1
+N39,105,Appointments scheduled/confirmed,Non-Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,1
 N39,105,Appointments scheduled/confirmed,Non-Clinical,C76,137,COVID vaccine and immunosuppression,Clinical,1
 N39,105,Appointments scheduled/confirmed,Non-Clinical,N53,138,Having heard news,Non-Clinical,1
 N39,105,Appointments scheduled/confirmed,Non-Clinical,N42,139,Message sent or not received,Non-Clinical,1
@@ -8922,7 +8922,7 @@ N36,112,Timing questions,Non-Clinical,N32,124,Mail/letters received and noted,No
 N36,112,Timing questions,Non-Clinical,C82,127,Injection technique and site,Clinical,1
 N36,112,Timing questions,Non-Clinical,C88,129,Corticosteroid suppositories,Clinical,1
 N36,112,Timing questions,Non-Clinical,C66,132,Dosage and tapering,Clinical,1
-N36,112,Timing questions,Non-Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,1
+N36,112,Timing questions,Non-Clinical,C50,153,Bowel complaints and diarrhea,Clinical,1
 N36,112,Timing questions,Non-Clinical,C55,154,Bowel complaints and their cause,Clinical,1
 N36,112,Timing questions,Non-Clinical,C54,158,"Nausea, vomiting and appetite",Clinical,1
 N36,112,Timing questions,Non-Clinical,N52,159,Medical certificate for travel abroad,Non-Clinical,1
@@ -8957,7 +8957,7 @@ N43,116,"Collecting items (counter, tomorrow)",Non-Clinical,C87,147,Surgery and 
 N43,116,"Collecting items (counter, tomorrow)",Non-Clinical,N26,150,Request to discuss options,Non-Clinical,1
 N43,116,"Collecting items (counter, tomorrow)",Non-Clinical,C57,151,"Inflammation (bowel, bladder, teeth)",Clinical,1
 N43,116,"Collecting items (counter, tomorrow)",Non-Clinical,C83,152,Bowel activity,Clinical,1
-N43,116,"Collecting items (counter, tomorrow)",Non-Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,1
+N43,116,"Collecting items (counter, tomorrow)",Non-Clinical,C50,153,Bowel complaints and diarrhea,Clinical,1
 N43,116,"Collecting items (counter, tomorrow)",Non-Clinical,C55,154,Bowel complaints and their cause,Clinical,1
 N43,116,"Collecting items (counter, tomorrow)",Non-Clinical,N47,157,Follow-up (check-up) appointments,Non-Clinical,1
 N43,116,"Collecting items (counter, tomorrow)",Non-Clinical,N44,164,Asking a question,Non-Clinical,1
@@ -8967,7 +8967,7 @@ C65,117,Pregnancy,Clinical,C81,126,Calcium/vitamin and sulfasalazine prescriptio
 C65,117,Pregnancy,Clinical,C82,127,Injection technique and site,Clinical,1
 C65,117,Pregnancy,Clinical,N51,128,Asking a question,Non-Clinical,1
 C65,117,Pregnancy,Clinical,N55,133,QuantOnCal app (calprotectin home test),Non-Clinical,1
-C65,117,Pregnancy,Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,1
+C65,117,Pregnancy,Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,1
 C65,117,Pregnancy,Clinical,C76,137,COVID vaccine and immunosuppression,Clinical,1
 C65,117,Pregnancy,Clinical,N42,139,Message sent or not received,Non-Clinical,1
 C65,117,Pregnancy,Clinical,C90,140,Attachments and photos,Clinical,1
@@ -8982,7 +8982,7 @@ C71,118,"Ultrasound, chest X-ray and CT",Clinical,C92,131,Dietitian,Clinical,1
 C71,118,"Ultrasound, chest X-ray and CT",Clinical,N53,138,Having heard news,Non-Clinical,1
 C71,118,"Ultrasound, chest X-ray and CT",Clinical,C78,143,Pharmacy and prescriptions,Clinical,1
 C71,118,"Ultrasound, chest X-ray and CT",Clinical,C83,152,Bowel activity,Clinical,1
-C71,118,"Ultrasound, chest X-ray and CT",Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,1
+C71,118,"Ultrasound, chest X-ray and CT",Clinical,C50,153,Bowel complaints and diarrhea,Clinical,1
 C71,118,"Ultrasound, chest X-ray and CT",Clinical,N44,164,Asking a question,Non-Clinical,1
 C72,119,Urine and bladder infection,Clinical,N32,124,Mail/letters received and noted,Non-Clinical,1
 C72,119,Urine and bladder infection,Clinical,C81,126,Calcium/vitamin and sulfasalazine prescription,Clinical,1
@@ -8990,7 +8990,7 @@ C72,119,Urine and bladder infection,Clinical,C82,127,Injection technique and sit
 C72,119,Urine and bladder infection,Clinical,N51,128,Asking a question,Non-Clinical,1
 C72,119,Urine and bladder infection,Clinical,C88,129,Corticosteroid suppositories,Clinical,1
 C72,119,Urine and bladder infection,Clinical,C66,132,Dosage and tapering,Clinical,1
-C72,119,Urine and bladder infection,Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,1
+C72,119,Urine and bladder infection,Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,1
 C72,119,Urine and bladder infection,Clinical,C76,137,COVID vaccine and immunosuppression,Clinical,1
 C72,119,Urine and bladder infection,Clinical,N42,139,Message sent or not received,Non-Clinical,1
 C72,119,Urine and bladder infection,Clinical,C85,141,Stress,Clinical,1
@@ -9011,7 +9011,7 @@ C89,121,Blood results are fine,Clinical,C82,127,Injection technique and site,Cli
 C89,121,Blood results are fine,Clinical,N48,130,Inquiry about Humira drug level results,Non-Clinical,1
 C89,121,Blood results are fine,Clinical,C90,140,Attachments and photos,Clinical,1
 C89,121,Blood results are fine,Clinical,C79,148,Worsening symptoms and contact,Clinical,1
-C89,121,Blood results are fine,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,1
+C89,121,Blood results are fine,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,1
 C89,121,Blood results are fine,Clinical,C84,170,Infusion side effects,Clinical,1
 C89,121,Blood results are fine,Clinical,C73,171,Recent outpatient visit,Clinical,1
 C63,122,"Ointments, creams and drops",Clinical,N32,124,Mail/letters received and noted,Non-Clinical,1
@@ -9027,7 +9027,7 @@ N32,124,Mail/letters received and noted,Non-Clinical,C91,142,Inflammatory marker
 N32,124,Mail/letters received and noted,Non-Clinical,C75,144,Collecting medication,Clinical,1
 N32,124,Mail/letters received and noted,Non-Clinical,C79,148,Worsening symptoms and contact,Clinical,1
 N32,124,Mail/letters received and noted,Non-Clinical,N26,150,Request to discuss options,Non-Clinical,1
-N32,124,Mail/letters received and noted,Non-Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,1
+N32,124,Mail/letters received and noted,Non-Clinical,C50,153,Bowel complaints and diarrhea,Clinical,1
 N32,124,Mail/letters received and noted,Non-Clinical,N44,164,Asking a question,Non-Clinical,1
 N32,124,Mail/letters received and noted,Non-Clinical,N54,165,"Questions (incl. UWV, personal)",Non-Clinical,1
 N32,124,Mail/letters received and noted,Non-Clinical,N46,168,Message reminders and follow-ups,Non-Clinical,1
@@ -9042,10 +9042,10 @@ C81,126,Calcium/vitamin and sulfasalazine prescription,Clinical,N22,173,Asking a
 C82,127,Injection technique and site,Clinical,N51,128,Asking a question,Non-Clinical,1
 C82,127,Injection technique and site,Clinical,N48,130,Inquiry about Humira drug level results,Non-Clinical,1
 C82,127,Injection technique and site,Clinical,N56,134,Periodic sessions / health check,Non-Clinical,1
-C82,127,Injection technique and site,Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,1
+C82,127,Injection technique and site,Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,1
 C82,127,Injection technique and site,Clinical,C76,137,COVID vaccine and immunosuppression,Clinical,1
 C82,127,Injection technique and site,Clinical,C91,142,Inflammatory markers,Clinical,1
-C82,127,Injection technique and site,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,1
+C82,127,Injection technique and site,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,1
 C82,127,Injection technique and site,Clinical,C93,155,Stoma complications,Clinical,1
 C82,127,Injection technique and site,Clinical,N47,157,Follow-up (check-up) appointments,Non-Clinical,1
 C82,127,Injection technique and site,Clinical,N54,165,"Questions (incl. UWV, personal)",Non-Clinical,1
@@ -9105,25 +9105,25 @@ N55,133,QuantOnCal app (calprotectin home test),Non-Clinical,C83,152,Bowel activ
 N55,133,QuantOnCal app (calprotectin home test),Non-Clinical,C54,158,"Nausea, vomiting and appetite",Clinical,1
 N55,133,QuantOnCal app (calprotectin home test),Non-Clinical,C35,163,"Unclear (started, sample pot, hard pieces)",Clinical,1
 N55,133,QuantOnCal app (calprotectin home test),Non-Clinical,N44,164,Asking a question,Non-Clinical,1
-N56,134,Periodic sessions / health check,Non-Clinical,C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,1
+N56,134,Periodic sessions / health check,Non-Clinical,C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,1
 N56,134,Periodic sessions / health check,Non-Clinical,N53,138,Having heard news,Non-Clinical,1
 N56,134,Periodic sessions / health check,Non-Clinical,C90,140,Attachments and photos,Clinical,1
 N56,134,Periodic sessions / health check,Non-Clinical,C78,143,Pharmacy and prescriptions,Clinical,1
 N56,134,Periodic sessions / health check,Non-Clinical,C87,147,Surgery and stoma,Clinical,1
 N56,134,Periodic sessions / health check,Non-Clinical,C79,148,Worsening symptoms and contact,Clinical,1
 N56,134,Periodic sessions / health check,Non-Clinical,N38,149,Finding documents,Non-Clinical,1
-N56,134,Periodic sessions / health check,Non-Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,1
+N56,134,Periodic sessions / health check,Non-Clinical,C50,153,Bowel complaints and diarrhea,Clinical,1
 N56,134,Periodic sessions / health check,Non-Clinical,C35,163,"Unclear (started, sample pot, hard pieces)",Clinical,1
 N56,134,Periodic sessions / health check,Non-Clinical,N44,164,Asking a question,Non-Clinical,1
 N56,134,Periodic sessions / health check,Non-Clinical,N46,168,Message reminders and follow-ups,Non-Clinical,1
 N56,134,Periodic sessions / health check,Non-Clinical,C84,170,Infusion side effects,Clinical,1
 N56,134,Periodic sessions / health check,Non-Clinical,N22,173,Asking a question,Non-Clinical,1
-C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,N53,138,Having heard news,Non-Clinical,1
-C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,N38,149,Finding documents,Non-Clinical,1
-C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,C93,155,Stoma complications,Clinical,1
-C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,N47,157,Follow-up (check-up) appointments,Non-Clinical,1
-C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,C54,158,"Nausea, vomiting and appetite",Clinical,1
-C74,136,"Perianal abscess, fistula and haemorrhoids",Clinical,C86,166,Insurance and applications,Clinical,1
+C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,N53,138,Having heard news,Non-Clinical,1
+C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,N38,149,Finding documents,Non-Clinical,1
+C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,C93,155,Stoma complications,Clinical,1
+C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,N47,157,Follow-up (check-up) appointments,Non-Clinical,1
+C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,C54,158,"Nausea, vomiting and appetite",Clinical,1
+C74,136,"Perianal abscess, fistula and hemorrhoids",Clinical,C86,166,Insurance and applications,Clinical,1
 C76,137,COVID vaccine and immunosuppression,Clinical,N53,138,Having heard news,Non-Clinical,1
 C76,137,COVID vaccine and immunosuppression,Clinical,N42,139,Message sent or not received,Non-Clinical,1
 C76,137,COVID vaccine and immunosuppression,Clinical,C87,147,Surgery and stoma,Clinical,1
@@ -9136,7 +9136,7 @@ C76,137,COVID vaccine and immunosuppression,Clinical,N54,165,"Questions (incl. U
 C76,137,COVID vaccine and immunosuppression,Clinical,C84,170,Infusion side effects,Clinical,1
 N53,138,Having heard news,Non-Clinical,C79,148,Worsening symptoms and contact,Clinical,1
 N53,138,Having heard news,Non-Clinical,C57,151,"Inflammation (bowel, bladder, teeth)",Clinical,1
-N53,138,Having heard news,Non-Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,1
+N53,138,Having heard news,Non-Clinical,C50,153,Bowel complaints and diarrhea,Clinical,1
 N53,138,Having heard news,Non-Clinical,C54,158,"Nausea, vomiting and appetite",Clinical,1
 N53,138,Having heard news,Non-Clinical,N52,159,Medical certificate for travel abroad,Non-Clinical,1
 N53,138,Having heard news,Non-Clinical,C84,170,Infusion side effects,Clinical,1
@@ -9154,7 +9154,7 @@ N42,139,Message sent or not received,Non-Clinical,C73,171,Recent outpatient visi
 C90,140,Attachments and photos,Clinical,C91,142,Inflammatory markers,Clinical,1
 C90,140,Attachments and photos,Clinical,N38,149,Finding documents,Non-Clinical,1
 C90,140,Attachments and photos,Clinical,C83,152,Bowel activity,Clinical,1
-C90,140,Attachments and photos,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,1
+C90,140,Attachments and photos,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,1
 C90,140,Attachments and photos,Clinical,N47,157,Follow-up (check-up) appointments,Non-Clinical,1
 C90,140,Attachments and photos,Clinical,N44,164,Asking a question,Non-Clinical,1
 C90,140,Attachments and photos,Clinical,N46,168,Message reminders and follow-ups,Non-Clinical,1
@@ -9170,7 +9170,7 @@ C85,141,Stress,Clinical,C86,166,Insurance and applications,Clinical,1
 C91,142,Inflammatory markers,Clinical,C79,148,Worsening symptoms and contact,Clinical,1
 C91,142,Inflammatory markers,Clinical,N26,150,Request to discuss options,Non-Clinical,1
 C91,142,Inflammatory markers,Clinical,C83,152,Bowel activity,Clinical,1
-C91,142,Inflammatory markers,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,1
+C91,142,Inflammatory markers,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,1
 C91,142,Inflammatory markers,Clinical,C55,154,Bowel complaints and their cause,Clinical,1
 C91,142,Inflammatory markers,Clinical,C51,160,Night-time symptoms and sleep,Clinical,1
 C91,142,Inflammatory markers,Clinical,N46,168,Message reminders and follow-ups,Non-Clinical,1
@@ -9182,7 +9182,7 @@ C78,143,Pharmacy and prescriptions,Clinical,C73,171,Recent outpatient visit,Clin
 C78,143,Pharmacy and prescriptions,Clinical,N22,173,Asking a question,Non-Clinical,1
 C75,144,Collecting medication,Clinical,C79,148,Worsening symptoms and contact,Clinical,1
 C75,144,Collecting medication,Clinical,N26,150,Request to discuss options,Non-Clinical,1
-C75,144,Collecting medication,Clinical,C50,153,Bowel complaints and diarrhoea,Clinical,1
+C75,144,Collecting medication,Clinical,C50,153,Bowel complaints and diarrhea,Clinical,1
 C75,144,Collecting medication,Clinical,C55,154,Bowel complaints and their cause,Clinical,1
 C75,144,Collecting medication,Clinical,C54,158,"Nausea, vomiting and appetite",Clinical,1
 C75,144,Collecting medication,Clinical,C51,160,Night-time symptoms and sleep,Clinical,1
@@ -9209,8 +9209,8 @@ N38,149,Finding documents,Non-Clinical,C73,171,Recent outpatient visit,Clinical,
 C83,152,Bowel activity,Clinical,N47,157,Follow-up (check-up) appointments,Non-Clinical,1
 C83,152,Bowel activity,Clinical,C35,163,"Unclear (started, sample pot, hard pieces)",Clinical,1
 C83,152,Bowel activity,Clinical,N44,164,Asking a question,Non-Clinical,1
-C50,153,Bowel complaints and diarrhoea,Clinical,C93,155,Stoma complications,Clinical,1
-C50,153,Bowel complaints and diarrhoea,Clinical,N44,164,Asking a question,Non-Clinical,1
+C50,153,Bowel complaints and diarrhea,Clinical,C93,155,Stoma complications,Clinical,1
+C50,153,Bowel complaints and diarrhea,Clinical,N44,164,Asking a question,Non-Clinical,1
 C55,154,Bowel complaints and their cause,Clinical,N47,157,Follow-up (check-up) appointments,Non-Clinical,1
 C55,154,Bowel complaints and their cause,Clinical,N52,159,Medical certificate for travel abroad,Non-Clinical,1
 C55,154,Bowel complaints and their cause,Clinical,C86,166,Insurance and applications,Clinical,1

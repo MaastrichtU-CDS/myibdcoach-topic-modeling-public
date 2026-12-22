@@ -34,7 +34,7 @@ MODELS="--model robbert results/robbert/robbert_final_document_info.csv results/
         --model qwen3 results/qwen3/qwen3_final_document_info.csv results/qwen3/qwen3_final_topic_info_labeled.csv"
 
 prepare() {
-  # Input: the de-identified message export written by 00_Anonymization.ipynb, e.g.
+  # Input: the de-identified messages (de-identification is not part of this repository), e.g.
   #   MESSAGES=data/processed/anonymized_messages_<date>.csv bash scripts/run_pipeline.sh prepare
   : "${MESSAGES:?set MESSAGES to the de-identified message export (see README)}"
   python $TM/preprocess_messages.py --input_path "$MESSAGES" \
