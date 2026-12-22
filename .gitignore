@@ -1,0 +1,112 @@
+# ---------------------------------------------------------------------------
+# PRIVACY: patient messages, sentences, embeddings and anything with one row per
+# sentence or message must never be committed. Everything under data/, embeddings/
+# and results/ is ignored by default; only the aggregate result files listed below
+# are allowed. Run `python scripts/check_no_patient_data.py` before every commit.
+# ---------------------------------------------------------------------------
+
+# Inputs and intermediate files (patient text or derived from it)
+data/
+embeddings/
+chunks/
+logs/
+slurm/
+*.npy
+*.npz
+*.pkl
+*.parquet
+*.feather
+*.pt
+*.safetensors
+*.log
+
+# Environment and editor files
+*venv*/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+nohup.out
+slurm-*.out
+
+# ---------------------------------------------------------------------------
+# results/: ignored, except the files listed here
+# ---------------------------------------------------------------------------
+/results/**
+!/results/**/
+
+# Supplementary Tables S1-S6 (build_supplementary_tables.py)
+!/results/Supplementary_Tables_S1-S6.xlsx
+
+# Model comparison (Table 1, Table S1, trend plots, seed summary)
+!/results/model_comparison/model_comparison_revision.csv
+!/results/model_comparison/top_ranked_models.csv
+!/results/model_comparison/table1_selected_configurations.csv
+!/results/model_comparison/metric_summary_all_configurations.csv
+!/results/model_comparison/coherence_discrimination.csv
+!/results/model_comparison/candidate_configurations.csv
+!/results/model_comparison/seed_stability_summary.csv
+!/results/model_comparison/plots_per_model/*.png
+!/results/model_comparison/plots_comparison_model_average/*.png
+
+# Fitted models (BERTopic safetensors format: topic words, topic embeddings and the
+# per-sentence topic numbers; no text, no sentence embeddings)
+!/results/*/*_model_*/config.json
+!/results/*/*_model_*/ctfidf.bin
+!/results/*/*_model_*/ctfidf_config.json
+!/results/*/*_model_*/topic_embeddings.bin
+!/results/*/*_model_*/topics.json
+
+# Topic tables (top words, sizes, names, labels) and run settings
+!/results/*/*_topic_info_*.csv
+!/results/*/*_final_topic_info.csv
+!/results/*/*_final_topic_info_labeled.csv
+!/results/*/*_run_config.json
+
+# Message-level analysis (aggregates only)
+!/results/*/message_analysis/summary.json
+!/results/*/message_analysis/topic_ranking.csv
+!/results/*/message_analysis/topic_cooccurrence_pairs.csv
+!/results/*/message_analysis/workflow_sensitivity.csv
+!/results/*/message_analysis/macro_category_summary.csv
+
+# Data maps (Figure 2)
+!/results/*/plots/*_top_15_*_topics_plot.png
+
+# Topic merging of the model after outlier reassignment (Appendix E, Figure S1, Tables S3b/S6)
+!/results/robbert_merged/merge_config.json
+!/results/robbert_merged/robbert_merge_plan_manual.csv
+!/results/robbert_merged/robbert_merge_groups.json
+!/results/robbert_merged/robbert_topic_mapping.csv
+!/results/robbert_merged/robbert_hierarchy.csv
+!/results/robbert_merged/robbert_topic_tree.txt
+!/results/robbert_merged/merge_groups_dendrogram.png
+!/results/robbert_merged/merge_groups_dendrogram.pdf
+
+# Label changes after clinician review (documentation; not a supplementary table)
+!/results/labeling/label_changes.csv
+
+# Agreement and validation (Section 3.2, Table 3, Table S4b)
+!/results/validation/agreement_*.json
+!/results/validation/validation_metrics.csv
+!/results/validation/validation_metrics_scenarios.csv
+!/results/validation/subset_195_*/validation_metrics.csv
+
+# Seed stability (Tables S2a/S2b; see results/seed_stability/README.md)
+!/results/seed_stability/README.md
+!/results/seed_stability/*/*/*_metrics_per_seed.csv
+!/results/seed_stability/*/*/*_pairwise_stability.csv
+!/results/seed_stability/*/*/*_reproduction_check.txt
+
+# Never, even if a pattern above matches
+*document_info*
+*predictions*
+*false_negative*
+*unmatched*
+*message_level_topics*
+*message_id_map*
+*_tokens*
+*Representative*

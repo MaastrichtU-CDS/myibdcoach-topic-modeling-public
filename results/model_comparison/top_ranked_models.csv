@@ -1,0 +1,3 @@
+model_name,min_cluster_size,n_components,n_neighbors,seed,diversity_score,c_v_score,npmi,doc_assignment_pct,number_of_topics,source_file
+robbert,45,7,10,42,0.7086092715231788,0.3887626408115225,-0.0696857679400171,0.7081909572624177,151,robbert/run_001/robbert_results_chunk_18.csv
+qwen3,35,10,10,42,0.6793103448275862,0.3805196735478134,-0.0853101438704576,0.6215272619224483,174,qwen3/run_001/qwen3_results_chunk_13.csv

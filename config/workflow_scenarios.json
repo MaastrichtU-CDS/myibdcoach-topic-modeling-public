@@ -1,0 +1,40 @@
+{
+  "_comment": "Sensitivity analyses for workflow-dependent topics (reviewer comments 9 and 10). Each scenario relabels topics before the message-level aggregation. Topics are selected by a case-insensitive regular expression on Interpretation_Label (optionally restricted to a current Label), or listed explicitly per model under 'topics'. message_analysis.py prints the topics each rule selects: CHECK THEM after labeling. Macro-categories are not used (5 Dec 2026). Result-inquiry rule narrowed to 'inquir' on 5 Dec 2026: after the guideline relabelling, Non-Clinical test-logistics topics (lab forms, calprotectin stool samples, home-test app) would otherwise match 'result|calprotectin'. Topics with 'logistics' in the label are excluded (5 Dec 2026), so that renaming RobBERT topic 0 to 'Blood test logistics and result inquiries' does not change the selected topics.",
+  "scenarios": {
+    "prescriptions_administrative": {
+      "description": "Prescription requests handled administratively (comment 10)",
+      "relabel": [
+        {
+          "to": "Non-Clinical",
+          "interpretation_regex": "prescription|repeat prescription|pharmacy",
+          "from_label": "Clinical"
+        }
+      ]
+    },
+    "result_inquiries_clinical": {
+      "description": "Inquiries about laboratory/test results require clinical interpretation (comment 9)",
+      "relabel": [
+        {
+          "to": "Clinical",
+          "interpretation_regex": "^(?!.*(logistics|procedures)).*inquir",
+          "from_label": "Non-Clinical"
+        }
+      ]
+    },
+    "both": {
+      "description": "Both changes together",
+      "relabel": [
+        {
+          "to": "Non-Clinical",
+          "interpretation_regex": "prescription|repeat prescription|pharmacy",
+          "from_label": "Clinical"
+        },
+        {
+          "to": "Clinical",
+          "interpretation_regex": "^(?!.*(logistics|procedures)).*inquir",
+          "from_label": "Non-Clinical"
+        }
+      ]
+    }
+  }
+}

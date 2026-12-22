@@ -1,0 +1,38 @@
+{
+  "reference_set": "data/annotations/new_reference_set.csv",
+  "annotators": [
+    "Annotations_TS",
+    "Annotations_JZ"
+  ],
+  "n_sentences": 7029,
+  "n_messages": 2050,
+  "n_merged_with_mixed_labels_any_clinical": 1,
+  "percent_agreement": 0.8089,
+  "cohen_kappa": 0.6222,
+  "kappa_95ci_bootstrap": [
+    0.6007,
+    0.6429
+  ],
+  "bootstrap_unit": "message_id",
+  "n_disagreements": 1343,
+  "Annotations_JZ_clinical_Annotations_TS_non_clinical": 1064,
+  "Annotations_TS_clinical_Annotations_JZ_non_clinical": 279,
+  "disagreements_resolved_to": {
+    "Clinical": 1120,
+    "Non-Clinical": 223
+  },
+  "final_label_distribution": {
+    "Clinical": 4070,
+    "Non-Clinical": 2959
+  },
+  "agreement_table": {
+    "Clinical": {
+      "Clinical": 2950,
+      "Non-Clinical": 1064
+    },
+    "Non-Clinical": {
+      "Clinical": 279,
+      "Non-Clinical": 2736
+    }
+  }
+}

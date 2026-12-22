@@ -1,0 +1,5 @@
+,diversity_score,diversity_score,diversity_score,c_v_score,c_v_score,c_v_score,npmi,npmi,npmi
+,min,max,std,min,max,std,min,max,std
+model_name,,,,,,,,,
+qwen3,0.6399,0.6793,0.0087,0.3634,0.3912,0.0071,-0.1089,-0.0592,0.0138
+robbert,0.6724,0.7086,0.011,0.362,0.3888,0.0084,-0.1208,-0.0677,0.0145

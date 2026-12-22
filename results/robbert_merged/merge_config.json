@@ -1,0 +1,328 @@
+{
+  "_comment": "Merge groups for the model after outlier reassignment (author review 22 Dec 2026). Rule: a merged group must be exactly one branch of the dendrogram of that model. Topic numbers = the 151 RobBERT topics. Edit and rerun make_merge_plan.py --groups-json and plot_merge_groups.py --config.",
+  "groups": {
+    "greetings_signoffs": [
+      66,
+      48,
+      50,
+      130,
+      138
+    ],
+    "signoffs_thanks": [
+      98,
+      123,
+      122,
+      37,
+      20,
+      101,
+      75,
+      82,
+      91
+    ],
+    "acknowledgement_signoffs": [
+      19,
+      35,
+      141
+    ],
+    "cold_symptoms": [
+      65,
+      85
+    ],
+    "abdominal_complaints": [
+      112,
+      80,
+      52,
+      111,
+      42
+    ],
+    "perianal_complaints": [
+      147,
+      113
+    ],
+    "toilet_and_stool": [
+      22,
+      100,
+      79,
+      77,
+      13,
+      55
+    ],
+    "skin_complaints": [
+      149,
+      92
+    ],
+    "pain": [
+      59,
+      53,
+      145
+    ],
+    "stool_blood_test_procedure": [
+      0,
+      1
+    ],
+    "quantoncal_app": [
+      102,
+      126
+    ],
+    "test_result_inquiry": [
+      54,
+      16
+    ],
+    "periodic_check": [
+      88,
+      36
+    ],
+    "lab_forms": [
+      58,
+      21
+    ],
+    "ibd_disease": [
+      17,
+      115
+    ],
+    "biological_infusion": [
+      120,
+      10,
+      106
+    ],
+    "stelara_injection": [
+      119,
+      140
+    ],
+    "humira_simponi_injection": [
+      124,
+      43,
+      6
+    ],
+    "general_medication": [
+      26,
+      5
+    ],
+    "enemas_rectal_foam": [
+      70,
+      116
+    ],
+    "pharmacy_prescriptions": [
+      78,
+      2,
+      30
+    ],
+    "vaccination_immunity_covid": [
+      23,
+      129,
+      8
+    ],
+    "endoscopic_examination": [
+      49,
+      24,
+      72
+    ],
+    "endoscopy_preparation": [
+      51,
+      135
+    ],
+    "endoscopy_scheduling": [
+      69,
+      127
+    ],
+    "surgery": [
+      125,
+      28
+    ],
+    "doctor_contact": [
+      96,
+      4
+    ],
+    "appointment_planning": [
+      18,
+      57,
+      7,
+      44
+    ],
+    "telephone_contact": [
+      27,
+      38,
+      132,
+      87
+    ],
+    "work_disease_management": [
+      142,
+      62
+    ],
+    "eating_drinking": [
+      143,
+      33
+    ],
+    "how_it_is_going": [
+      74,
+      68,
+      71
+    ],
+    "advice_and_options": [
+      61,
+      25,
+      9,
+      118
+    ],
+    "questions_to_discuss": [
+      73,
+      93,
+      86,
+      31,
+      63
+    ],
+    "suppositories": [
+      146,
+      76,
+      46
+    ],
+    "mails_messages": [
+      110,
+      3
+    ]
+  },
+  "themes": {
+    "Greetings & sign-offs": [
+      "greetings_signoffs",
+      "signoffs_thanks",
+      "acknowledgement_signoffs"
+    ],
+    "Symptoms": [
+      "cold_symptoms",
+      "abdominal_complaints",
+      "perianal_complaints",
+      "toilet_and_stool",
+      "skin_complaints",
+      "pain"
+    ],
+    "Tests & results": [
+      "stool_blood_test_procedure",
+      "quantoncal_app",
+      "test_result_inquiry",
+      "periodic_check",
+      "lab_forms"
+    ],
+    "Disease & medication": [
+      "ibd_disease",
+      "biological_infusion",
+      "stelara_injection",
+      "humira_simponi_injection",
+      "general_medication",
+      "enemas_rectal_foam",
+      "suppositories",
+      "pharmacy_prescriptions",
+      "vaccination_immunity_covid"
+    ],
+    "Procedures": [
+      "endoscopic_examination",
+      "endoscopy_preparation",
+      "endoscopy_scheduling",
+      "surgery"
+    ],
+    "Care contacts": [
+      "doctor_contact",
+      "appointment_planning",
+      "telephone_contact"
+    ],
+    "Daily life & conversation": [
+      "work_disease_management",
+      "eating_drinking",
+      "how_it_is_going",
+      "advice_and_options",
+      "questions_to_discuss"
+    ],
+    "Administrative": [
+      "mails_messages"
+    ]
+  },
+  "group_labels": {
+    "greetings_signoffs": "Greetings and sign-offs",
+    "signoffs_thanks": "Sign-offs and thanks",
+    "acknowledgement_signoffs": "Acknowledgement (good, clear) and sign-offs",
+    "pain": "Pain (general, back and joints)",
+    "stool_blood_test_procedure": "Stool and blood tests (procedure)",
+    "quantoncal_app": "QuantOnCal app (calprotectin home test)",
+    "test_result_inquiry": "Test result inquiries",
+    "periodic_check": "Periodic check (IBD coach questionnaire)",
+    "lab_forms": "Lab forms / forms in general",
+    "ibd_disease": "IBD (Crohn's disease, ulcerative colitis)",
+    "biological_infusion": "Biological infusions (infliximab, vedolizumab)",
+    "stelara_injection": "Stelara (ustekinumab) injections",
+    "humira_simponi_injection": "Humira/Simponi injections",
+    "enemas_rectal_foam": "Enemas and rectal foam",
+    "pharmacy_prescriptions": "Pharmacy and prescriptions",
+    "vaccination_immunity_covid": "Vaccination, immunity and COVID-19",
+    "endoscopic_examination": "Endoscopic examination",
+    "doctor_contact": "Doctor consultations (GP, gastroenterologist)",
+    "appointment_planning": "Appointment planning",
+    "work_disease_management": "Work and coping with the disease",
+    "eating_drinking": "Eating and drinking",
+    "how_it_is_going": "How it is going / feeling well or unwell",
+    "questions_to_discuss": "Questions to discuss",
+    "advice_and_options": "Asking and taking advice",
+    "suppositories": "Suppositories",
+    "mails_messages": "Mails and messages (incl. appointment invitations)",
+    "cold_symptoms": "Cold symptoms",
+    "abdominal_complaints": "Abdominal complaints",
+    "perianal_complaints": "Perianal complaints",
+    "toilet_and_stool": "Stool consistency and frequency",
+    "skin_complaints": "Skin complaints",
+    "general_medication": "General medication",
+    "endoscopy_preparation": "Endoscopy preparation",
+    "endoscopy_scheduling": "Endoscopy scheduling",
+    "surgery": "Surgery",
+    "telephone_contact": "Telephone contact"
+  },
+  "single_themes": {
+    "11": "Symptoms",
+    "83": "Symptoms",
+    "105": "Symptoms",
+    "109": "Tests & results",
+    "40": "Disease & medication",
+    "56": "Disease & medication",
+    "64": "Disease & medication",
+    "94": "Disease & medication",
+    "108": "Disease & medication",
+    "117": "Disease & medication",
+    "47": "Procedures",
+    "29": "Daily life & conversation",
+    "121": "Administrative",
+    "139": "Administrative",
+    "14": "Tests & results",
+    "34": "Tests & results",
+    "67": "Tests & results",
+    "114": "Tests & results",
+    "45": "Daily life & conversation",
+    "134": "Daily life & conversation",
+    "150": "Daily life & conversation",
+    "32": "Administrative",
+    "41": "Symptoms",
+    "15": "Symptoms",
+    "12": "Disease & medication",
+    "99": "Disease & medication",
+    "148": "Tests & results",
+    "103": "Disease & medication",
+    "90": "Disease & medication",
+    "128": "Disease & medication"
+  },
+  "check_notes": {
+    "pain": "59 (joint pain) included because the name covers joints; author listed 53 + 145",
+    "telephone_contact": "87 (psychologist and social work, Clinical) merged with the telephone topics (author decision 22 Dec, whole branch); group labeled Non-Clinical"
+  },
+  "review_note": "reviewed by a clinician",
+  "merged_labels": {
+    "_comment": "Label / Greeting_or_Signature of merged topics whose member topics disagree. All other merged topics take the label their members share; Greeting_or_Signature = yes only if all members are flagged.",
+    "vaccination_immunity_covid": {
+      "Label": "Clinical",
+      "reason": "8 (home tests / self-tests, Non-Clinical) is mostly COVID self-tests; mixed group labeled Clinical (conservative)"
+    },
+    "advice_and_options": {
+      "Greeting_or_Signature": "no",
+      "reason": "only 118 (acknowledgement) is flagged"
+    },
+    "telephone_contact": {
+      "Label": "Non-Clinical",
+      "reason": "87 (psychologist and social work, Clinical) is largely about arranging telephone consults; the previous merged telephone topic with 87 was labeled Non-Clinical after clinician review. Confirmed in the clinician review (22 Dec 2026, no comments)."
+    }
+  }
+}

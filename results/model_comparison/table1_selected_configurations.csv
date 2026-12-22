@@ -1,0 +1,3 @@
+model_name,embedding_model,min_cluster_size,n_components,n_neighbors,seed,number_of_topics,doc_assignment_pct,diversity_score,c_v_score,npmi
+robbert,"RobBERT-2022 (Dutch, 119M)",45,7,10,42,151,0.7081909572624177,0.7086092715231788,0.3887626408115225,-0.0696857679400171
+qwen3,"Qwen3-Embedding-8B (multilingual, 8B)",35,10,10,42,174,0.6215272619224483,0.6793103448275862,0.3805196735478134,-0.0853101438704576

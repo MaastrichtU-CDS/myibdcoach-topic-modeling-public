@@ -1,0 +1,5 @@
+scenario,description,relabeled_topics,n_exclusively_non_clinical,n_messages,pct_exclusively_non_clinical
+primary,Labels as assigned,,4378,12699,34.5
+prescriptions_administrative,Prescription requests handled administratively (comment 10),50->N 28->N 88->N 47->N 52->N 107->N 69->N 143->N 126->N,5078,12699,40.0
+result_inquiries_clinical,Inquiries about laboratory/test results require clinical interpretation (comment 9),2->C 22->C 34->C 49->C 130->C,3589,12699,28.3
+both,Both changes together,50->N 28->N 88->N 47->N 52->N 107->N 69->N 143->N 126->N 2->C 22->C 34->C 49->C 130->C,4273,12699,33.6

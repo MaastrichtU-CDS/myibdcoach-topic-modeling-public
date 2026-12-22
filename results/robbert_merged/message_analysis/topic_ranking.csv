@@ -1,0 +1,81 @@
+Code,Topic,Label,Greeting_or_Signature,Interpretation_Label,n_sentences,pct_sentences,n_messages
+C1,4,Clinical,False,Pharmacy and prescriptions,1801,3.64,1371
+C2,3,Clinical,False,Stool consistency and frequency,1649,3.33,1142
+C3,6,Clinical,False,General medication,1518,3.07,1219
+C4,9,Clinical,False,Abdominal complaints,1299,2.63,984
+C5,11,Clinical,False,Humira/Simponi injections,1113,2.25,832
+C6,12,Clinical,False,"Doctor consultations (GP, gastroenterologist)",1092,2.21,941
+C7,13,Clinical,False,"Vaccination, immunity and COVID-19",1035,2.09,773
+C8,16,Clinical,False,Endoscopic examination,825,1.67,710
+C9,17,Clinical,False,How it is going / feeling well or unwell,813,1.64,716
+C10,19,Clinical,False,"Biological infusions (infliximab, vedolizumab)",667,1.35,544
+C11,20,Clinical,False,"Pain (general, back and joints)",613,1.24,453
+C12,22,Clinical,False,Fatigue and sleep,540,1.09,436
+C13,23,Clinical,False,"IBD (Crohn's disease, ulcerative colitis)",470,0.95,410
+C14,24,Clinical,False,Suppositories,463,0.94,396
+C15,26,Clinical,False,Changes in complaints,431,0.87,393
+C16,29,Clinical,False,Prednisone,418,0.85,324
+C17,28,Clinical,False,Eating and drinking,417,0.84,329
+C18,30,Clinical,False,Cold symptoms,413,0.84,320
+C19,31,Clinical,False,Surgery,398,0.8,284
+C20,32,Clinical,False,Duration and intervals,398,0.8,371
+C21,34,Clinical,False,Calprotectin home test values,391,0.79,368
+C22,33,Clinical,False,Work and coping with the disease,388,0.78,317
+C23,36,Clinical,False,Skin complaints,334,0.68,265
+C24,37,Clinical,False,Lab values,334,0.68,307
+C25,42,Clinical,False,Pregnancy,278,0.56,203
+C26,41,Clinical,False,Endoscopy preparation,262,0.53,221
+C27,40,Clinical,False,Antibiotics and infections,259,0.52,221
+C28,43,Clinical,False,Enemas and rectal foam,257,0.52,207
+C29,44,Clinical,False,Endoscopy scheduling,250,0.51,215
+C30,45,Clinical,False,MRI and CT scans,216,0.44,184
+C31,51,Clinical,False,"Medication names and doses (acid inhibitors, sulfasalazine, mesalazine)",213,0.43,178
+C32,49,Clinical,False,Hospital admission and emergency care,200,0.4,196
+C33,46,Clinical,False,Analgesics,198,0.4,178
+C34,47,Clinical,False,Inflammation and flares,198,0.4,188
+C35,50,Clinical,False,Vitamins and supplements,189,0.38,162
+C36,52,Clinical,False,Supplements and laxatives,182,0.37,153
+C37,56,Clinical,False,Perianal complaints,168,0.34,132
+C38,55,Clinical,False,Weight and exercise,165,0.33,139
+C39,57,Clinical,False,Iron deficiency and iron therapy,160,0.32,128
+C40,59,Clinical,False,Heart and lungs,155,0.31,121
+C41,58,Clinical,False,Worries and concerns,154,0.31,152
+C42,60,Clinical,False,"Headache, dizziness and nausea",144,0.29,121
+C43,61,Clinical,False,Insurance and applications,142,0.29,117
+C44,63,Clinical,False,"Ointments, creams and drops",141,0.29,126
+C45,62,Clinical,False,Dermatology referral,139,0.28,115
+C46,65,Clinical,False,Stelara (ustekinumab) injections,132,0.27,120
+C47,69,Clinical,False,Budesonide tapering,108,0.22,93
+C48,70,Clinical,False,"Urinary tract, kidneys, gallbladder and liver",108,0.22,87
+C49,71,Clinical,False,Drug levels (trough levels),104,0.21,97
+C50,72,Clinical,False,Eye problems,104,0.21,72
+C51,77,Clinical,False,Azathioprine,95,0.19,92
+C52,73,Clinical,False,Attachments and photos,94,0.19,90
+C53,75,Clinical,False,"Dentist, mouth and teeth",88,0.18,59
+C54,74,Clinical,False,Calprotectin home test results,87,0.18,76
+C55,78,Clinical,False,Rheumatology,67,0.14,59
+N1,0,Non-Clinical,False,Stool and blood tests (procedure),3347,6.77,2808
+N2,1,Non-Clinical,False,Appointment planning,2112,4.27,1681
+N3,7,Non-Clinical,False,Asking and taking advice,1593,3.22,1471
+N4,5,Non-Clinical,False,Questions to discuss,1580,3.19,1389
+N5,8,Non-Clinical,False,Telephone contact,1338,2.71,1149
+N6,10,Non-Clinical,False,Mails and messages (incl. appointment invitations),1226,2.48,1124
+N7,18,Non-Clinical,False,Test result inquiries,698,1.41,674
+N8,21,Non-Clinical,False,Lab forms / forms in general,616,1.25,559
+N9,25,Non-Clinical,False,Waiting and hoping,450,0.91,434
+N10,27,Non-Clinical,False,Periodic check (IBD coach questionnaire),427,0.86,376
+N11,38,Non-Clinical,False,Things that happened / were (not) solved,319,0.64,308
+N12,39,Non-Clinical,False,Travel and holidays,297,0.6,268
+N13,48,Non-Clinical,False,QuantOnCal app (calprotectin home test),207,0.42,168
+N14,54,Non-Clinical,False,Follow-up (check-up) appointments,176,0.36,173
+N15,53,Non-Clinical,False,Letters sent or received,170,0.34,155
+N16,66,Non-Clinical,False,Having heard news,140,0.28,137
+N17,64,Non-Clinical,False,"Log-in, account and notifications",134,0.27,116
+N18,67,Non-Clinical,False,Change of contact details,109,0.22,92
+N19,76,Non-Clinical,False,Things that went wrong (communication),83,0.17,82
+N20,79,Non-Clinical,False,Calprotectin stool sample,58,0.12,58
+G1,14,Non-Clinical,True,Greetings and sign-offs,6026,12.18,5680
+G2,2,Non-Clinical,True,Sign-offs and thanks,2852,5.77,2727
+G3,35,Non-Clinical,True,Sender contact details and fax lines,1536,3.11,1500
+G4,15,Non-Clinical,True,"Acknowledgement (good, clear) and sign-offs",978,1.98,933
+G5,68,Non-Clinical,True,Apologies,109,0.22,108

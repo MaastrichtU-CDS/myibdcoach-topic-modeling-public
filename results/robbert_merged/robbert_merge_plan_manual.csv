@@ -1,0 +1,152 @@
+topic,name,size_unique,size_all,hierarchy_partner,hierarchy_distance,most_similar_in_partner,similarity,nearest_topic_overall,nearest_similarity,merge_into
+147,147_aambeien_aambei_inwendige_dacht,50,52,113,0.8922,113,0.1078,113,0.1078,113
+148,148_calprotectine_ingeleverd_ontlasting_brengen,58,58,14,0.3042,14,0.6958,14,0.6958,
+140,140_stelara_sterlara_injectie_stellara,60,61,119,0.9574,119,0.0426,124,0.141,119
+135,135_picoprep_moviprep_voorbereiding_instructies,66,66,51,0.9052,51,0.0948,2,0.1374,51
+130,130_mvg_alvast_hoor_bedankt,67,100,138,0.5568,138,0.4432,138,0.4432,50
+131,131_reumatoloog_artrose_fibromyalgie_verwijzing,67,67,56,0.9288,56,0.0712,4,0.0886,
+119,119_ustekinumab_the_and_injection,71,71,140,0.9574,140,0.0426,124,0.0825,
+128,128_azathioprine_daags_sandoz_tablet,72,95,90 103,0.9106,90,0.1488,26,0.1844,
+125,125_stoma_stomaverpleegkundige_verwijderd_operatie,76,76,28,0.8574,28,0.1426,28,0.1426,28
+143,143_drinken_liter_drink_gedronken,78,78,33,0.8312,33,0.1688,33,0.1688,33
+138,138_mvrgr_mvg_gebdat_nmr,78,186,130,0.5568,130,0.4432,130,0.4432,50
+146,146_beclometason_zetpillen_zetpil_beclametason,79,82,76,0.6397,76,0.3603,76,0.3603,46
+150,150_mis_gegaan_fout_misgegaan,82,83,39 83 95,0.9787,95,0.0355,74,0.1642,
+141,141_horen_fijn_nieuws_goed,82,99,35,0.7335,35,0.2665,35,0.2665,35
+120,120_vedolizumab_vedoluzimab_infuus_vedoluzomab,83,85,10,0.743,10,0.257,10,0.257,10
+129,129_corona_positief_getest_virus,84,93,8,0.7478,8,0.2522,8,0.2522,8
+117,117_tandarts_mond_tong_tandvlees,84,88,139,0.9355,139,0.0645,85,0.0912,
+114,114_calpro_thuistest_calprotest_calprosmart,86,87,34 67,0.9497,34,0.1055,8,0.1716,
+102,102_quanton_cal_quantoncal_test,89,94,126,0.8203,126,0.1797,8,0.2081,126
+127,127_scopie_gepland_staat_plaatsvinden,90,91,69,0.8766,69,0.1234,7,0.1379,69
+106,106_infliximab_infuus_infliximap_subcutaan,91,98,10 120,0.9166,10,0.1897,10,0.1897,10
+116,116_budenofalk_salofalk_schuim_budesonide,91,98,70,0.8326,70,0.1674,70,0.1674,70
+139,139_foto_fotos_bestand_toegevoegd,91,94,117,0.9355,117,0.0645,149,0.1361,
+108,108_ogen_oogarts_oog_oogontsteking,95,104,92 149,0.9533,149,0.1144,149,0.1144,
+115,115_colitis_ulcerosa_colitus_collitis,95,98,17,0.9159,17,0.0841,5,0.0916,17
+109,109_spiegel_dalspiegel_medicijnspiegel_bekend,102,104,16 54,0.9132,16,0.1355,0,0.2046,
+142,142_stress_periode_rol_stressvolle,103,104,62,0.8297,62,0.1703,62,0.1703,62
+94,94_urine_nier_nieren_urinekweek,105,108,84 104,0.9656,84,0.0622,0,0.1162,
+99,99_cortiment_stoppen_slik_afbouwen,105,108,5 12 26 40,0.946,26,0.1432,26,0.1432,
+144,144_excuses_sorry_late_vele,106,109,32 121 134,0.9784,32,0.0711,98,0.177,
+126,126_app_telefoon_downloaden_ondersteund,107,113,102,0.8203,102,0.1797,102,0.1797,
+121,121_adres_mailadres_oude_gewijzigd,108,109,32 134,0.9411,32,0.119,3,0.1722,
+91,91_snelle_reactie_bedankt_dank,109,164,82,0.0394,82,0.9606,82,0.9606,37
+113,113_anus_fistel_gevoel_branderig,112,116,147,0.8922,147,0.1078,53,0.1694,
+145,145_rug_onderrug_pijn_rugpijn,123,124,53,0.6659,53,0.3341,53,0.3341,53
+133,133_gehoord_vernomen_bekend_hierover,130,140,16 54 109,0.9596,16,0.0917,110,0.1336,
+96,96_mdl_arts_mdlarts_huisarts,132,133,4,0.7049,4,0.2951,4,0.2951,4
+107,107_sessie_inloggen_melding_account,132,134,36 88,0.849,36,0.1939,36,0.1939,
+136,136_zalf_crme_creme_smeren,133,141,81,0.8701,81,0.1299,92,0.1738,
+81,81_dermatoloog_dermatologie_doorverwijzing_verwijzing,133,139,136,0.8701,136,0.1299,136,0.1299,
+123,123_bericht_bedankt_dank_berichtje,133,165,98,0.2022,98,0.7978,98,0.7978,37
+118,118_proberen_oke_jazeker_bedankt,134,146,9 25,0.8748,9,0.2246,35,0.2437,9
+78,78_thiosix_herhaalrecept_calcium_nieuw,136,146,2 30,0.8648,2,0.2182,2,0.2182,2
+97,97_verzekering_zorgverzekering_aanvraag_risico,139,142,89,0.8305,89,0.1695,89,0.1695,
+112,112_krampen_buikkrampen_buikklachten_kramp,142,144,80,0.8348,80,0.1652,13,0.1979,42
+105,105_hoofdpijn_duizelig_duizeligheid_hoofd,142,144,11,0.7264,11,0.2736,11,0.2736,
+132,132_telefonisch_contact_elkaar_mogelijk,147,150,87,0.6447,87,0.3553,38,0.3801,38
+84,84_longen_cardioloog_hart_longfoto,148,155,104,0.913,104,0.087,4,0.1265,
+95,95_zorgen_bang_ongerust_begin,149,154,39 83,0.9555,83,0.0483,9,0.1265,
+82,82_snelle_reactie_dank_bedankt,151,198,91,0.0394,91,0.9606,91,0.9606,37
+101,101_reactie_antwoord_bedankt_dank,151,227,75,0.1358,75,0.8642,75,0.8642,37
+100,100_toilet_slijm_bloed_toiletpapier,154,157,22,0.3429,22,0.6571,22,0.6571,13
+88,88_vragenlijst_ingevuld_invullen_vragenlijsten,154,155,36,0.7591,36,0.2409,36,0.2409,36
+149,149_jeukt_rode_rood_voelt,154,155,92,0.6959,92,0.3041,92,0.3041,92
+124,124_injectie_injecties_hyrimoz_zetten,155,160,6 43,0.7835,43,0.2402,43,0.2402,6
+76,76_zetpillen_pillen_zetpil_gebruiken,155,161,146,0.6397,146,0.3603,146,0.3603,46
+64,64_ijzer_ijzerinfuus_ijzergehalte_ijzertekort,158,160,60,0.8567,60,0.1433,60,0.1433,
+70,70_klysmas_klysma_schuimklysmas_klismas,158,159,116,0.8326,116,0.1674,116,0.1674,
+69,69_coloscopie_colonscopie_colonoscopie_gastroscopie,158,159,127,0.8766,127,0.1234,7,0.1417,
+83,83_gewicht_kilo_afgevallen_weeg,164,165,39,0.9498,39,0.0502,33,0.1124,
+85,85_keel_hoesten_keelpijn_neus,167,169,65,0.8134,65,0.1866,65,0.1866,65
+122,122_dank_bedankt_info_dankjewel,167,218,37,0.2101,37,0.7899,37,0.7899,37
+89,89_brief_ontvangen_handtekening_brieven,169,170,97,0.8305,97,0.1695,110,0.2148,
+137,137_controle_controles_jaarlijkse_afspraak,169,176,7 18 44 57,0.876,7,0.2565,7,0.2565,
+77,77_slijm_bloed_soms_diaree,171,178,79,0.1913,79,0.8087,79,0.8087,13
+92,92_huid_gezicht_jeuk_droge,175,179,149,0.6959,149,0.3041,149,0.3041,
+75,75_reactie_antwoord_bedankt_alvast,176,289,101,0.1358,101,0.8642,101,0.8642,37
+103,103_psylliumvezels_metamucil_volcolon_suikervrij,177,182,90,0.7733,90,0.2267,90,0.2267,
+72,72_onderzoek_bevolkingsonderzoek_darmkanker_meedoen,180,190,24 49,0.9299,49,0.2102,49,0.2102,24
+79,79_slijm_ontlasting_bloed_zit,181,185,77,0.1913,77,0.8087,77,0.8087,13
+73,73_gebeld_bellen_spreken_vragen,183,185,93,0.6859,93,0.3141,27,0.3427,31
+60,60_vitamine_doorsturen_vitamines_spuit,185,189,64,0.8567,64,0.1433,124,0.1939,
+90,90_esomeprazol_omeprazol_dgs_daags,185,213,103,0.7733,103,0.2267,26,0.2829,
+51,51_endoscopie_afdeling_gepland_datum,190,196,135,0.9052,135,0.0948,7,0.1183,
+110,110_uitnodiging_ontvangen_afspraak_bevestiging,191,198,3,0.6026,3,0.3974,3,0.3974,3
+66,66_vriendelijke_groet_groeten_vriendelijk,191,2946,48,0.1804,48,0.8196,48,0.8196,50
+61,61_advies_adviseren_tips_raad,192,237,9 25 118,0.9455,25,0.1892,25,0.1892,9
+104,104_ziekenhuis_echo_opgenomen_ambulance,194,200,84,0.913,84,0.087,4,0.1525,
+67,67_ontsteking_ontstekingen_ontstekingswaarde_ontstekingswaarden,196,198,34,0.8832,34,0.1168,24,0.1249,
+98,98_bericht_dank_bedankt_vraagtekens,196,294,123,0.2022,123,0.7978,123,0.7978,37
+56,56_paracetamol_tramadol_helpt_pijnstillers,196,198,131,0.9288,131,0.0712,53,0.1505,
+80,80_diarree_buikgriep_diaree_overgeven,200,205,112,0.8348,112,0.1652,13,0.2548,42
+46,46_pentasa_granulaat_zetpillen_pentaza,202,220,76 146,0.8591,76,0.2048,76,0.2048,
+47,47_mri_scan_mriscan_ctscan,212,216,69 127,0.9614,69,0.0685,16,0.1277,
+54,54_uitslagen_bekend_hiervan_inzien,215,229,16,0.8287,16,0.1713,16,0.1713,16
+58,58_crp_lab_labformulieren_chemie,219,223,21,0.7613,21,0.2387,21,0.2387,21
+63,63_vraag_vraagje_vragen_vraagjes,219,256,31 73 86 93,0.8997,86,0.2474,86,0.2474,31
+87,87_consult_telefonisch_psycholoog_plannen,220,225,132,0.6447,132,0.3553,132,0.3553,38
+59,59_gewrichten_handen_vingers_pijn,226,233,53 145,0.7483,53,0.2801,53,0.2801,53
+65,65_koorts_griep_verkoudheid_verkouden,229,244,85,0.8134,85,0.1866,85,0.1866,
+74,74_gaat_goed_gelukkig_prima,242,254,68,0.5648,68,0.4352,68,0.4352,68
+71,71_voel_slecht_lekker_echt,244,255,68 74,0.7711,68,0.2888,68,0.2888,68
+55,55_bloed_ontlasting_helder_zit,244,248,13,0.4549,13,0.5451,13,0.5451,13
+30,30_purinethol_nieuw_recept_puri,246,266,2,0.7049,2,0.2951,2,0.2951,2
+53,53_pijn_pijnlijk_erger_zenuwpijn,250,256,145,0.6659,145,0.3341,145,0.3341,
+39,39_zwanger_gynaecoloog_zwangerschap_bevallen,250,278,83,0.9498,83,0.0502,86,0.1245,
+86,86_enof_naam_vraag_hoogte,250,287,31,0.7231,31,0.2769,31,0.2769,31
+48,48_groet_groeten_vriendelijke_geb,254,2181,66,0.1804,66,0.8196,66,0.8196,50
+40,40_antibiotica_kuur_blaasontsteking_antibioticakuur,257,259,5 26,0.8815,5,0.1745,5,0.1745,
+49,49_darmonderzoek_darm_maagonderzoek_darmkanker,257,263,24,0.7014,24,0.2986,24,0.2986,24
+36,36_ibd_ibdcoach_periodieke_team,264,272,88,0.7591,88,0.2409,88,0.2409,
+57,57_belafspraak_telefonische_bel_afspraak,267,282,7,0.6789,7,0.3211,7,0.3211,7
+50,50_hoor_graag_groetjes_hoop,273,613,48 66,0.8834,48,0.2312,20,0.238,
+111,111_last_soms_winden_avond,278,282,42 52,0.8195,52,0.2266,13,0.2462,42
+62,62_werk_werken_thuis_werkgever,280,284,142,0.8297,142,0.1703,142,0.1703,
+29,29_vakantie_vertrek_nederland_afrika,295,297,15 41 45,0.9247,41,0.1308,44,0.1457,
+68,68_beter_gaat_slechter_ging,298,304,74,0.5648,74,0.4352,74,0.4352,
+43,43_spuit_spuiten_zetten_vloeistof,298,306,6,0.7376,6,0.2624,6,0.2624,6
+134,134_gebeurd_gelukt_helaas_oplossen,301,319,32,0.8642,32,0.1358,9,0.2038,
+93,93_heer_gesproken_gesprek_besproken,308,315,73,0.6859,73,0.3141,73,0.3141,31
+28,28_operatie_geopereerd_chirurg_chirurgie,312,322,125,0.8574,125,0.1426,49,0.1545,
+52,52_buikpijn_opgeblazen_misselijkheid_misselijk,318,328,42,0.6869,42,0.3131,42,0.3131,42
+34,34_waardes_waarde_waarden_hoog,322,334,67,0.8832,67,0.1168,14,0.201,
+22,22_toilet_vaker_rennen_plassen,330,340,100,0.3429,100,0.6571,100,0.6571,13
+33,33_eten_eet_voeding_gegeten,334,339,143,0.8312,143,0.1688,143,0.1688,
+42,42_buik_onderbuik_pijn_bovenbuik,335,340,52,0.6869,52,0.3131,145,0.334,
+25,25_beste_hiermee_mee_weet,337,403,9,0.6858,9,0.3142,9,0.3142,9
+32,32_groetjes_tel_verwijzing_fax,337,1536,134,0.8642,134,0.1358,3,0.2391,
+19,19_fijne_weekend_feestdagen_fijn,343,413,35 141,0.9035,35,0.1415,20,0.2694,35
+18,18_poli_poliafspraak_afspraak_polie,351,359,7 44 57,0.8491,7,0.257,7,0.257,7
+20,20_alvast_dank_groet_bedankt,364,675,37 122,0.4418,37,0.6888,37,0.6888,37
+17,17_crohn_ziekte_bechterew_reuma,367,372,115,0.9159,115,0.0841,5,0.1661,
+24,24_darmen_darm_darmklachten_dikke,367,372,49,0.7014,49,0.2986,49,0.2986,
+23,23_vaccin_vaccinatie_griepprik_vaccinaties,367,412,8 129,0.8869,129,0.2234,129,0.2234,8
+37,37_bedankt_dank_alvast_dankjewel,375,622,122,0.2101,122,0.7899,122,0.7899,
+21,21_formulieren_formulier_potje_toestemmingsformulier,379,393,58,0.7613,58,0.2387,3,0.2484,
+14,14_calprotectine_waarde_thuistest_test,381,391,148,0.3042,148,0.6958,148,0.6958,
+41,41_lang_jaar_maanden_duurt,388,398,45,0.758,45,0.242,45,0.242,
+35,35_prima_fijn_super_helemaal,403,466,141,0.7335,141,0.2665,74,0.31,
+12,12_prednison_prednisolon_afgebouwd_afbouwen,411,418,5 26 40,0.9036,26,0.1762,26,0.1762,
+15,15_klachten_verergerd_erger_verminderd,423,431,41 45,0.9014,41,0.142,68,0.1664,
+45,45_wacht_hoop_afwachten_wachten,432,450,41,0.758,41,0.242,31,0.2453,
+16,16_uitslag_resultaten_hiervan_bekend,449,469,54,0.8287,54,0.1713,1,0.2508,
+27,27_gebeld_telefoon_telefoontje_bereikbaar,461,480,38,0.5393,38,0.4607,38,0.4607,38
+38,38_bellen_bereikbaar_contact_nummer,463,483,27,0.5393,27,0.4607,27,0.4607,
+10,10_infuus_volgende_infuuscentrum_gepland,472,484,120,0.743,120,0.257,120,0.257,
+31,31_hoogte_weten_hoop_voldoende,517,537,86,0.7231,86,0.2769,9,0.2783,
+8,8_test_thuistest_testen_gedaan,523,530,129,0.7478,129,0.2522,129,0.2522,
+13,13_ontlasting_dunne_dun_stoelgang,531,541,55,0.4549,55,0.5451,55,0.5451,
+11,11_moe_vermoeidheid_slaap_slapen,531,540,105,0.7264,105,0.2736,105,0.2736,
+26,26_tabletten_tablet_dosis_dosering,544,561,5,0.7119,5,0.2881,5,0.2881,5
+44,44_datum_bereikbaar_middag_ochtend,574,609,7 57,0.7989,7,0.31,7,0.31,7
+6,6_humira_spuit_spuiten_zetten,611,647,43,0.7376,43,0.2624,43,0.2624,
+9,9_mogelijk_mee_probleem_nakijken,754,807,25,0.6858,25,0.3142,25,0.3142,
+7,7_afspraak_staan_gepland_verzetten,844,862,57,0.6789,57,0.3211,110,0.3571,
+5,5_medicatie_medicijnen_medicijn_bijwerkingen,917,957,26,0.7119,26,0.2881,26,0.2881,
+4,4_huisarts_dokter_arts_contact,930,959,96,0.7049,96,0.2951,96,0.2951,
+3,3_mail_ontvangen_bericht_gestuurd,995,1028,110,0.6026,110,0.3974,110,0.3974,
+2,2_apotheek_recept_nieuw_sturen,1225,1389,30,0.7049,30,0.2951,30,0.2951,
+1,1_ontlasting_ingeleverd_inleveren_bloed,1443,1483,0,0.4515,0,0.5485,0,0.5485,0
+0,0_prikken_bloed_bloeduitslagen_bloedprikken,1810,1864,1,0.4515,1,0.5485,1,0.5485,

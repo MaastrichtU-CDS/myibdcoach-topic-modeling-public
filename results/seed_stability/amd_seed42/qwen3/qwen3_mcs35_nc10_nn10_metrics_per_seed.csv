@@ -1,0 +1,2 @@
+seed,number_of_topics,doc_assignment_pct,ari_vs_primary_model,nmi_vs_primary_model,ari_vs_primary_model_reduced,nmi_vs_primary_model_reduced,processor,host
+42,181,0.6187540236715694,0.7192365912263722,0.8597198100636975,0.77617939550497,0.896932027656263,AMD EPYC 7F72 24-Core Processor,int5

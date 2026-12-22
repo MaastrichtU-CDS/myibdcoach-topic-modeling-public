@@ -1,0 +1,151 @@
+Parent_ID,Parent_Name,Topics,Child_Left_ID,Child_Left_Name,Child_Right_ID,Child_Right_Name,Distance
+300,~prikken_bloed_bloeduitslagen_bloedprikken,"[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150]",290,~bedankt_dank_alvast_dankjewel,299,~prikken_bloed_bloeduitslagen_bloedprikken,2.2991264348923357
+299,~prikken_bloed_bloeduitslagen_bloedprikken,"[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 76, 77, 78, 79, 80, 81, 83, 84, 85, 86, 87, 88, 89, 90, 92, 93, 94, 95, 96, 97, 99, 100, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150]",298,~prikken_bloed_bloeduitslagen_bloedprikken,296,~moe_vermoeidheid_slaap_slapen,2.03384987425902
+298,~prikken_bloed_bloeduitslagen_bloedprikken,"[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 16, 17, 18, 19, 21, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 38, 39, 40, 41, 43, 44, 45, 46, 47, 48, 49, 50, 51, 54, 56, 57, 58, 60, 61, 62, 63, 64, 66, 67, 68, 69, 70, 71, 72, 73, 74, 76, 78, 81, 83, 84, 86, 87, 88, 89, 90, 93, 94, 95, 96, 97, 99, 102, 103, 104, 106, 107, 109, 110, 114, 115, 116, 118, 119, 120, 121, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 140, 141, 142, 143, 144, 146, 148, 150]",295,~apotheek_recept_nieuw_sturen,297,~prikken_bloed_bloeduitslagen_bloedprikken,1.5680706703081135
+297,~prikken_bloed_bloeduitslagen_bloedprikken,"[0, 1, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 16, 17, 18, 19, 21, 23, 24, 25, 26, 27, 28, 29, 31, 32, 33, 34, 35, 36, 38, 39, 40, 41, 43, 44, 45, 47, 49, 51, 54, 56, 57, 58, 60, 61, 62, 63, 64, 67, 68, 69, 70, 71, 72, 73, 74, 81, 83, 84, 86, 87, 88, 89, 93, 94, 95, 96, 97, 99, 102, 104, 106, 107, 109, 110, 114, 115, 116, 118, 119, 120, 121, 124, 125, 126, 127, 129, 131, 132, 133, 134, 135, 136, 137, 140, 141, 142, 143, 144, 148, 150]",288,~afspraak_staan_gepland_verzetten,294,~prikken_bloed_bloeduitslagen_bloedprikken,1.523577014518932
+296,~moe_vermoeidheid_slaap_slapen,"[11, 13, 22, 42, 52, 53, 55, 59, 65, 77, 79, 80, 85, 92, 100, 105, 108, 111, 112, 113, 117, 139, 145, 147, 149]",254,~ontlasting_dunne_dun_stoelgang,286,~moe_vermoeidheid_slaap_slapen,1.516994721325932
+295,~apotheek_recept_nieuw_sturen,"[2, 30, 46, 48, 50, 66, 76, 78, 90, 103, 128, 130, 138, 146]",284,~apotheek_recept_nieuw_sturen,291,~hoor_graag_groetjes_hoop,1.4782962450121324
+294,~prikken_bloed_bloeduitslagen_bloedprikken,"[0, 1, 3, 4, 5, 6, 8, 10, 12, 14, 15, 16, 17, 19, 21, 23, 24, 26, 28, 29, 32, 33, 34, 35, 36, 39, 40, 41, 43, 45, 47, 49, 51, 54, 56, 58, 60, 62, 64, 67, 68, 69, 70, 71, 72, 74, 81, 83, 84, 88, 89, 94, 95, 96, 97, 99, 102, 104, 106, 107, 109, 110, 114, 115, 116, 119, 120, 121, 124, 125, 126, 127, 129, 131, 133, 134, 135, 136, 140, 141, 142, 143, 144, 148, 150]",293,~mail_ontvangen_bericht_gestuurd,281,~prikken_bloed_bloeduitslagen_bloedprikken,1.4469990557304795
+293,~mail_ontvangen_bericht_gestuurd,"[3, 4, 5, 6, 8, 10, 12, 15, 16, 17, 19, 23, 24, 26, 28, 29, 32, 33, 34, 35, 36, 39, 40, 41, 43, 45, 47, 49, 51, 54, 56, 60, 62, 64, 67, 68, 69, 70, 71, 72, 74, 81, 83, 84, 88, 89, 94, 95, 96, 97, 99, 102, 104, 106, 107, 109, 110, 114, 115, 116, 119, 120, 121, 124, 125, 126, 127, 129, 131, 133, 134, 135, 136, 140, 141, 142, 143, 144, 150]",278,~prima_fijn_super_helemaal,292,~mail_ontvangen_bericht_gestuurd,1.3713373441695507
+292,~mail_ontvangen_bericht_gestuurd,"[3, 4, 5, 6, 8, 10, 12, 15, 16, 17, 23, 24, 26, 28, 29, 32, 33, 34, 36, 39, 40, 41, 43, 45, 47, 49, 51, 54, 56, 60, 62, 64, 67, 69, 70, 72, 81, 83, 84, 88, 89, 94, 95, 96, 97, 99, 102, 104, 106, 107, 109, 110, 114, 115, 116, 119, 120, 121, 124, 125, 126, 127, 129, 131, 133, 134, 135, 136, 140, 142, 143, 144, 150]",285,~mail_ontvangen_bericht_gestuurd,289,~huisarts_dokter_arts_contact,1.3550900315209906
+291,~hoor_graag_groetjes_hoop,"[48, 50, 66, 130, 138]",163,~mvrgr_mvg_gebdat_nmr,218,~hoor_graag_groetjes_hoop,1.2908892446169051
+290,~bedankt_dank_alvast_dankjewel,"[20, 37, 75, 82, 91, 98, 101, 122, 123]",185,~reactie_antwoord_bedankt_alvast,210,~bedankt_dank_alvast_dankjewel,1.2843098190829563
+289,~huisarts_dokter_arts_contact,"[4, 5, 6, 10, 12, 15, 16, 17, 24, 26, 28, 29, 33, 34, 39, 40, 41, 43, 45, 47, 49, 51, 54, 56, 60, 62, 64, 67, 69, 70, 72, 81, 83, 84, 94, 95, 96, 99, 104, 106, 109, 114, 115, 116, 119, 120, 124, 125, 127, 131, 133, 135, 136, 140, 142, 143, 150]",287,~medicatie_medicijnen_medicijn_bijwerkingen,277,~huisarts_dokter_arts_contact,1.2814800970672455
+288,~afspraak_staan_gepland_verzetten,"[7, 9, 18, 25, 27, 31, 38, 44, 57, 61, 63, 73, 86, 87, 93, 118, 132, 137]",276,~afspraak_staan_gepland_verzetten,265,~mogelijk_mee_probleem_nakijken,1.2785780179872874
+287,~medicatie_medicijnen_medicijn_bijwerkingen,"[5, 6, 10, 12, 15, 16, 17, 26, 29, 33, 34, 39, 40, 41, 43, 45, 54, 56, 60, 62, 64, 67, 70, 81, 83, 95, 99, 106, 109, 114, 115, 116, 119, 120, 124, 131, 133, 136, 140, 142, 143, 150]",283,~humira_spuit_spuiten_zetten,282,~medicatie_medicijnen_medicijn_bijwerkingen,1.2349348305491616
+286,~moe_vermoeidheid_slaap_slapen,"[11, 42, 52, 53, 59, 65, 80, 85, 92, 105, 108, 111, 112, 113, 117, 139, 145, 147, 149]",275,~moe_vermoeidheid_slaap_slapen,266,~huid_gezicht_jeuk_droge,1.2214504356518168
+285,~mail_ontvangen_bericht_gestuurd,"[3, 8, 23, 32, 36, 88, 89, 97, 102, 107, 110, 121, 126, 129, 134, 144]",279,~mail_ontvangen_bericht_gestuurd,273,~test_thuistest_testen_gedaan,1.2166529324376343
+284,~apotheek_recept_nieuw_sturen,"[2, 30, 46, 76, 78, 90, 103, 128, 146]",251,~apotheek_recept_nieuw_sturen,207,~pentasa_granulaat_zetpillen_pentaza,1.1919073717982966
+283,~humira_spuit_spuiten_zetten,"[6, 10, 16, 34, 43, 54, 60, 64, 67, 106, 109, 114, 120, 124, 133]",280,~infuus_volgende_infuuscentrum_gepland,191,~humira_spuit_spuiten_zetten,1.183579657180485
+282,~medicatie_medicijnen_medicijn_bijwerkingen,"[5, 12, 15, 17, 26, 29, 33, 39, 40, 41, 45, 56, 62, 70, 81, 83, 95, 99, 115, 116, 119, 131, 136, 140, 142, 143, 150]",274,~wacht_hoop_afwachten_wachten,271,~medicatie_medicijnen_medicijn_bijwerkingen,1.1677400706403505
+281,~prikken_bloed_bloeduitslagen_bloedprikken,"[0, 1, 14, 21, 58, 148]",227,~prikken_bloed_bloeduitslagen_bloedprikken,157,~calprotectine_waarde_thuistest_test,1.1620991543272177
+280,~infuus_volgende_infuuscentrum_gepland,"[10, 16, 34, 54, 60, 64, 67, 106, 109, 114, 120, 133]",232,~infuus_volgende_infuuscentrum_gepland,272,~uitslag_resultaten_hiervan_bekend,1.15541629384186
+279,~mail_ontvangen_bericht_gestuurd,"[3, 32, 36, 88, 89, 97, 107, 110, 121, 134, 144]",264,~mail_ontvangen_bericht_gestuurd,203,~ibd_ibdcoach_periodieke_team,1.15003882569721
+278,~prima_fijn_super_helemaal,"[19, 35, 68, 71, 74, 141]",189,~beter_gaat_slechter_ging,224,~prima_fijn_super_helemaal,1.1497163097884862
+277,~huisarts_dokter_arts_contact,"[4, 24, 28, 47, 49, 51, 69, 72, 84, 94, 96, 104, 125, 127, 135]",269,~darmen_darm_darmklachten_dikke,256,~huisarts_dokter_arts_contact,1.1181671711790209
+276,~afspraak_staan_gepland_verzetten,"[7, 18, 27, 38, 44, 57, 87, 132, 137]",214,~afspraak_staan_gepland_verzetten,237,~bellen_bereikbaar_contact_nummer,1.1157969891349926
+275,~moe_vermoeidheid_slaap_slapen,"[11, 42, 52, 53, 59, 65, 80, 85, 105, 111, 112, 145]",268,~buik_onderbuik_pijn_bovenbuik,248,~moe_vermoeidheid_slaap_slapen,1.1014846689068782
+274,~wacht_hoop_afwachten_wachten,"[15, 17, 29, 33, 39, 41, 45, 62, 83, 95, 115, 119, 140, 142, 143, 150]",270,~crohn_ziekte_bechterew_reuma,261,~wacht_hoop_afwachten_wachten,1.0974726456063346
+273,~test_thuistest_testen_gedaan,"[8, 23, 102, 126, 129]",196,~app_telefoon_downloaden_ondersteund,219,~test_thuistest_testen_gedaan,1.0887121620234341
+272,~uitslag_resultaten_hiervan_bekend,"[16, 34, 54, 60, 64, 67, 109, 114, 133]",247,~uitslag_resultaten_hiervan_bekend,259,~waardes_waarde_waarden_hoog,1.0875534925816663
+271,~medicatie_medicijnen_medicijn_bijwerkingen,"[5, 12, 26, 40, 56, 70, 81, 99, 116, 131, 136]",267,~medicatie_medicijnen_medicijn_bijwerkingen,260,~paracetamol_tramadol_helpt_pijnstillers,1.0726233141925097
+270,~crohn_ziekte_bechterew_reuma,"[17, 33, 39, 83, 95, 115, 119, 140, 143, 150]",200,~eten_eet_voeding_gegeten,262,~crohn_ziekte_bechterew_reuma,1.0693995332861412
+269,~darmen_darm_darmklachten_dikke,"[24, 28, 47, 49, 51, 69, 72, 125, 127, 135]",258,~mri_scan_mriscan_ctscan,263,~darmen_darm_darmklachten_dikke,1.0582926506587942
+268,~buik_onderbuik_pijn_bovenbuik,"[42, 52, 53, 59, 80, 111, 112, 145]",220,~buik_onderbuik_pijn_bovenbuik,184,~pijn_pijnlijk_erger_zenuwpijn,1.052086108567035
+267,~medicatie_medicijnen_medicijn_bijwerkingen,"[5, 12, 26, 40, 70, 99, 116]",201,~klysmas_klysma_schuimklysmas_klismas,241,~medicatie_medicijnen_medicijn_bijwerkingen,1.0486169110706056
+266,~huid_gezicht_jeuk_droge,"[92, 108, 113, 117, 139, 147, 149]",257,~huid_gezicht_jeuk_droge,221,~anus_fistel_gevoel_branderig,1.0407276315367056
+265,~mogelijk_mee_probleem_nakijken,"[9, 25, 31, 61, 63, 73, 86, 93, 118]",222,~hoogte_weten_hoop_voldoende,240,~mogelijk_mee_probleem_nakijken,1.035765523859938
+264,~mail_ontvangen_bericht_gestuurd,"[3, 32, 89, 97, 110, 121, 134, 144]",252,~groetjes_tel_verwijzing_fax,233,~mail_ontvangen_bericht_gestuurd,1.0281986531644212
+263,~darmen_darm_darmklachten_dikke,"[24, 28, 49, 72, 125]",206,~operatie_geopereerd_chirurg_chirurgie,236,~darmen_darm_darmklachten_dikke,1.0197046968181653
+262,~crohn_ziekte_bechterew_reuma,"[17, 39, 83, 95, 115, 119, 140, 150]",253,~zwanger_gynaecoloog_zwangerschap_bevallen,255,~crohn_ziekte_bechterew_reuma,1.0167661708233873
+261,~wacht_hoop_afwachten_wachten,"[15, 29, 41, 45, 62, 142]",234,~wacht_hoop_afwachten_wachten,198,~werk_werken_thuis_werkgever,1.003381841524063
+260,~paracetamol_tramadol_helpt_pijnstillers,"[56, 81, 131, 136]",212,~dermatoloog_dermatologie_doorverwijzing_verwijzing,235,~paracetamol_tramadol_helpt_pijnstillers,1.0019520124967385
+259,~waardes_waarde_waarden_hoog,"[34, 60, 64, 67, 114]",205,~vitamine_doorsturen_vitamines_spuit,242,~waardes_waarde_waarden_hoog,0.998150201640665
+258,~mri_scan_mriscan_ctscan,"[47, 51, 69, 127, 135]",226,~endoscopie_afdeling_gepland_datum,249,~mri_scan_mriscan_ctscan,0.996279893830369
+257,~huid_gezicht_jeuk_droge,"[92, 108, 117, 139, 149]",238,~foto_fotos_bestand_toegevoegd,244,~huid_gezicht_jeuk_droge,0.9954334129638533
+256,~huisarts_dokter_arts_contact,"[4, 84, 94, 96, 104]",175,~huisarts_dokter_arts_contact,250,~ziekenhuis_echo_opgenomen_ambulance,0.995308371817471
+255,~crohn_ziekte_bechterew_reuma,"[17, 115, 119, 140]",231,~crohn_ziekte_bechterew_reuma,246,~ustekinumab_the_and_injection,0.9937493028160118
+254,~ontlasting_dunne_dun_stoelgang,"[13, 22, 55, 77, 79, 100]",154,~slijm_ontlasting_bloed_zit,208,~ontlasting_dunne_dun_stoelgang,0.9925197585885832
+253,~zwanger_gynaecoloog_zwangerschap_bevallen,"[39, 83, 95, 150]",150,150_mis_gegaan_fout_misgegaan,245,~zwanger_gynaecoloog_zwangerschap_bevallen,0.9786815616509454
+252,~groetjes_tel_verwijzing_fax,"[32, 121, 134, 144]",144,144_excuses_sorry_late_vele,239,~groetjes_tel_verwijzing_fax,0.9784389104575658
+251,~apotheek_recept_nieuw_sturen,"[2, 30, 78, 90, 103, 128]",228,~esomeprazol_omeprazol_dgs_daags,211,~apotheek_recept_nieuw_sturen,0.9682670471085242
+250,~ziekenhuis_echo_opgenomen_ambulance,"[84, 94, 104]",229,~ziekenhuis_echo_opgenomen_ambulance,94,94_urine_nier_nieren_urinekweek,0.965567188621578
+249,~mri_scan_mriscan_ctscan,"[47, 69, 127]",215,~coloscopie_colonscopie_colonoscopie_gastroscopie,47,47_mri_scan_mriscan_ctscan,0.9614256868630512
+248,~moe_vermoeidheid_slaap_slapen,"[11, 65, 85, 105]",179,~moe_vermoeidheid_slaap_slapen,193,~koorts_griep_verkoudheid_verkouden,0.9596244849741024
+247,~uitslag_resultaten_hiervan_bekend,"[16, 54, 109, 133]",133,133_gehoord_vernomen_bekend_hierover,230,~uitslag_resultaten_hiervan_bekend,0.9596021484026969
+246,~ustekinumab_the_and_injection,"[119, 140]",140,140_stelara_sterlara_injectie_stellara,119,119_ustekinumab_the_and_injection,0.9573613399384532
+245,~zwanger_gynaecoloog_zwangerschap_bevallen,"[39, 83, 95]",95,95_zorgen_bang_ongerust_begin,243,~zwanger_gynaecoloog_zwangerschap_bevallen,0.9554604495081102
+244,~huid_gezicht_jeuk_droge,"[92, 108, 149]",173,~huid_gezicht_jeuk_droge,108,108_ogen_oogarts_oog_oogontsteking,0.9533463386226699
+243,~zwanger_gynaecoloog_zwangerschap_bevallen,"[39, 83]",83,83_gewicht_kilo_afgevallen_weeg,39,39_zwanger_gynaecoloog_zwangerschap_bevallen,0.9498146641551153
+242,~waardes_waarde_waarden_hoog,"[34, 67, 114]",217,~waardes_waarde_waarden_hoog,114,114_calpro_thuistest_calprotest_calprosmart,0.9496818046639095
+241,~medicatie_medicijnen_medicijn_bijwerkingen,"[5, 12, 26, 40, 99]",99,99_cortiment_stoppen_slik_afbouwen,225,~medicatie_medicijnen_medicijn_bijwerkingen,0.9460395583041816
+240,~mogelijk_mee_probleem_nakijken,"[9, 25, 61, 118]",213,~mogelijk_mee_probleem_nakijken,61,61_advies_adviseren_tips_raad,0.9455013034069378
+239,~groetjes_tel_verwijzing_fax,"[32, 121, 134]",209,~groetjes_tel_verwijzing_fax,121,121_adres_mailadres_oude_gewijzigd,0.9411284125967677
+238,~foto_fotos_bestand_toegevoegd,"[117, 139]",117,117_tandarts_mond_tong_tandvlees,139,139_foto_fotos_bestand_toegevoegd,0.9355059002184112
+237,~bellen_bereikbaar_contact_nummer,"[27, 38, 87, 132]",162,~bellen_bereikbaar_contact_nummer,167,~consult_telefonisch_psycholoog_plannen,0.9341178739764824
+236,~darmen_darm_darmklachten_dikke,"[24, 49, 72]",174,~darmen_darm_darmklachten_dikke,72,72_onderzoek_bevolkingsonderzoek_darmkanker_meedoen,0.9298721268261614
+235,~paracetamol_tramadol_helpt_pijnstillers,"[56, 131]",56,56_paracetamol_tramadol_helpt_pijnstillers,131,131_reumatoloog_artrose_fibromyalgie_verwijzing,0.9288290686516363
+234,~wacht_hoop_afwachten_wachten,"[15, 29, 41, 45]",223,~wacht_hoop_afwachten_wachten,29,29_vakantie_vertrek_nederland_afrika,0.924696828233487
+233,~mail_ontvangen_bericht_gestuurd,"[3, 89, 97, 110]",165,~mail_ontvangen_bericht_gestuurd,199,~brief_ontvangen_handtekening_brieven,0.9234133284341824
+232,~infuus_volgende_infuuscentrum_gepland,"[10, 106, 120]",182,~infuus_volgende_infuuscentrum_gepland,106,106_infliximab_infuus_infliximap_subcutaan,0.9165792234011193
+231,~crohn_ziekte_bechterew_reuma,"[17, 115]",17,17_crohn_ziekte_bechterew_reuma,115,115_colitis_ulcerosa_colitus_collitis,0.9158796392134821
+230,~uitslag_resultaten_hiervan_bekend,"[16, 54, 109]",197,~uitslag_resultaten_hiervan_bekend,109,109_spiegel_dalspiegel_medicijnspiegel_bekend,0.9132011150986479
+229,~ziekenhuis_echo_opgenomen_ambulance,"[84, 104]",104,104_ziekenhuis_echo_opgenomen_ambulance,84,84_longen_cardioloog_hart_longfoto,0.912965793042337
+228,~esomeprazol_omeprazol_dgs_daags,"[90, 103, 128]",128,128_azathioprine_daags_sandoz_tablet,190,~esomeprazol_omeprazol_dgs_daags,0.9105884180124514
+227,~prikken_bloed_bloeduitslagen_bloedprikken,"[0, 1, 21, 58]",188,~formulieren_formulier_potje_toestemmingsformulier,160,~prikken_bloed_bloeduitslagen_bloedprikken,0.9058530474939065
+226,~endoscopie_afdeling_gepland_datum,"[51, 135]",135,135_picoprep_moviprep_voorbereiding_instructies,51,51_endoscopie_afdeling_gepland_datum,0.9052233497555767
+225,~medicatie_medicijnen_medicijn_bijwerkingen,"[5, 12, 26, 40]",12,12_prednison_prednisolon_afgebouwd_afbouwen,216,~medicatie_medicijnen_medicijn_bijwerkingen,0.9035509424254268
+224,~prima_fijn_super_helemaal,"[19, 35, 141]",180,~prima_fijn_super_helemaal,19,19_fijne_weekend_feestdagen_fijn,0.9034548894954101
+223,~wacht_hoop_afwachten_wachten,"[15, 41, 45]",15,15_klachten_verergerd_erger_verminderd,186,~wacht_hoop_afwachten_wachten,0.9014009409074688
+222,~hoogte_weten_hoop_voldoende,"[31, 63, 73, 86, 93]",63,63_vraag_vraagje_vragen_vraagjes,194,~hoogte_weten_hoop_voldoende,0.8997310859325827
+221,~anus_fistel_gevoel_branderig,"[113, 147]",113,113_anus_fistel_gevoel_branderig,147,147_aambeien_aambei_inwendige_dacht,0.8921716391792482
+220,~buik_onderbuik_pijn_bovenbuik,"[42, 52, 80, 111, 112]",202,~diarree_buikgriep_diaree_overgeven,195,~buik_onderbuik_pijn_bovenbuik,0.8910005704096741
+219,~test_thuistest_testen_gedaan,"[8, 23, 129]",183,~test_thuistest_testen_gedaan,23,23_vaccin_vaccinatie_griepprik_vaccinaties,0.8869404821482775
+218,~hoor_graag_groetjes_hoop,"[48, 50, 66]",50,50_hoor_graag_groetjes_hoop,153,~groet_groeten_vriendelijke_geb,0.8834424434841784
+217,~waardes_waarde_waarden_hoog,"[34, 67]",67,67_ontsteking_ontstekingen_ontstekingswaarde_ontstekingswaarden,34,34_waardes_waarde_waarden_hoog,0.8832334436327637
+216,~medicatie_medicijnen_medicijn_bijwerkingen,"[5, 26, 40]",177,~medicatie_medicijnen_medicijn_bijwerkingen,40,40_antibiotica_kuur_blaasontsteking_antibioticakuur,0.8814975231282295
+215,~coloscopie_colonscopie_colonoscopie_gastroscopie,"[69, 127]",127,127_scopie_gepland_staat_plaatsvinden,69,69_coloscopie_colonscopie_colonoscopie_gastroscopie,0.8765503734037031
+214,~afspraak_staan_gepland_verzetten,"[7, 18, 44, 57, 137]",137,137_controle_controles_jaarlijkse_afspraak,204,~afspraak_staan_gepland_verzetten,0.8760101596168957
+213,~mogelijk_mee_probleem_nakijken,"[9, 25, 118]",118,118_proberen_oke_jazeker_bedankt,170,~mogelijk_mee_probleem_nakijken,0.8748466897128703
+212,~dermatoloog_dermatologie_doorverwijzing_verwijzing,"[81, 136]",81,81_dermatoloog_dermatologie_doorverwijzing_verwijzing,136,136_zalf_crme_creme_smeren,0.8701048532609805
+211,~apotheek_recept_nieuw_sturen,"[2, 30, 78]",176,~apotheek_recept_nieuw_sturen,78,78_thiosix_herhaalrecept_calcium_nieuw,0.8648406734979828
+210,~bedankt_dank_alvast_dankjewel,"[20, 37, 98, 122, 123]",159,~bedankt_dank_alvast_dankjewel,155,~bericht_dank_bedankt_vraagtekens,0.864332029054488
+209,~groetjes_tel_verwijzing_fax,"[32, 134]",134,134_gebeurd_gelukt_helaas_oplossen,32,32_groetjes_tel_verwijzing_fax,0.8642143489928515
+208,~ontlasting_dunne_dun_stoelgang,"[13, 22, 55, 100]",161,~ontlasting_dunne_dun_stoelgang,158,~toilet_vaker_rennen_plassen,0.8613892619776735
+207,~pentasa_granulaat_zetpillen_pentaza,"[46, 76, 146]",46,46_pentasa_granulaat_zetpillen_pentaza,166,~zetpillen_pillen_zetpil_gebruiken,0.859083539522366
+206,~operatie_geopereerd_chirurg_chirurgie,"[28, 125]",28,28_operatie_geopereerd_chirurg_chirurgie,125,125_stoma_stomaverpleegkundige_verwijderd_operatie,0.8573577304587051
+205,~vitamine_doorsturen_vitamines_spuit,"[60, 64]",64,64_ijzer_ijzerinfuus_ijzergehalte_ijzertekort,60,60_vitamine_doorsturen_vitamines_spuit,0.8566717164737355
+204,~afspraak_staan_gepland_verzetten,"[7, 18, 44, 57]",192,~afspraak_staan_gepland_verzetten,18,18_poli_poliafspraak_afspraak_polie,0.8491010703149338
+203,~ibd_ibdcoach_periodieke_team,"[36, 88, 107]",187,~ibd_ibdcoach_periodieke_team,107,107_sessie_inloggen_melding_account,0.8489850105987617
+202,~diarree_buikgriep_diaree_overgeven,"[80, 112]",112,112_krampen_buikkrampen_buikklachten_kramp,80,80_diarree_buikgriep_diaree_overgeven,0.8348326317992738
+201,~klysmas_klysma_schuimklysmas_klismas,"[70, 116]",116,116_budenofalk_salofalk_schuim_budesonide,70,70_klysmas_klysma_schuimklysmas_klismas,0.832589877098959
+200,~eten_eet_voeding_gegeten,"[33, 143]",143,143_drinken_liter_drink_gedronken,33,33_eten_eet_voeding_gegeten,0.8311913878207761
+199,~brief_ontvangen_handtekening_brieven,"[89, 97]",89,89_brief_ontvangen_handtekening_brieven,97,97_verzekering_zorgverzekering_aanvraag_risico,0.8304688017586842
+198,~werk_werken_thuis_werkgever,"[62, 142]",62,62_werk_werken_thuis_werkgever,142,142_stress_periode_rol_stressvolle,0.8296669187174553
+197,~uitslag_resultaten_hiervan_bekend,"[16, 54]",54,54_uitslagen_bekend_hiervan_inzien,16,16_uitslag_resultaten_hiervan_bekend,0.8286538184726637
+196,~app_telefoon_downloaden_ondersteund,"[102, 126]",126,126_app_telefoon_downloaden_ondersteund,102,102_quanton_cal_quantoncal_test,0.8203349338021515
+195,~buik_onderbuik_pijn_bovenbuik,"[42, 52, 111]",172,~buik_onderbuik_pijn_bovenbuik,111,111_last_soms_winden_avond,0.819488064466302
+194,~hoogte_weten_hoop_voldoende,"[31, 73, 86, 93]",178,~hoogte_weten_hoop_voldoende,171,~heer_gesproken_gesprek_besproken,0.8192202019246823
+193,~koorts_griep_verkoudheid_verkouden,"[65, 85]",65,65_koorts_griep_verkoudheid_verkouden,85,85_keel_hoesten_keelpijn_neus,0.8134417374712742
+192,~afspraak_staan_gepland_verzetten,"[7, 44, 57]",44,44_datum_bereikbaar_middag_ochtend,169,~afspraak_staan_gepland_verzetten,0.7989464916028505
+191,~humira_spuit_spuiten_zetten,"[6, 43, 124]",124,124_injectie_injecties_hyrimoz_zetten,181,~humira_spuit_spuiten_zetten,0.7834512580485531
+190,~esomeprazol_omeprazol_dgs_daags,"[90, 103]",90,90_esomeprazol_omeprazol_dgs_daags,103,103_psylliumvezels_metamucil_volcolon_suikervrij,0.773298527779459
+189,~beter_gaat_slechter_ging,"[68, 71, 74]",71,71_voel_slecht_lekker_echt,164,~beter_gaat_slechter_ging,0.7711013268638334
+188,~formulieren_formulier_potje_toestemmingsformulier,"[21, 58]",58,58_crp_lab_labformulieren_chemie,21,21_formulieren_formulier_potje_toestemmingsformulier,0.7612728293995527
+187,~ibd_ibdcoach_periodieke_team,"[36, 88]",88,88_vragenlijst_ingevuld_invullen_vragenlijsten,36,36_ibd_ibdcoach_periodieke_team,0.7590794754886964
+186,~wacht_hoop_afwachten_wachten,"[41, 45]",41,41_lang_jaar_maanden_duurt,45,45_wacht_hoop_afwachten_wachten,0.7579558611620556
+185,~reactie_antwoord_bedankt_alvast,"[75, 82, 91, 101]",151,~snelle_reactie_dank_bedankt,152,~reactie_antwoord_bedankt_alvast,0.7518577314184299
+184,~pijn_pijnlijk_erger_zenuwpijn,"[53, 59, 145]",168,~pijn_pijnlijk_erger_zenuwpijn,59,59_gewrichten_handen_vingers_pijn,0.7483224060329852
+183,~test_thuistest_testen_gedaan,"[8, 129]",8,8_test_thuistest_testen_gedaan,129,129_corona_positief_getest_virus,0.7477931304549731
+182,~infuus_volgende_infuuscentrum_gepland,"[10, 120]",120,120_vedolizumab_vedoluzimab_infuus_vedoluzomab,10,10_infuus_volgende_infuuscentrum_gepland,0.7429711067523093
+181,~humira_spuit_spuiten_zetten,"[6, 43]",43,43_spuit_spuiten_zetten_vloeistof,6,6_humira_spuit_spuiten_zetten,0.737632831348777
+180,~prima_fijn_super_helemaal,"[35, 141]",141,141_horen_fijn_nieuws_goed,35,35_prima_fijn_super_helemaal,0.7334794212300753
+179,~moe_vermoeidheid_slaap_slapen,"[11, 105]",11,11_moe_vermoeidheid_slaap_slapen,105,105_hoofdpijn_duizelig_duizeligheid_hoofd,0.7264412805443697
+178,~hoogte_weten_hoop_voldoende,"[31, 86]",31,31_hoogte_weten_hoop_voldoende,86,86_enof_naam_vraag_hoogte,0.7231346103895084
+177,~medicatie_medicijnen_medicijn_bijwerkingen,"[5, 26]",26,26_tabletten_tablet_dosis_dosering,5,5_medicatie_medicijnen_medicijn_bijwerkingen,0.7119442412988157
+176,~apotheek_recept_nieuw_sturen,"[2, 30]",30,30_purinethol_nieuw_recept_puri,2,2_apotheek_recept_nieuw_sturen,0.7049114899925218
+175,~huisarts_dokter_arts_contact,"[4, 96]",96,96_mdl_arts_mdlarts_huisarts,4,4_huisarts_dokter_arts_contact,0.7048968722748921
+174,~darmen_darm_darmklachten_dikke,"[24, 49]",24,24_darmen_darm_darmklachten_dikke,49,49_darmonderzoek_darm_maagonderzoek_darmkanker,0.7013689461743384
+173,~huid_gezicht_jeuk_droge,"[92, 149]",92,92_huid_gezicht_jeuk_droge,149,149_jeukt_rode_rood_voelt,0.6958836834120654
+172,~buik_onderbuik_pijn_bovenbuik,"[42, 52]",42,42_buik_onderbuik_pijn_bovenbuik,52,52_buikpijn_opgeblazen_misselijkheid_misselijk,0.686898458362714
+171,~heer_gesproken_gesprek_besproken,"[73, 93]",93,93_heer_gesproken_gesprek_besproken,73,73_gebeld_bellen_spreken_vragen,0.6858825170986238
+170,~mogelijk_mee_probleem_nakijken,"[9, 25]",9,9_mogelijk_mee_probleem_nakijken,25,25_beste_hiermee_mee_weet,0.6858454046728937
+169,~afspraak_staan_gepland_verzetten,"[7, 57]",7,7_afspraak_staan_gepland_verzetten,57,57_belafspraak_telefonische_bel_afspraak,0.6788920362234165
+168,~pijn_pijnlijk_erger_zenuwpijn,"[53, 145]",145,145_rug_onderrug_pijn_rugpijn,53,53_pijn_pijnlijk_erger_zenuwpijn,0.6658726812676745
+167,~consult_telefonisch_psycholoog_plannen,"[87, 132]",132,132_telefonisch_contact_elkaar_mogelijk,87,87_consult_telefonisch_psycholoog_plannen,0.6447200773815398
+166,~zetpillen_pillen_zetpil_gebruiken,"[76, 146]",76,76_zetpillen_pillen_zetpil_gebruiken,146,146_beclometason_zetpillen_zetpil_beclametason,0.6397103938409889
+165,~mail_ontvangen_bericht_gestuurd,"[3, 110]",3,3_mail_ontvangen_bericht_gestuurd,110,110_uitnodiging_ontvangen_afspraak_bevestiging,0.6026348368367421
+164,~beter_gaat_slechter_ging,"[68, 74]",68,68_beter_gaat_slechter_ging,74,74_gaat_goed_gelukkig_prima,0.5647808325868754
+163,~mvrgr_mvg_gebdat_nmr,"[130, 138]",138,138_mvrgr_mvg_gebdat_nmr,130,130_mvg_alvast_hoor_bedankt,0.5568007474903305
+162,~bellen_bereikbaar_contact_nummer,"[27, 38]",27,27_gebeld_telefoon_telefoontje_bereikbaar,38,38_bellen_bereikbaar_contact_nummer,0.5392875096506984
+161,~ontlasting_dunne_dun_stoelgang,"[13, 55]",13,13_ontlasting_dunne_dun_stoelgang,55,55_bloed_ontlasting_helder_zit,0.45490092897874657
+160,~prikken_bloed_bloeduitslagen_bloedprikken,"[0, 1]",1,1_ontlasting_ingeleverd_inleveren_bloed,0,0_prikken_bloed_bloeduitslagen_bloedprikken,0.45149713628000965
+159,~bedankt_dank_alvast_dankjewel,"[20, 37, 122]",20,20_alvast_dank_groet_bedankt,156,~bedankt_dank_alvast_dankjewel,0.44175451617810774
+158,~toilet_vaker_rennen_plassen,"[22, 100]",100,100_toilet_slijm_bloed_toiletpapier,22,22_toilet_vaker_rennen_plassen,0.34290394107005284
+157,~calprotectine_waarde_thuistest_test,"[14, 148]",148,148_calprotectine_ingeleverd_ontlasting_brengen,14,14_calprotectine_waarde_thuistest_test,0.30421965063962464
+156,~bedankt_dank_alvast_dankjewel,"[37, 122]",37,37_bedankt_dank_alvast_dankjewel,122,122_dank_bedankt_info_dankjewel,0.21005562241851528
+155,~bericht_dank_bedankt_vraagtekens,"[98, 123]",123,123_bericht_bedankt_dank_berichtje,98,98_bericht_dank_bedankt_vraagtekens,0.20223465131140417
+154,~slijm_ontlasting_bloed_zit,"[77, 79]",77,77_slijm_bloed_soms_diaree,79,79_slijm_ontlasting_bloed_zit,0.19126876981427088
+153,~groet_groeten_vriendelijke_geb,"[48, 66]",48,48_groet_groeten_vriendelijke_geb,66,66_vriendelijke_groet_groeten_vriendelijk,0.18036761726493467
+152,~reactie_antwoord_bedankt_alvast,"[75, 101]",75,75_reactie_antwoord_bedankt_alvast,101,101_reactie_antwoord_bedankt_dank,0.13577246700160617
+151,~snelle_reactie_dank_bedankt,"[82, 91]",91,91_snelle_reactie_bedankt_dank,82,82_snelle_reactie_dank_bedankt,0.03941736748357905

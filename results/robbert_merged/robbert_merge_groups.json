@@ -1,0 +1,181 @@
+{
+  "greetings_signoffs": [
+    66,
+    48,
+    50,
+    130,
+    138
+  ],
+  "signoffs_thanks": [
+    98,
+    123,
+    122,
+    37,
+    20,
+    101,
+    75,
+    82,
+    91
+  ],
+  "acknowledgement_signoffs": [
+    19,
+    35,
+    141
+  ],
+  "cold_symptoms": [
+    65,
+    85
+  ],
+  "abdominal_complaints": [
+    112,
+    80,
+    52,
+    111,
+    42
+  ],
+  "perianal_complaints": [
+    147,
+    113
+  ],
+  "toilet_and_stool": [
+    22,
+    100,
+    79,
+    77,
+    13,
+    55
+  ],
+  "skin_complaints": [
+    149,
+    92
+  ],
+  "pain": [
+    59,
+    53,
+    145
+  ],
+  "stool_blood_test_procedure": [
+    0,
+    1
+  ],
+  "quantoncal_app": [
+    102,
+    126
+  ],
+  "test_result_inquiry": [
+    54,
+    16
+  ],
+  "periodic_check": [
+    88,
+    36
+  ],
+  "lab_forms": [
+    58,
+    21
+  ],
+  "ibd_disease": [
+    17,
+    115
+  ],
+  "biological_infusion": [
+    120,
+    10,
+    106
+  ],
+  "stelara_injection": [
+    119,
+    140
+  ],
+  "humira_simponi_injection": [
+    124,
+    43,
+    6
+  ],
+  "general_medication": [
+    26,
+    5
+  ],
+  "enemas_rectal_foam": [
+    70,
+    116
+  ],
+  "pharmacy_prescriptions": [
+    78,
+    2,
+    30
+  ],
+  "vaccination_immunity_covid": [
+    23,
+    129,
+    8
+  ],
+  "endoscopic_examination": [
+    49,
+    24,
+    72
+  ],
+  "endoscopy_preparation": [
+    51,
+    135
+  ],
+  "endoscopy_scheduling": [
+    69,
+    127
+  ],
+  "surgery": [
+    125,
+    28
+  ],
+  "doctor_contact": [
+    96,
+    4
+  ],
+  "appointment_planning": [
+    18,
+    57,
+    7,
+    44
+  ],
+  "telephone_contact": [
+    27,
+    38,
+    132,
+    87
+  ],
+  "work_disease_management": [
+    142,
+    62
+  ],
+  "eating_drinking": [
+    143,
+    33
+  ],
+  "how_it_is_going": [
+    74,
+    68,
+    71
+  ],
+  "advice_and_options": [
+    61,
+    25,
+    9,
+    118
+  ],
+  "questions_to_discuss": [
+    73,
+    93,
+    86,
+    31,
+    63
+  ],
+  "suppositories": [
+    146,
+    76,
+    46
+  ],
+  "mails_messages": [
+    110,
+    3
+  ]
+}

@@ -1,0 +1,301 @@
+.
+├─~bedankt_dank_alvast_dankjewel
+│    ├─~reactie_antwoord_bedankt_alvast
+│    │    ├─~snelle_reactie_dank_bedankt
+│    │    │    ├─■──91_snelle_reactie_bedankt_dank ── Topic: 91
+│    │    │    └─■──82_snelle_reactie_dank_bedankt ── Topic: 82
+│    │    └─~reactie_antwoord_bedankt_alvast
+│    │         ├─■──75_reactie_antwoord_bedankt_alvast ── Topic: 75
+│    │         └─■──101_reactie_antwoord_bedankt_dank ── Topic: 101
+│    └─~bedankt_dank_alvast_dankjewel
+│         ├─~bedankt_dank_alvast_dankjewel
+│         │    ├─■──20_alvast_dank_groet_bedankt ── Topic: 20
+│         │    └─~bedankt_dank_alvast_dankjewel
+│         │         ├─■──37_bedankt_dank_alvast_dankjewel ── Topic: 37
+│         │         └─■──122_dank_bedankt_info_dankjewel ── Topic: 122
+│         └─~bericht_dank_bedankt_vraagtekens
+│              ├─■──123_bericht_bedankt_dank_berichtje ── Topic: 123
+│              └─■──98_bericht_dank_bedankt_vraagtekens ── Topic: 98
+└─~prikken_bloed_bloeduitslagen_bloedprikken
+     ├─~prikken_bloed_bloeduitslagen_bloedprikken
+     │    ├─~apotheek_recept_nieuw_sturen
+     │    │    ├─~apotheek_recept_nieuw_sturen
+     │    │    │    ├─~apotheek_recept_nieuw_sturen
+     │    │    │    │    ├─~esomeprazol_omeprazol_dgs_daags
+     │    │    │    │    │    ├─■──128_azathioprine_daags_sandoz_tablet ── Topic: 128
+     │    │    │    │    │    └─~esomeprazol_omeprazol_dgs_daags
+     │    │    │    │    │         ├─■──90_esomeprazol_omeprazol_dgs_daags ── Topic: 90
+     │    │    │    │    │         └─■──103_psylliumvezels_metamucil_volcolon_suikervrij ── Topic: 103
+     │    │    │    │    └─~apotheek_recept_nieuw_sturen
+     │    │    │    │         ├─~apotheek_recept_nieuw_sturen
+     │    │    │    │         │    ├─■──30_purinethol_nieuw_recept_puri ── Topic: 30
+     │    │    │    │         │    └─■──2_apotheek_recept_nieuw_sturen ── Topic: 2
+     │    │    │    │         └─■──78_thiosix_herhaalrecept_calcium_nieuw ── Topic: 78
+     │    │    │    └─~pentasa_granulaat_zetpillen_pentaza
+     │    │    │         ├─■──46_pentasa_granulaat_zetpillen_pentaza ── Topic: 46
+     │    │    │         └─~zetpillen_pillen_zetpil_gebruiken
+     │    │    │              ├─■──76_zetpillen_pillen_zetpil_gebruiken ── Topic: 76
+     │    │    │              └─■──146_beclometason_zetpillen_zetpil_beclametason ── Topic: 146
+     │    │    └─~hoor_graag_groetjes_hoop
+     │    │         ├─~mvrgr_mvg_gebdat_nmr
+     │    │         │    ├─■──138_mvrgr_mvg_gebdat_nmr ── Topic: 138
+     │    │         │    └─■──130_mvg_alvast_hoor_bedankt ── Topic: 130
+     │    │         └─~hoor_graag_groetjes_hoop
+     │    │              ├─■──50_hoor_graag_groetjes_hoop ── Topic: 50
+     │    │              └─~groet_groeten_vriendelijke_geb
+     │    │                   ├─■──48_groet_groeten_vriendelijke_geb ── Topic: 48
+     │    │                   └─■──66_vriendelijke_groet_groeten_vriendelijk ── Topic: 66
+     │    └─~prikken_bloed_bloeduitslagen_bloedprikken
+     │         ├─~afspraak_staan_gepland_verzetten
+     │         │    ├─~afspraak_staan_gepland_verzetten
+     │         │    │    ├─~afspraak_staan_gepland_verzetten
+     │         │    │    │    ├─■──137_controle_controles_jaarlijkse_afspraak ── Topic: 137
+     │         │    │    │    └─~afspraak_staan_gepland_verzetten
+     │         │    │    │         ├─~afspraak_staan_gepland_verzetten
+     │         │    │    │         │    ├─■──44_datum_bereikbaar_middag_ochtend ── Topic: 44
+     │         │    │    │         │    └─~afspraak_staan_gepland_verzetten
+     │         │    │    │         │         ├─■──7_afspraak_staan_gepland_verzetten ── Topic: 7
+     │         │    │    │         │         └─■──57_belafspraak_telefonische_bel_afspraak ── Topic: 57
+     │         │    │    │         └─■──18_poli_poliafspraak_afspraak_polie ── Topic: 18
+     │         │    │    └─~bellen_bereikbaar_contact_nummer
+     │         │    │         ├─~bellen_bereikbaar_contact_nummer
+     │         │    │         │    ├─■──27_gebeld_telefoon_telefoontje_bereikbaar ── Topic: 27
+     │         │    │         │    └─■──38_bellen_bereikbaar_contact_nummer ── Topic: 38
+     │         │    │         └─~consult_telefonisch_psycholoog_plannen
+     │         │    │              ├─■──132_telefonisch_contact_elkaar_mogelijk ── Topic: 132
+     │         │    │              └─■──87_consult_telefonisch_psycholoog_plannen ── Topic: 87
+     │         │    └─~mogelijk_mee_probleem_nakijken
+     │         │         ├─~hoogte_weten_hoop_voldoende
+     │         │         │    ├─■──63_vraag_vraagje_vragen_vraagjes ── Topic: 63
+     │         │         │    └─~hoogte_weten_hoop_voldoende
+     │         │         │         ├─~hoogte_weten_hoop_voldoende
+     │         │         │         │    ├─■──31_hoogte_weten_hoop_voldoende ── Topic: 31
+     │         │         │         │    └─■──86_enof_naam_vraag_hoogte ── Topic: 86
+     │         │         │         └─~heer_gesproken_gesprek_besproken
+     │         │         │              ├─■──93_heer_gesproken_gesprek_besproken ── Topic: 93
+     │         │         │              └─■──73_gebeld_bellen_spreken_vragen ── Topic: 73
+     │         │         └─~mogelijk_mee_probleem_nakijken
+     │         │              ├─~mogelijk_mee_probleem_nakijken
+     │         │              │    ├─■──118_proberen_oke_jazeker_bedankt ── Topic: 118
+     │         │              │    └─~mogelijk_mee_probleem_nakijken
+     │         │              │         ├─■──9_mogelijk_mee_probleem_nakijken ── Topic: 9
+     │         │              │         └─■──25_beste_hiermee_mee_weet ── Topic: 25
+     │         │              └─■──61_advies_adviseren_tips_raad ── Topic: 61
+     │         └─~prikken_bloed_bloeduitslagen_bloedprikken
+     │              ├─~mail_ontvangen_bericht_gestuurd
+     │              │    ├─~prima_fijn_super_helemaal
+     │              │    │    ├─~beter_gaat_slechter_ging
+     │              │    │    │    ├─■──71_voel_slecht_lekker_echt ── Topic: 71
+     │              │    │    │    └─~beter_gaat_slechter_ging
+     │              │    │    │         ├─■──68_beter_gaat_slechter_ging ── Topic: 68
+     │              │    │    │         └─■──74_gaat_goed_gelukkig_prima ── Topic: 74
+     │              │    │    └─~prima_fijn_super_helemaal
+     │              │    │         ├─~prima_fijn_super_helemaal
+     │              │    │         │    ├─■──141_horen_fijn_nieuws_goed ── Topic: 141
+     │              │    │         │    └─■──35_prima_fijn_super_helemaal ── Topic: 35
+     │              │    │         └─■──19_fijne_weekend_feestdagen_fijn ── Topic: 19
+     │              │    └─~mail_ontvangen_bericht_gestuurd
+     │              │         ├─~mail_ontvangen_bericht_gestuurd
+     │              │         │    ├─~mail_ontvangen_bericht_gestuurd
+     │              │         │    │    ├─~mail_ontvangen_bericht_gestuurd
+     │              │         │    │    │    ├─~groetjes_tel_verwijzing_fax
+     │              │         │    │    │    │    ├─■──144_excuses_sorry_late_vele ── Topic: 144
+     │              │         │    │    │    │    └─~groetjes_tel_verwijzing_fax
+     │              │         │    │    │    │         ├─~groetjes_tel_verwijzing_fax
+     │              │         │    │    │    │         │    ├─■──134_gebeurd_gelukt_helaas_oplossen ── Topic: 134
+     │              │         │    │    │    │         │    └─■──32_groetjes_tel_verwijzing_fax ── Topic: 32
+     │              │         │    │    │    │         └─■──121_adres_mailadres_oude_gewijzigd ── Topic: 121
+     │              │         │    │    │    └─~mail_ontvangen_bericht_gestuurd
+     │              │         │    │    │         ├─~mail_ontvangen_bericht_gestuurd
+     │              │         │    │    │         │    ├─■──3_mail_ontvangen_bericht_gestuurd ── Topic: 3
+     │              │         │    │    │         │    └─■──110_uitnodiging_ontvangen_afspraak_bevestiging ── Topic: 110
+     │              │         │    │    │         └─~brief_ontvangen_handtekening_brieven
+     │              │         │    │    │              ├─■──89_brief_ontvangen_handtekening_brieven ── Topic: 89
+     │              │         │    │    │              └─■──97_verzekering_zorgverzekering_aanvraag_risico ── Topic: 97
+     │              │         │    │    └─~ibd_ibdcoach_periodieke_team
+     │              │         │    │         ├─~ibd_ibdcoach_periodieke_team
+     │              │         │    │         │    ├─■──88_vragenlijst_ingevuld_invullen_vragenlijsten ── Topic: 88
+     │              │         │    │         │    └─■──36_ibd_ibdcoach_periodieke_team ── Topic: 36
+     │              │         │    │         └─■──107_sessie_inloggen_melding_account ── Topic: 107
+     │              │         │    └─~test_thuistest_testen_gedaan
+     │              │         │         ├─~app_telefoon_downloaden_ondersteund
+     │              │         │         │    ├─■──126_app_telefoon_downloaden_ondersteund ── Topic: 126
+     │              │         │         │    └─■──102_quanton_cal_quantoncal_test ── Topic: 102
+     │              │         │         └─~test_thuistest_testen_gedaan
+     │              │         │              ├─~test_thuistest_testen_gedaan
+     │              │         │              │    ├─■──8_test_thuistest_testen_gedaan ── Topic: 8
+     │              │         │              │    └─■──129_corona_positief_getest_virus ── Topic: 129
+     │              │         │              └─■──23_vaccin_vaccinatie_griepprik_vaccinaties ── Topic: 23
+     │              │         └─~huisarts_dokter_arts_contact
+     │              │              ├─~medicatie_medicijnen_medicijn_bijwerkingen
+     │              │              │    ├─~humira_spuit_spuiten_zetten
+     │              │              │    │    ├─~infuus_volgende_infuuscentrum_gepland
+     │              │              │    │    │    ├─~infuus_volgende_infuuscentrum_gepland
+     │              │              │    │    │    │    ├─~infuus_volgende_infuuscentrum_gepland
+     │              │              │    │    │    │    │    ├─■──120_vedolizumab_vedoluzimab_infuus_vedoluzomab ── Topic: 120
+     │              │              │    │    │    │    │    └─■──10_infuus_volgende_infuuscentrum_gepland ── Topic: 10
+     │              │              │    │    │    │    └─■──106_infliximab_infuus_infliximap_subcutaan ── Topic: 106
+     │              │              │    │    │    └─~uitslag_resultaten_hiervan_bekend
+     │              │              │    │    │         ├─~uitslag_resultaten_hiervan_bekend
+     │              │              │    │    │         │    ├─■──133_gehoord_vernomen_bekend_hierover ── Topic: 133
+     │              │              │    │    │         │    └─~uitslag_resultaten_hiervan_bekend
+     │              │              │    │    │         │         ├─~uitslag_resultaten_hiervan_bekend
+     │              │              │    │    │         │         │    ├─■──54_uitslagen_bekend_hiervan_inzien ── Topic: 54
+     │              │              │    │    │         │         │    └─■──16_uitslag_resultaten_hiervan_bekend ── Topic: 16
+     │              │              │    │    │         │         └─■──109_spiegel_dalspiegel_medicijnspiegel_bekend ── Topic: 109
+     │              │              │    │    │         └─~waardes_waarde_waarden_hoog
+     │              │              │    │    │              ├─~vitamine_doorsturen_vitamines_spuit
+     │              │              │    │    │              │    ├─■──64_ijzer_ijzerinfuus_ijzergehalte_ijzertekort ── Topic: 64
+     │              │              │    │    │              │    └─■──60_vitamine_doorsturen_vitamines_spuit ── Topic: 60
+     │              │              │    │    │              └─~waardes_waarde_waarden_hoog
+     │              │              │    │    │                   ├─~waardes_waarde_waarden_hoog
+     │              │              │    │    │                   │    ├─■──67_ontsteking_ontstekingen_ontstekingswaarde_ontstekingswaarden ── Topic: 67
+     │              │              │    │    │                   │    └─■──34_waardes_waarde_waarden_hoog ── Topic: 34
+     │              │              │    │    │                   └─■──114_calpro_thuistest_calprotest_calprosmart ── Topic: 114
+     │              │              │    │    └─~humira_spuit_spuiten_zetten
+     │              │              │    │         ├─■──124_injectie_injecties_hyrimoz_zetten ── Topic: 124
+     │              │              │    │         └─~humira_spuit_spuiten_zetten
+     │              │              │    │              ├─■──43_spuit_spuiten_zetten_vloeistof ── Topic: 43
+     │              │              │    │              └─■──6_humira_spuit_spuiten_zetten ── Topic: 6
+     │              │              │    └─~medicatie_medicijnen_medicijn_bijwerkingen
+     │              │              │         ├─~wacht_hoop_afwachten_wachten
+     │              │              │         │    ├─~crohn_ziekte_bechterew_reuma
+     │              │              │         │    │    ├─~eten_eet_voeding_gegeten
+     │              │              │         │    │    │    ├─■──143_drinken_liter_drink_gedronken ── Topic: 143
+     │              │              │         │    │    │    └─■──33_eten_eet_voeding_gegeten ── Topic: 33
+     │              │              │         │    │    └─~crohn_ziekte_bechterew_reuma
+     │              │              │         │    │         ├─~zwanger_gynaecoloog_zwangerschap_bevallen
+     │              │              │         │    │         │    ├─■──150_mis_gegaan_fout_misgegaan ── Topic: 150
+     │              │              │         │    │         │    └─~zwanger_gynaecoloog_zwangerschap_bevallen
+     │              │              │         │    │         │         ├─■──95_zorgen_bang_ongerust_begin ── Topic: 95
+     │              │              │         │    │         │         └─~zwanger_gynaecoloog_zwangerschap_bevallen
+     │              │              │         │    │         │              ├─■──83_gewicht_kilo_afgevallen_weeg ── Topic: 83
+     │              │              │         │    │         │              └─■──39_zwanger_gynaecoloog_zwangerschap_bevallen ── Topic: 39
+     │              │              │         │    │         └─~crohn_ziekte_bechterew_reuma
+     │              │              │         │    │              ├─~crohn_ziekte_bechterew_reuma
+     │              │              │         │    │              │    ├─■──17_crohn_ziekte_bechterew_reuma ── Topic: 17
+     │              │              │         │    │              │    └─■──115_colitis_ulcerosa_colitus_collitis ── Topic: 115
+     │              │              │         │    │              └─~ustekinumab_the_and_injection
+     │              │              │         │    │                   ├─■──140_stelara_sterlara_injectie_stellara ── Topic: 140
+     │              │              │         │    │                   └─■──119_ustekinumab_the_and_injection ── Topic: 119
+     │              │              │         │    └─~wacht_hoop_afwachten_wachten
+     │              │              │         │         ├─~wacht_hoop_afwachten_wachten
+     │              │              │         │         │    ├─~wacht_hoop_afwachten_wachten
+     │              │              │         │         │    │    ├─■──15_klachten_verergerd_erger_verminderd ── Topic: 15
+     │              │              │         │         │    │    └─~wacht_hoop_afwachten_wachten
+     │              │              │         │         │    │         ├─■──41_lang_jaar_maanden_duurt ── Topic: 41
+     │              │              │         │         │    │         └─■──45_wacht_hoop_afwachten_wachten ── Topic: 45
+     │              │              │         │         │    └─■──29_vakantie_vertrek_nederland_afrika ── Topic: 29
+     │              │              │         │         └─~werk_werken_thuis_werkgever
+     │              │              │         │              ├─■──62_werk_werken_thuis_werkgever ── Topic: 62
+     │              │              │         │              └─■──142_stress_periode_rol_stressvolle ── Topic: 142
+     │              │              │         └─~medicatie_medicijnen_medicijn_bijwerkingen
+     │              │              │              ├─~medicatie_medicijnen_medicijn_bijwerkingen
+     │              │              │              │    ├─~klysmas_klysma_schuimklysmas_klismas
+     │              │              │              │    │    ├─■──116_budenofalk_salofalk_schuim_budesonide ── Topic: 116
+     │              │              │              │    │    └─■──70_klysmas_klysma_schuimklysmas_klismas ── Topic: 70
+     │              │              │              │    └─~medicatie_medicijnen_medicijn_bijwerkingen
+     │              │              │              │         ├─■──99_cortiment_stoppen_slik_afbouwen ── Topic: 99
+     │              │              │              │         └─~medicatie_medicijnen_medicijn_bijwerkingen
+     │              │              │              │              ├─■──12_prednison_prednisolon_afgebouwd_afbouwen ── Topic: 12
+     │              │              │              │              └─~medicatie_medicijnen_medicijn_bijwerkingen
+     │              │              │              │                   ├─~medicatie_medicijnen_medicijn_bijwerkingen
+     │              │              │              │                   │    ├─■──26_tabletten_tablet_dosis_dosering ── Topic: 26
+     │              │              │              │                   │    └─■──5_medicatie_medicijnen_medicijn_bijwerkingen ── Topic: 5
+     │              │              │              │                   └─■──40_antibiotica_kuur_blaasontsteking_antibioticakuur ── Topic: 40
+     │              │              │              └─~paracetamol_tramadol_helpt_pijnstillers
+     │              │              │                   ├─~dermatoloog_dermatologie_doorverwijzing_verwijzing
+     │              │              │                   │    ├─■──81_dermatoloog_dermatologie_doorverwijzing_verwijzing ── Topic: 81
+     │              │              │                   │    └─■──136_zalf_crme_creme_smeren ── Topic: 136
+     │              │              │                   └─~paracetamol_tramadol_helpt_pijnstillers
+     │              │              │                        ├─■──56_paracetamol_tramadol_helpt_pijnstillers ── Topic: 56
+     │              │              │                        └─■──131_reumatoloog_artrose_fibromyalgie_verwijzing ── Topic: 131
+     │              │              └─~huisarts_dokter_arts_contact
+     │              │                   ├─~darmen_darm_darmklachten_dikke
+     │              │                   │    ├─~mri_scan_mriscan_ctscan
+     │              │                   │    │    ├─~endoscopie_afdeling_gepland_datum
+     │              │                   │    │    │    ├─■──135_picoprep_moviprep_voorbereiding_instructies ── Topic: 135
+     │              │                   │    │    │    └─■──51_endoscopie_afdeling_gepland_datum ── Topic: 51
+     │              │                   │    │    └─~mri_scan_mriscan_ctscan
+     │              │                   │    │         ├─~coloscopie_colonscopie_colonoscopie_gastroscopie
+     │              │                   │    │         │    ├─■──127_scopie_gepland_staat_plaatsvinden ── Topic: 127
+     │              │                   │    │         │    └─■──69_coloscopie_colonscopie_colonoscopie_gastroscopie ── Topic: 69
+     │              │                   │    │         └─■──47_mri_scan_mriscan_ctscan ── Topic: 47
+     │              │                   │    └─~darmen_darm_darmklachten_dikke
+     │              │                   │         ├─~operatie_geopereerd_chirurg_chirurgie
+     │              │                   │         │    ├─■──28_operatie_geopereerd_chirurg_chirurgie ── Topic: 28
+     │              │                   │         │    └─■──125_stoma_stomaverpleegkundige_verwijderd_operatie ── Topic: 125
+     │              │                   │         └─~darmen_darm_darmklachten_dikke
+     │              │                   │              ├─~darmen_darm_darmklachten_dikke
+     │              │                   │              │    ├─■──24_darmen_darm_darmklachten_dikke ── Topic: 24
+     │              │                   │              │    └─■──49_darmonderzoek_darm_maagonderzoek_darmkanker ── Topic: 49
+     │              │                   │              └─■──72_onderzoek_bevolkingsonderzoek_darmkanker_meedoen ── Topic: 72
+     │              │                   └─~huisarts_dokter_arts_contact
+     │              │                        ├─~huisarts_dokter_arts_contact
+     │              │                        │    ├─■──96_mdl_arts_mdlarts_huisarts ── Topic: 96
+     │              │                        │    └─■──4_huisarts_dokter_arts_contact ── Topic: 4
+     │              │                        └─~ziekenhuis_echo_opgenomen_ambulance
+     │              │                             ├─~ziekenhuis_echo_opgenomen_ambulance
+     │              │                             │    ├─■──104_ziekenhuis_echo_opgenomen_ambulance ── Topic: 104
+     │              │                             │    └─■──84_longen_cardioloog_hart_longfoto ── Topic: 84
+     │              │                             └─■──94_urine_nier_nieren_urinekweek ── Topic: 94
+     │              └─~prikken_bloed_bloeduitslagen_bloedprikken
+     │                   ├─~prikken_bloed_bloeduitslagen_bloedprikken
+     │                   │    ├─~formulieren_formulier_potje_toestemmingsformulier
+     │                   │    │    ├─■──58_crp_lab_labformulieren_chemie ── Topic: 58
+     │                   │    │    └─■──21_formulieren_formulier_potje_toestemmingsformulier ── Topic: 21
+     │                   │    └─~prikken_bloed_bloeduitslagen_bloedprikken
+     │                   │         ├─■──1_ontlasting_ingeleverd_inleveren_bloed ── Topic: 1
+     │                   │         └─■──0_prikken_bloed_bloeduitslagen_bloedprikken ── Topic: 0
+     │                   └─~calprotectine_waarde_thuistest_test
+     │                        ├─■──148_calprotectine_ingeleverd_ontlasting_brengen ── Topic: 148
+     │                        └─■──14_calprotectine_waarde_thuistest_test ── Topic: 14
+     └─~moe_vermoeidheid_slaap_slapen
+          ├─~ontlasting_dunne_dun_stoelgang
+          │    ├─~slijm_ontlasting_bloed_zit
+          │    │    ├─■──77_slijm_bloed_soms_diaree ── Topic: 77
+          │    │    └─■──79_slijm_ontlasting_bloed_zit ── Topic: 79
+          │    └─~ontlasting_dunne_dun_stoelgang
+          │         ├─~ontlasting_dunne_dun_stoelgang
+          │         │    ├─■──13_ontlasting_dunne_dun_stoelgang ── Topic: 13
+          │         │    └─■──55_bloed_ontlasting_helder_zit ── Topic: 55
+          │         └─~toilet_vaker_rennen_plassen
+          │              ├─■──100_toilet_slijm_bloed_toiletpapier ── Topic: 100
+          │              └─■──22_toilet_vaker_rennen_plassen ── Topic: 22
+          └─~moe_vermoeidheid_slaap_slapen
+               ├─~moe_vermoeidheid_slaap_slapen
+               │    ├─~buik_onderbuik_pijn_bovenbuik
+               │    │    ├─~buik_onderbuik_pijn_bovenbuik
+               │    │    │    ├─~diarree_buikgriep_diaree_overgeven
+               │    │    │    │    ├─■──112_krampen_buikkrampen_buikklachten_kramp ── Topic: 112
+               │    │    │    │    └─■──80_diarree_buikgriep_diaree_overgeven ── Topic: 80
+               │    │    │    └─~buik_onderbuik_pijn_bovenbuik
+               │    │    │         ├─~buik_onderbuik_pijn_bovenbuik
+               │    │    │         │    ├─■──42_buik_onderbuik_pijn_bovenbuik ── Topic: 42
+               │    │    │         │    └─■──52_buikpijn_opgeblazen_misselijkheid_misselijk ── Topic: 52
+               │    │    │         └─■──111_last_soms_winden_avond ── Topic: 111
+               │    │    └─~pijn_pijnlijk_erger_zenuwpijn
+               │    │         ├─~pijn_pijnlijk_erger_zenuwpijn
+               │    │         │    ├─■──145_rug_onderrug_pijn_rugpijn ── Topic: 145
+               │    │         │    └─■──53_pijn_pijnlijk_erger_zenuwpijn ── Topic: 53
+               │    │         └─■──59_gewrichten_handen_vingers_pijn ── Topic: 59
+               │    └─~moe_vermoeidheid_slaap_slapen
+               │         ├─~moe_vermoeidheid_slaap_slapen
+               │         │    ├─■──11_moe_vermoeidheid_slaap_slapen ── Topic: 11
+               │         │    └─■──105_hoofdpijn_duizelig_duizeligheid_hoofd ── Topic: 105
+               │         └─~koorts_griep_verkoudheid_verkouden
+               │              ├─■──65_koorts_griep_verkoudheid_verkouden ── Topic: 65
+               │              └─■──85_keel_hoesten_keelpijn_neus ── Topic: 85
+               └─~huid_gezicht_jeuk_droge
+                    ├─~huid_gezicht_jeuk_droge
+                    │    ├─~foto_fotos_bestand_toegevoegd
+                    │    │    ├─■──117_tandarts_mond_tong_tandvlees ── Topic: 117
+                    │    │    └─■──139_foto_fotos_bestand_toegevoegd ── Topic: 139
+                    │    └─~huid_gezicht_jeuk_droge
+                    │         ├─~huid_gezicht_jeuk_droge
+                    │         │    ├─■──92_huid_gezicht_jeuk_droge ── Topic: 92
+                    │         │    └─■──149_jeukt_rode_rood_voelt ── Topic: 149
+                    │         └─■──108_ogen_oogarts_oog_oogontsteking ── Topic: 108
+                    └─~anus_fistel_gevoel_branderig
+                         ├─■──113_anus_fistel_gevoel_branderig ── Topic: 113
+                         └─■──147_aambeien_aambei_inwendige_dacht ── Topic: 147

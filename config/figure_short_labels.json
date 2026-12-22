@@ -1,0 +1,5 @@
+{
+  "_comment": "Shorter topic labels used only in the data maps (Figure 2), per version and topic id. The full labels stay in the topic files.",
+  "before": {"32": "Forwarded documents / sender details"},
+  "after": {}
+}

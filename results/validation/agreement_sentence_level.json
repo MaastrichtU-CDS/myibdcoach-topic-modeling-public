@@ -1,0 +1,35 @@
+{
+  "input": "data/annotations/sentence_annotations_agreement_no_text.xlsx",
+  "annotators": [
+    "Annotations_TS",
+    "Annotations_JZ"
+  ],
+  "n_double_annotated": 7180,
+  "percent_agreement": 0.8093,
+  "cohen_kappa": 0.6231,
+  "kappa_95ci_bootstrap": [
+    0.6014,
+    0.6445
+  ],
+  "bootstrap_unit": "message_id",
+  "n_disagreements": 1369,
+  "disagreements_resolved_to": {
+    "Clinical": 1144,
+    "Non-Clinical": 225
+  },
+  "n_unresolved": 0,
+  "final_label_distribution": {
+    "Clinical": 4132,
+    "Non-Clinical": 3048
+  },
+  "agreement_table": {
+    "Clinical": {
+      "Clinical": 2988,
+      "Non-Clinical": 1082
+    },
+    "Non-Clinical": {
+      "Clinical": 287,
+      "Non-Clinical": 2823
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Seed 42 refitted here vs the saved primary model: ARI 1.0000 before and 1.0000 after outlier reduction (174 vs 174 topics). ARI < 1 means UMAP did not reproduce the primary fit on this machine (UMAP results depend on hardware and library versions).

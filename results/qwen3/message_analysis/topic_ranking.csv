@@ -1,0 +1,175 @@
+Code,Topic,Label,Greeting_or_Signature,Interpretation_Label,n_sentences,pct_sentences,n_messages
+C1,1,Clinical,False,Referrals to specialists,1159,2.34,959
+C2,12,Clinical,False,Abdominal pain,756,1.53,623
+C3,11,Clinical,False,Medication use and side effects,749,1.51,649
+C4,4,Clinical,False,Humira/adalimumab injections,629,1.27,525
+C5,7,Clinical,False,"IBD (Crohn's disease, ulcerative colitis)",534,1.08,465
+C6,6,Clinical,False,Calprotectin home test results,533,1.08,490
+C7,9,Clinical,False,Biological infusions,505,1.02,417
+C8,23,Clinical,False,"Duration (months, years)",459,0.93,424
+C9,8,Clinical,False,Prednisone,420,0.85,325
+C10,44,Clinical,False,Stool consistency,402,0.81,354
+C11,63,Clinical,False,Feeling unwell,400,0.81,375
+C12,43,Clinical,False,"Mucus, blood and abdominal pain",394,0.8,372
+C13,27,Clinical,False,Biologicals (infusions),386,0.78,353
+C14,15,Clinical,False,"Iron, vitamins and folic acid",380,0.77,306
+C15,21,Clinical,False,Injections (schedule),378,0.76,315
+C16,50,Clinical,False,Pharmacy and prescriptions,372,0.75,370
+C17,14,Clinical,False,Endoscopy scheduling,371,0.75,322
+C18,64,Clinical,False,Cold symptoms,365,0.74,304
+C19,45,Clinical,False,Improvement / how it is going,348,0.7,316
+C20,37,Clinical,False,Enemas and laxatives,343,0.69,286
+C21,29,Clinical,False,Fatigue and sleep,338,0.68,284
+C22,32,Clinical,False,Toilet frequency and urgency,334,0.68,293
+C23,28,Clinical,False,Repeat prescriptions (incl. Questran),328,0.66,318
+C24,26,Clinical,False,Changes in complaints,321,0.65,300
+C25,25,Clinical,False,Vaccinations,305,0.62,212
+C26,46,Clinical,False,"Skin complaints (itch, rash)",304,0.61,245
+C27,73,Clinical,False,"Medication supply (tablets, suppositories)",301,0.61,279
+C28,35,Clinical,False,"Eating, drinking and tube feeding",290,0.59,242
+C29,88,Clinical,False,Ordering prescriptions,273,0.55,266
+C30,47,Clinical,False,Pharmacy and prescriptions,267,0.54,250
+C31,51,Clinical,False,Hospital admission,267,0.54,252
+C32,39,Clinical,False,Rectal blood loss and mucus,262,0.53,242
+C33,62,Clinical,False,Worries and concerns,252,0.51,238
+C34,92,Clinical,False,Pain (general),248,0.5,199
+C35,163,Clinical,False,"Unclear (started, sample pot, hard pieces)",244,0.49,237
+C36,40,Clinical,False,Lab values (incl. liver),240,0.49,214
+C37,60,Clinical,False,Blood in stool,240,0.49,217
+C38,58,Clinical,False,Surgery,222,0.45,175
+C39,33,Clinical,False,MRI and DEXA scans,221,0.45,191
+C40,82,Clinical,False,Budesonide/purinethol start and stop,221,0.45,196
+C41,110,Clinical,False,"Work, school and sick leave",218,0.44,186
+C42,78,Clinical,False,Antibiotics and infections,215,0.43,191
+C43,95,Clinical,False,Dosage and intake,206,0.42,182
+C44,53,Clinical,False,Analgesics,200,0.4,180
+C45,90,Clinical,False,Joint pain,199,0.4,164
+C46,72,Clinical,False,COVID-19 risk group and measures,188,0.38,157
+C47,59,Clinical,False,Fever,187,0.38,163
+C48,52,Clinical,False,Purinethol prescription,181,0.37,180
+C49,89,Clinical,False,Hoping for improvement,179,0.36,175
+C50,153,Clinical,False,Bowel complaints and diarrhoea,178,0.36,168
+C51,160,Clinical,False,Night-time symptoms and sleep,178,0.36,163
+C52,161,Clinical,False,Stopping medication,178,0.36,170
+C53,97,Clinical,False,Pentasa/mesalazine,164,0.33,151
+C54,158,Clinical,False,"Nausea, vomiting and appetite",163,0.33,143
+C55,154,Clinical,False,Bowel complaints and their cause,160,0.32,152
+C56,70,Clinical,False,Bowel examination scheduling,158,0.32,152
+C57,151,Clinical,False,"Inflammation (bowel, bladder, teeth)",158,0.32,149
+C58,91,Clinical,False,Acid inhibitors (PPIs),156,0.32,136
+C59,81,Clinical,False,Research or screening participation,153,0.31,142
+C60,111,Clinical,False,Inflammation and flares,153,0.31,145
+C61,120,Clinical,False,Contact if symptoms change,153,0.31,150
+C62,107,Clinical,False,"Repeat prescription (Pentasa, azathioprine, mesalazine)",149,0.3,149
+C63,122,Clinical,False,"Ointments, creams and drops",148,0.3,133
+C64,108,Clinical,False,Symptoms and feeling well/unwell,142,0.29,140
+C65,117,Clinical,False,Pregnancy,142,0.29,127
+C66,132,Clinical,False,Dosage and tapering,140,0.28,119
+C67,109,Clinical,False,Stopping or tapering (incl. smoking),138,0.28,128
+C68,87,Clinical,False,Endoscopy sedation and anaesthesia,136,0.27,113
+C69,69,Clinical,False,Thiosix and calcium prescription,135,0.27,122
+C70,114,Clinical,False,Stool frequency,135,0.27,129
+C71,118,Clinical,False,"Ultrasound, chest X-ray and CT",133,0.27,121
+C72,119,Clinical,False,Urine and bladder infection,128,0.26,99
+C73,171,Clinical,False,Recent outpatient visit,128,0.26,128
+C74,136,Clinical,False,"Perianal abscess, fistula and haemorrhoids",123,0.25,105
+C75,144,Clinical,False,Collecting medication,122,0.25,118
+C76,137,Clinical,False,COVID vaccine and immunosuppression,116,0.23,97
+C77,93,Clinical,False,COVID-19 infection and testing,115,0.23,104
+C78,143,Clinical,False,Pharmacy and prescriptions,113,0.23,113
+C79,148,Clinical,False,Worsening symptoms and contact,108,0.22,104
+C80,104,Clinical,False,Weight change,107,0.22,92
+C81,126,Clinical,False,Calcium/vitamin and sulfasalazine prescription,100,0.2,98
+C82,127,Clinical,False,Injection technique and site,100,0.2,79
+C83,152,Clinical,False,Bowel activity,93,0.19,91
+C84,170,Clinical,False,Infusion side effects,89,0.18,80
+C85,141,Clinical,False,Stress,88,0.18,81
+C86,166,Clinical,False,Insurance and applications,87,0.18,70
+C87,147,Clinical,False,Surgery and stoma,83,0.17,70
+C88,129,Clinical,False,Corticosteroid suppositories,82,0.17,72
+C89,121,Clinical,False,Blood results are fine,81,0.16,81
+C90,140,Clinical,False,Attachments and photos,78,0.16,74
+C91,142,Clinical,False,Inflammatory markers,73,0.15,72
+C92,131,Clinical,False,Dietitian,68,0.14,63
+C93,155,Clinical,False,Stoma complications,57,0.12,43
+N1,0,Non-Clinical,False,Outpatient/telephone appointments,1526,3.09,1266
+N2,2,Non-Clinical,False,Inquiry about results (incl. drug levels),820,1.66,778
+N3,3,Non-Clinical,False,Blood draws (incl. thyroid),817,1.65,750
+N4,18,Non-Clinical,False,Asking about options or alternatives,663,1.34,629
+N5,5,Non-Clinical,False,Submitting stool samples and blood tests,628,1.27,600
+N6,10,Non-Clinical,False,Sending documents,600,1.21,583
+N7,16,Non-Clinical,False,Good news,517,1.05,486
+N8,13,Non-Clinical,False,Home tests / self-tests,461,0.93,400
+N9,20,Non-Clinical,False,Telephone contact,434,0.88,424
+N10,57,Non-Clinical,False,"Planning (next days, weekend)",415,0.84,404
+N11,42,Non-Clinical,False,"Acknowledgement (fine, agreed)",414,0.84,412
+N12,17,Non-Clinical,False,Forms and blood draws,383,0.77,359
+N13,24,Non-Clinical,False,Missed calls,374,0.76,333
+N14,19,Non-Clinical,False,"Forms (consent, lab)",358,0.72,336
+N15,22,Non-Clinical,False,Inquiry about blood results,357,0.72,350
+N16,41,Non-Clinical,False,What can be done about this,354,0.72,345
+N17,65,Non-Clinical,False,Things that went wrong,319,0.64,300
+N18,85,Non-Clinical,False,Agreeing to a proposal or participation,312,0.63,307
+N19,30,Non-Clinical,False,Travel and holidays,273,0.55,255
+N20,94,Non-Clinical,False,Telephone consultation with a care provider,273,0.55,257
+N21,31,Non-Clinical,False,Periodic check (IBD coach),267,0.54,253
+N22,173,Non-Clinical,False,Asking a question,260,0.53,255
+N23,34,Non-Clinical,False,Inquiry about stool test results,257,0.52,255
+N24,36,Non-Clinical,False,Delivering stool samples,257,0.52,245
+N25,77,Non-Clinical,False,Hoping for help/clarity,254,0.51,246
+N26,150,Non-Clinical,False,Request to discuss options,250,0.51,243
+N27,99,Non-Clinical,False,Dates and date of birth,242,0.49,231
+N28,76,Non-Clinical,False,Things that went wrong / misunderstandings,240,0.49,233
+N29,38,Non-Clinical,False,Advice,239,0.48,234
+N30,75,Non-Clinical,False,Keeping informed,236,0.48,231
+N31,71,Non-Clinical,False,Letters/emails received,202,0.41,196
+N32,124,Non-Clinical,False,Mail/letters received and noted,202,0.41,200
+N33,49,Non-Clinical,False,Inquiry about blood/stool results,194,0.39,193
+N34,66,Non-Clinical,False,Waiting for a call,193,0.39,192
+N35,55,Non-Clinical,False,Change of address,176,0.36,146
+N36,112,Non-Clinical,False,Timing questions,167,0.34,162
+N37,80,Non-Clinical,False,Periodic questionnaire,162,0.33,140
+N38,149,Non-Clinical,False,Finding documents,158,0.32,156
+N39,105,Non-Clinical,False,Appointments scheduled/confirmed,154,0.31,149
+N40,83,Non-Clinical,False,Telephone reachability (times of day),153,0.31,143
+N41,86,Non-Clinical,False,Phone/fax number and reachability,152,0.31,141
+N42,139,Non-Clinical,False,Message sent or not received,146,0.3,141
+N43,116,Non-Clinical,False,"Collecting items (counter, tomorrow)",140,0.28,138
+N44,164,Non-Clinical,False,Asking a question,132,0.27,132
+N45,103,Non-Clinical,False,Home test app: scanning errors,129,0.26,94
+N46,168,Non-Clinical,False,Message reminders and follow-ups,126,0.25,123
+N47,157,Non-Clinical,False,Follow-up (check-up) appointments,119,0.24,113
+N48,130,Non-Clinical,False,Inquiry about Humira drug level results,111,0.22,110
+N49,98,Non-Clinical,False,Apologies,108,0.22,107
+N50,113,Non-Clinical,False,Home test app: download and phones,95,0.19,78
+N51,128,Non-Clinical,False,Asking a question,93,0.19,92
+N52,159,Non-Clinical,False,Medical certificate for travel abroad,93,0.19,80
+N53,138,Non-Clinical,False,Having heard news,89,0.18,88
+N54,165,Non-Clinical,False,"Questions (incl. UWV, personal)",84,0.17,84
+N55,133,Non-Clinical,False,QuantOnCal app (calprotectin home test),78,0.16,75
+N56,134,Non-Clinical,False,Periodic sessions / health check,73,0.15,69
+G1,101,Non-Clinical,True,Greetings,2992,6.05,2991
+G2,61,Non-Clinical,True,Greetings,2919,5.9,2919
+G3,84,Non-Clinical,True,Looking forward to hearing back,497,1.0,496
+G4,48,Non-Clinical,True,Thanks,449,0.91,445
+G5,146,Non-Clinical,True,Thanks and sign-off,332,0.67,332
+G6,162,Non-Clinical,True,Greetings and date of birth,239,0.48,239
+G7,96,Non-Clinical,True,Thanks for message/information,231,0.47,231
+G8,68,Non-Clinical,True,Pharmacy contact details / signature,221,0.45,218
+G9,54,Non-Clinical,True,Greetings,218,0.44,218
+G10,125,Non-Clinical,True,Thanks for response,216,0.44,216
+G11,100,Non-Clinical,True,Thanks for response,215,0.43,215
+G12,74,Non-Clinical,True,Greetings and thanks,212,0.43,212
+G13,67,Non-Clinical,True,Thanks for quick response,203,0.41,202
+G14,56,Non-Clinical,True,Thanks for quick response,195,0.39,195
+G15,123,Non-Clinical,True,Greetings,173,0.35,173
+G16,167,Non-Clinical,True,Sign-off abbreviations and date of birth,173,0.35,173
+G17,115,Non-Clinical,True,Thanks,160,0.32,160
+G18,145,Non-Clinical,True,Thanks for help,134,0.27,133
+G19,106,Non-Clinical,True,Thanks for message,123,0.25,123
+G20,79,Non-Clinical,True,Holiday wishes,121,0.24,120
+G21,102,Non-Clinical,True,Weekend wishes,121,0.24,121
+G22,135,Non-Clinical,True,Sign-off with contact details,113,0.23,113
+G23,156,Non-Clinical,True,Evening wishes,106,0.21,105
+G24,172,Non-Clinical,True,Thanks for answer/advice,73,0.15,73
+G25,169,Non-Clinical,True,Thanks for information,70,0.14,70

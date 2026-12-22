@@ -1,0 +1,11 @@
+{
+  "input_data": "data/clustering/sentences_for_topic_modeling.csv",
+  "n_sentences": 40386,
+  "keep_duplicates": false,
+  "embeddings": "embeddings/topic_modeling/robbert_sentences_for_topic_modeling.npy",
+  "model_specs_file": "results/model_comparison/top_ranked_models.csv",
+  "min_cluster_size": 45,
+  "n_components": 7,
+  "n_neighbors": 10,
+  "token_pattern": "\\b[a-zA-Z]{3,}\\b"
+}

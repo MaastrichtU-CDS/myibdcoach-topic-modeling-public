@@ -1,0 +1,20 @@
+{
+  "n_sentences": 49458,
+  "n_messages": 12699,
+  "n_topics": 151,
+  "n_topics_clinical": 93,
+  "n_topics_non_clinical": 58,
+  "n_topics_greeting_or_signature": 20,
+  "pct_sentences_clinical": 45.6,
+  "topics_per_message_mean": 3.55,
+  "topics_per_message_median": 3.0,
+  "topics_per_message_max": 22,
+  "n_messages_exclusively_non_clinical": 4318,
+  "pct_messages_exclusively_non_clinical": 34.0,
+  "scenarios": {
+    "primary": 34.0,
+    "prescriptions_administrative": 38.4,
+    "result_inquiries_clinical": 31.5,
+    "both": 35.9
+  }
+}

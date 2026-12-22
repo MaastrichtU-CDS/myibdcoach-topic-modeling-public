@@ -1,0 +1,35 @@
+{
+  "input": "data/annotations/message_double_annotation_yfc_de.csv",
+  "annotators": [
+    "DE_original",
+    "YFC"
+  ],
+  "n_double_annotated": 200,
+  "percent_agreement": 0.88,
+  "cohen_kappa": 0.7442,
+  "kappa_95ci_bootstrap": [
+    0.6469,
+    0.832
+  ],
+  "bootstrap_unit": "message_id",
+  "n_disagreements": 24,
+  "disagreements_resolved_to": {
+    "Clinical": 15,
+    "Non-Clinical": 9
+  },
+  "n_unresolved": 0,
+  "final_label_distribution": {
+    "Clinical": 128,
+    "Non-Clinical": 72
+  },
+  "agreement_table": {
+    "Clinical": {
+      "Clinical": 113,
+      "Non-Clinical": 9
+    },
+    "Non-Clinical": {
+      "Clinical": 15,
+      "Non-Clinical": 63
+    }
+  }
+}
