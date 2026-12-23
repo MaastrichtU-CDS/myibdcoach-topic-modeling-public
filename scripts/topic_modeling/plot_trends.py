@@ -2,7 +2,7 @@
 """
 Plot how the grid-search metrics change with each BERTopic hyperparameter.
 
-  plot_per_model()          one 3x4 figure per embedding model: C_V, topic
+  plot_per_model()          one 3x4 figure per embedding model: Cv, topic
                             diversity, assignment rate and NPMI against
                             min_cluster_size, n_components and n_neighbors
   plot_average_trends_all() mean of each metric per parameter value, all models
@@ -22,9 +22,9 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 
-# Display names (C_V written as in Roeder et al. 2015)
+# Display names
 DISPLAY_NAMES = {
-    "c_v_score": r"$C_V$ coherence",
+    "c_v_score": "Cv coherence",
     "diversity_score": "Topic diversity",
     "doc_assignment_pct": "Assignment rate (%)",
     "number_of_topics": "Number of topics",

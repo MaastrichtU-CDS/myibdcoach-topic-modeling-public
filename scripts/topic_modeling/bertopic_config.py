@@ -124,7 +124,7 @@ def get_topic_diversity(top_words, topk=10):
 
 
 def get_coherence(top_words, tokenized_texts, dictionary, measure="c_v", processes=-1):
-    """C_v ('c_v') or NPMI ('c_npmi') coherence of the top words (gensim).
+    """Cv ('c_v') or NPMI ('c_npmi') coherence of the top words (gensim).
 
     processes=1 is needed inside joblib/multiprocessing workers, where gensim
     cannot start its own worker processes.

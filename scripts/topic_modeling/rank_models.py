@@ -11,7 +11,7 @@ Pre-specified selection procedure (Section 2.2 / Appendix A):
   3. Rank the remaining configurations by topic diversity and select the highest.
 Steps 1 and 2 are independent filters, so their order does not matter.
 
-C_v and NPMI coherence are reported but not used for ranking (see manuscript,
+Cv and NPMI coherence are reported but not used for ranking (see manuscript,
 Section 2.2 and Appendix A.2).
 
 Usage (from the repository root):

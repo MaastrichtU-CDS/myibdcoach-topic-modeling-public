@@ -7,7 +7,7 @@ Writes to results/model_comparison/:
                                       (+ the merged RobBERT model, if available)
   metric_summary_all_configurations.csv  mean, SD, min, max of every metric over all
                                       grid configurations, per model
-  coherence_discrimination.csv        how much C_v / NPMI differ between the candidate
+  coherence_discrimination.csv        how much Cv / NPMI differ between the candidate
                                       configurations that passed the selection filters
                                       (rationale for not ranking on coherence)
   seed_stability_summary.csv          mean +/- SD across seeds, per seed run (processor)

@@ -231,7 +231,7 @@ META = {
               "(225 per embedding model, UMAP seed 42)",
         legend=["Assignment rate: share of unique sentences assigned to a topic rather than left as "
                 "outliers. Topic diversity: share of unique words among the top 10 words of all "
-                "topics. C_V and NPMI: coherence of the top words of each topic (Appendix A.2).",
+                "topics. Cv and NPMI: coherence of the top words of each topic (Appendix A.2).",
                 "NPMI, normalized pointwise mutual information."],
         columns=[("model_name", "Embedding model", None),
                  ("min_cluster_size", "HDBSCAN min_cluster_size", "int"),
@@ -240,7 +240,7 @@ META = {
                  ("number_of_topics", "Number of topics", "int"),
                  ("doc_assignment_pct", "Assignment rate (%)", "frac_pct1"),
                  ("diversity_score", "Topic diversity", "dec3"),
-                 ("c_v_score", "C_V coherence", "dec3"), ("npmi", "NPMI coherence", "dec3")]),
+                 ("c_v_score", "Cv coherence", "dec3"), ("npmi", "NPMI coherence", "dec3")]),
     "S2a Seeds topics": dict(
         title="Table S2a. Seed stability: the selected configurations refitted with 10 UMAP seeds, "
               "and with seed 42 on another processor type, compared with the primary models",
@@ -393,24 +393,6 @@ def present(name, df):
     return out.reset_index(drop=True), fmt
 
 
-def rich(text, bold=False):
-    """Text with C_V written as C with a subscript V."""
-    from openpyxl.cell.rich_text import CellRichText, TextBlock
-    from openpyxl.cell.text import InlineFont
-    if "C_V" not in text:
-        return text
-    base, sub = InlineFont(b=bold), InlineFont(b=bold, vertAlign="subscript")
-    parts = text.split("C_V")
-    blocks = []
-    for i, part in enumerate(parts):
-        if i > 0:
-            blocks.append(TextBlock(sub, "V"))
-        part = part + ("C" if i < len(parts) - 1 else "")
-        if part:
-            blocks.append(TextBlock(base, part))
-    return CellRichText(blocks)
-
-
 def header_row(name):
     """1-based row of the column names: title, legend lines, one empty row."""
     return 2 + len(META[name]["legend"]) + 1
@@ -440,10 +422,10 @@ def write_workbook(sheets, path):
         ws["A1"] = META[name]["title"]
         ws["A1"].font = Font(bold=True, size=12)
         for i, line in enumerate(META[name]["legend"], start=2):
-            ws.cell(row=i, column=1, value=rich(line)).font = Font(size=9)
+            ws.cell(row=i, column=1, value=line).font = Font(size=9)
         h = header_row(name)
         for j, col in enumerate(df.columns, start=1):
-            c = ws.cell(row=h, column=j, value=rich(col, bold=True))
+            c = ws.cell(row=h, column=j, value=col)
             c.font = Font(bold=True)
             c.fill = PatternFill("solid", fgColor="EDEDED")
             c.border = Border(bottom=Side(style="thin"))
@@ -477,7 +459,6 @@ def compare(sheets, path):
     ok = True
     for name, raw in sheets.items():
         new, _ = present(name, raw)
-        new.columns = [c.replace("C_V", "CV") for c in new.columns]   # rich text reads back as "CV"
         try:
             old = pd.read_excel(path, sheet_name=name, header=header_row(name) - 1)
         except ValueError:
