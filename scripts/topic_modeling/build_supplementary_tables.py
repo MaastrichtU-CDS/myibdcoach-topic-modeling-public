@@ -52,7 +52,7 @@ def top_words(rep, n=10):
     return ", ".join(str(w) for w in words[:n])
 
 
-G_CODE = "not included in visualization/co-occurrence counts"
+G_CODE = "not labeled in the data maps; not included in co-occurrence counts"
 
 
 def topic_codes(path):
@@ -175,13 +175,22 @@ TOPIC_COLUMNS = [
     ("Top_words_source", "Source of the top words", None),
     ("Label_note", "Note on the label", None),
 ]
+def code_legend(which):
+    """Code line of the topic legend; only the codes of Table S3a are those of the Results."""
+    if which == "S3a":
+        return ("Code: C1, C2, … = Clinical topics and N1, N2, … = Non-Clinical topics, numbered by "
+                "number of sentences (as in the Results). Greeting and signature topics have no code.")
+    return ("Code: C1, C2, … = Clinical topics and N1, N2, … = Non-Clinical topics, numbered by number "
+            f"of sentences among the {which} in this table. These codes are not those of Table S3a "
+            "and the Results (for example, C5 is a different topic). Greeting and signature topics "
+            "have no code.")
+
+
 TOPIC_LEGEND = [
-    "Code: C1, C2, … = Clinical topics and N1, N2, … = Non-Clinical topics, numbered by number of "
-    "sentences (as in the Results). Greeting and signature topics have no code.",
     "Label: Clinical (requires review by an IBD clinician) or Non-Clinical.",
     "Greeting or signature topic: yes = greetings, thanks, acknowledgements, sign-offs or sender contact "
-    "details. These topics keep their label, but are not included in the visualization, the topic "
-    "ranking or the co-occurrence counts.",
+    "details. These topics keep their label; they are plotted in the data maps but not labeled "
+    "there, and are not included in the topic ranking or the co-occurrence counts.",
     "Sentences: number of sentences in the topic, including repeated sentences; Sentences (%): share "
     "of all sentences. Messages: number of messages with at least one sentence in the topic.",
     "Top 10 words: the 10 words with the highest c-TF-IDF weight in the topic.",
@@ -191,6 +200,13 @@ SCENARIO_LEGEND = (
     "prescription and pharmacy topics relabeled Non-Clinical (prescription requests handled "
     "administratively); Result inquiries Clinical = result-inquiry topics relabeled Clinical "
     "(inquiries about test results need clinical interpretation); Both changes = both relabelings.")
+SCENARIO_LEGEND_S4B = (
+    "Scenarios: Prescriptions Non-Clinical = prescription and pharmacy topics relabeled Non-Clinical "
+    "(prescription requests handled administratively); Result inquiries Clinical = result-inquiry "
+    "topics relabeled Clinical (inquiries about test results need clinical interpretation); Both "
+    "changes = both relabelings. The validation with the topic labels as published (primary "
+    "analysis) is in Table 2 of the main text (RobBERT, Qwen3) and Table E1 of Appendix E (merged "
+    "RobBERT topics).")
 ARI_NMI = "ARI, adjusted Rand index; NMI, normalized mutual information (1 = identical topic assignments)."
 
 META = {
@@ -200,6 +216,8 @@ META = {
         legend=["Assignment rate: share of unique sentences assigned to a topic rather than left as "
                 "outliers. Topic diversity: share of unique words among the top 10 words of all "
                 "topics. Cv and NPMI: coherence of the top words of each topic (Appendix A.2).",
+                "NPMI is missing for two RobBERT configurations (min_cluster_size 10, n_neighbors 30, "
+                "n_components 5 and 12), so the RobBERT NPMI mean covers 223 configurations, not 225.",
                 "NPMI, normalized pointwise mutual information."],
         columns=[("model_name", "Embedding model", None),
                  ("min_cluster_size", "HDBSCAN min_cluster_size", "int"),
@@ -240,17 +258,17 @@ META = {
                  ("nmi_reduced", "NMI, after reassignment", "dec3")]),
     "S3a RobBERT topics": dict(
         title="Table S3a. The 151 RobBERT topics (main analysis; after outlier reassignment)",
-        legend=TOPIC_LEGEND, columns=TOPIC_COLUMNS),
+        legend=[code_legend("S3a")] + TOPIC_LEGEND, columns=TOPIC_COLUMNS),
     "S3b Merged topics": dict(
         title="Table S3b. The 80 merged RobBERT topics (sensitivity analysis, Appendix E)",
-        legend=TOPIC_LEGEND + ["Member topics: the RobBERT topics (Table S3a) that form the merged "
+        legend=[code_legend("merged topics")] + TOPIC_LEGEND + ["Member topics: the RobBERT topics (Table S3a) that form the merged "
                                "topic. Top 10 words re-fitted on the merged topics.",
                                "Note on the label: why a merged topic whose member topics differ in "
                                "label or flag got its label or flag."],
         columns=TOPIC_COLUMNS),
     "S3c Qwen3 topics": dict(
         title="Table S3c. The 174 Qwen3 topics (after outlier reassignment)",
-        legend=TOPIC_LEGEND, columns=TOPIC_COLUMNS),
+        legend=[code_legend("Qwen3 topics")] + TOPIC_LEGEND, columns=TOPIC_COLUMNS),
     "S4a Workflow scenarios": dict(
         title="Table S4a. Workflow scenarios: messages with only Non-Clinical topics when "
               "workflow-dependent topics are relabeled",
@@ -266,7 +284,7 @@ META = {
     "S4b Scenario validation": dict(
         title="Table S4b. Validation of the Clinical/Non-Clinical labels against the reference "
               "standards, per workflow scenario",
-        legend=[SCENARIO_LEGEND,
+        legend=[SCENARIO_LEGEND_S4B,
                 "Level: Sentence = sentence reference vs. the label of each sentence's topic; Message "
                 "= clinicians' message labels vs. the message rule (Clinical if at least one sentence "
                 "is in a Clinical topic); Message, from the sentence reference = the sentence reference "
@@ -275,7 +293,9 @@ META = {
                 "in the reference but Clinical in the model; FN, Clinical in the reference but "
                 "Non-Clinical in the model; TN, Non-Clinical in both.",
                 "95% CI (Wilson): Wilson score interval. 95% CI (bootstrap): cluster bootstrap that "
-                "resamples messages (2,000 replicates).",
+                "resamples messages (2,000 replicates). The bootstrap was run for the Sentence and "
+                "Message levels only; for Message, from the sentence reference, the bootstrap cells "
+                "are empty and only Wilson intervals are given.",
                 "PPV, positive predictive value; NPV, negative predictive value; CI, confidence interval.",
                 "Reference items not matched: reference sentences without a matching sentence (sentence "
                 "level). Reference messages without analyzed sentences: message level."],
