@@ -52,24 +52,25 @@ def top_words(rep, n=10):
     return ", ".join(str(w) for w in words[:n])
 
 
-G_CODE = "not labeled in the data maps; not included in co-occurrence counts"
+G_CODE = "not labeled in the data maps; not included in co-occurrence counts"   # S3a, S3b
+G_CODE_QWEN3 = "greeting or signature topic"   # S3c: the Qwen3 data map is not in the paper
 
 
-def topic_codes(path):
+def topic_codes(path, g_code=G_CODE):
     """Codes C1.., N1.. of the topic ranking (message_analysis.py, next to the labeled topic
     file) and the sort key that keeps the ranking order; greeting and signature topics (G) get
-    G_CODE instead of a code and come last, by size."""
+    g_code instead of a code and come last, by size."""
     import os
     rank = pd.read_csv(os.path.join(os.path.dirname(path), "message_analysis", "topic_ranking.csv"))
     group = rank["Code"].str[0].map({"C": 0, "N": 1, "G": 2})
     rank = rank.assign(_order=group * 10000 + rank["Code"].str[1:].astype(int),
-                       Code=rank["Code"].where(group < 2, G_CODE))
+                       Code=rank["Code"].where(group < 2, g_code))
     return rank.set_index("Topic")[["Code", "_order"]]
 
 
-def topics_sheet(path, merged=False):
+def topics_sheet(path, merged=False, g_code=G_CODE):
     d = pd.read_csv(path)
-    d = d[d["Topic"] != -1].join(topic_codes(path), on="Topic", validate="one_to_one")
+    d = d[d["Topic"] != -1].join(topic_codes(path, g_code), on="Topic", validate="one_to_one")
     if d["Code"].isna().any():
         raise ValueError(f"Topics without a code in the ranking: {d.loc[d['Code'].isna(), 'Topic'].tolist()}")
     d = d.sort_values("_order")
@@ -135,7 +136,8 @@ def build():
         "S2b Seeds pairwise": seed_pairs_sheet(),
         "S3a RobBERT topics": topics_sheet(f"{R}/robbert/robbert_final_topic_info_labeled.csv"),
         "S3b Merged topics": topics_sheet(f"{MERGED}/robbert_final_topic_info_labeled.csv", merged=True),
-        "S3c Qwen3 topics": topics_sheet(f"{R}/qwen3/qwen3_final_topic_info_labeled.csv"),
+        "S3c Qwen3 topics": topics_sheet(f"{R}/qwen3/qwen3_final_topic_info_labeled.csv",
+                                         g_code=G_CODE_QWEN3),
     }
     wf = [pd.read_csv(f"{R}/{d}/message_analysis/workflow_sensitivity.csv").assign(model=d)
           for d in MODELS]
