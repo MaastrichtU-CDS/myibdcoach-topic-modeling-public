@@ -98,6 +98,9 @@ analyse() {
       --adjudication "Final decision" --adjudication Annotations_RF --keep message_id sentence_id \
       --output $ANN/sentence_annotations_final.csv --report results/validation/agreement_sentence_level.json
   python $TM/agreement_reference_set.py
+  # Message level: first apply the resolved disagreements of the two clinicians
+  # ($ANN/annotation_disagreement_resolved_no_text.xlsx) to the message reference files
+  python $TM/apply_message_resolution.py --annotations $ANN
   python $TM/annotation_agreement.py --input $ANN/message_double_annotation_yfc_de.csv \
       --annotator DE_original --annotator YFC --adjudication Final_Label --keep message_id \
       --final-column Final_Label_check --output $ANN/message_double_annotation_final.csv \
@@ -113,6 +116,8 @@ analyse() {
       --message-label-column Final_Label $MODELS --scenarios none --output-dir results/validation/subset_195_final_label
   python $TM/evaluate_triage.py --message-reference $ANN/message_reference_yfc_subset.csv \
       --message-label-column YFC $MODELS --scenarios none --output-dir results/validation/subset_195_yfc
+  # Details reported in the text: reference shares per topic (N1, N2), missed messages, merged vs original
+  python $TM/validation_details.py
 
   # Model comparison (Table 1, averages over all configurations, seed summary)
   python $TM/model_selection_summary.py

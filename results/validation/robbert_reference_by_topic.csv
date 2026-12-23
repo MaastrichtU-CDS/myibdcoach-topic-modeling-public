@@ -1,0 +1,152 @@
+Topic,Code,Interpretation_Label,Label,n_reference_sentences,n_clinical,pct_clinical,pct_clinical_ci_lo,pct_clinical_ci_hi
+0,N1,Blood test procedures and results,Non-Clinical,313,153,48.9,43.4,54.4
+1,N2,Submitting stool samples and blood tests,Non-Clinical,260,86,33.1,27.6,39.0
+2,C1,Pharmacy and prescriptions,Clinical,254,240,94.5,91.0,96.7
+3,N3,Mail sent or received,Non-Clinical,163,33,20.2,14.8,27.1
+5,C3,Medication and side effects,Clinical,162,160,98.8,95.6,99.7
+7,N4,Appointment scheduling,Non-Clinical,149,14,9.4,5.7,15.2
+4,C2,GP or doctor consultation,Clinical,148,104,70.3,62.5,77.0
+9,N5,Checking a problem or arrangement,Non-Clinical,140,72,51.4,43.2,59.6
+14,C13,Calprotectin home test values,Clinical,106,60,56.6,47.1,65.6
+8,N8,Home tests / self-tests,Non-Clinical,100,40,40.0,30.9,49.8
+66,G1,Greetings,Non-Clinical,94,0,0.0,0.0,3.9
+6,C4,Humira injections,Clinical,92,83,90.2,82.4,94.8
+48,G2,Greetings and date of birth,Non-Clinical,92,7,7.6,3.7,14.9
+31,N7,Keeping informed,Non-Clinical,89,20,22.5,15.0,32.2
+13,C6,Stool consistency,Clinical,87,85,97.7,92.0,99.4
+26,C5,Tablets and dosage,Clinical,86,84,97.7,91.9,99.4
+12,C10,Prednisone,Clinical,85,85,100.0,95.7,100.0
+11,C7,Fatigue and sleep,Clinical,83,79,95.2,88.3,98.1
+18,N15,Outpatient appointments,Non-Clinical,80,19,23.8,15.8,34.1
+20,G4,Greetings and thanks,Non-Clinical,80,1,1.2,0.2,6.7
+44,N6,Planning: date and time reachable,Non-Clinical,79,11,13.9,8.0,23.2
+34,C19,Lab values,Clinical,76,56,73.7,62.8,82.3
+17,C14,Crohn's disease and rheumatic disease,Clinical,75,72,96.0,88.9,98.6
+27,N10,Called / missed call,Non-Clinical,75,5,6.7,2.9,14.7
+45,N12,Waiting and hoping,Non-Clinical,74,20,27.0,18.2,38.1
+16,N11,Inquiry about results,Non-Clinical,73,23,31.5,22.0,42.9
+15,C9,Changes in complaints,Clinical,73,69,94.5,86.7,97.8
+35,G7,"Acknowledgement (fine, clear)",Non-Clinical,70,6,8.6,4.0,17.5
+37,G5,Thanks,Non-Clinical,69,0,0.0,0.0,5.3
+19,G8,Holiday wishes,Non-Clinical,67,1,1.5,0.3,8.0
+21,N14,Forms,Non-Clinical,65,29,44.6,33.2,56.7
+10,C8,Biological infusions (scheduling),Clinical,65,54,83.1,72.2,90.3
+93,N17,Earlier conversations,Non-Clinical,64,26,40.6,29.5,52.9
+50,G6,Hoping to hear back,Non-Clinical,63,3,4.8,1.6,13.1
+38,N9,Telephone contact,Non-Clinical,62,6,9.7,4.5,19.5
+33,C18,"Eating, nutrition and dietitian",Clinical,58,58,100.0,93.8,100.0
+30,C27,Purinethol prescription,Clinical,57,56,98.2,90.7,99.7
+86,N19,Questions to discuss,Non-Clinical,57,19,33.3,22.5,46.3
+23,C11,Vaccinations,Clinical,57,53,93.0,83.3,97.2
+40,C29,Antibiotics and infections,Clinical,57,57,100.0,93.7,100.0
+25,N13,What can be done about this,Non-Clinical,53,40,75.5,62.4,85.1
+134,N16,Things that happened / were (not) solved,Non-Clinical,53,20,37.7,25.9,51.2
+42,C17,Abdominal pain,Clinical,53,53,100.0,93.2,100.0
+75,G10,Thanks for response,Non-Clinical,52,1,1.9,0.3,10.1
+24,C15,Bowel activity and appetite,Clinical,51,50,98.0,89.7,99.7
+54,N24,Inquiry about results,Non-Clinical,48,12,25.0,14.9,38.8
+57,N20,Telephone appointments,Non-Clinical,47,4,8.5,3.4,19.9
+90,C39,"Medication names and doses (acid inhibitors, sulfasalazine, mesalazine)",Clinical,47,47,100.0,92.4,100.0
+39,C26,Pregnancy,Clinical,46,43,93.5,82.5,97.8
+36,N21,Periodic check (IBD coach),Non-Clinical,46,16,34.8,22.7,49.2
+84,C59,Heart and lungs,Clinical,46,42,91.3,79.7,96.6
+111,C25,Flatulence and urgency,Clinical,45,41,91.1,79.3,96.5
+22,C16,Toilet frequency and urgency,Clinical,45,44,97.8,88.4,99.6
+65,C34,"Fever, flu and cold",Clinical,45,45,100.0,92.1,100.0
+41,C12,Duration and intervals,Clinical,44,25,56.8,42.2,70.3
+29,N18,Travel and holidays,Non-Clinical,44,10,22.7,12.8,37.0
+32,G3,Sender contact details and fax lines,Non-Clinical,44,16,36.4,23.8,51.1
+43,C22,Injection pens and fluid,Clinical,44,37,84.1,70.6,92.1
+58,N25,"Lab forms (CRP, calprotectin)",Non-Clinical,43,29,67.4,52.5,79.5
+28,C21,Surgery,Clinical,42,39,92.9,81.0,97.5
+49,C28,Bowel examination,Clinical,42,37,88.1,75.0,94.8
+101,G11,Thanks for response,Non-Clinical,41,2,4.9,1.3,16.1
+103,C48,Supplements and laxatives,Clinical,40,39,97.5,87.1,99.6
+47,C38,MRI and CT scans,Clinical,40,23,57.5,42.2,71.5
+98,G9,Message thanks and apologies,Non-Clinical,39,1,2.6,0.5,13.2
+52,C20,"Abdominal pain, bloating and nausea",Clinical,38,38,100.0,90.8,100.0
+55,C33,Blood in stool,Clinical,36,35,97.2,85.8,99.5
+67,C43,Inflammation and flares,Clinical,36,35,97.2,85.8,99.5
+56,C42,Analgesics,Clinical,35,35,100.0,90.1,100.0
+46,C37,Pentasa/mesalazine,Clinical,35,35,100.0,90.1,100.0
+59,C35,Joint pain,Clinical,35,35,100.0,90.1,100.0
+68,C23,How it is going,Clinical,34,26,76.5,60.0,87.6
+122,G12,Thanks for information,Non-Clinical,34,0,0.0,0.0,10.2
+61,N23,Advice,Non-Clinical,34,28,82.4,66.5,91.7
+104,C41,Hospital admission and emergency care,Clinical,34,17,50.0,34.1,65.9
+83,C52,Weight and exercise,Clinical,31,30,96.8,83.8,99.4
+51,C44,Endoscopy scheduling,Clinical,31,19,61.3,43.8,76.3
+64,C54,Iron deficiency and iron therapy,Clinical,31,21,67.7,50.1,81.4
+62,C24,"Work, school and daycare",Clinical,31,17,54.8,37.8,70.8
+70,C57,Enemas,Clinical,30,30,100.0,88.6,100.0
+127,C82,Endoscopy scheduling,Clinical,30,24,80.0,62.7,90.5
+60,C46,Vitamins and supplements,Clinical,29,28,96.6,82.8,99.4
+71,C31,Feeling well or unwell,Clinical,29,23,79.3,61.6,90.2
+149,C60,"Red, itchy or swollen spot",Clinical,29,27,93.1,78.0,98.1
+105,C63,"Headache, dizziness and nausea",Clinical,28,28,100.0,87.9,100.0
+107,N33,"Log-in, account and notifications",Non-Clinical,28,4,14.3,5.7,31.5
+112,C64,Cramps,Clinical,28,28,100.0,87.9,100.0
+96,C68,Contact with gastroenterologist/IBD nurse or GP,Clinical,28,21,75.0,56.6,87.3
+128,C79,Azathioprine,Clinical,28,28,100.0,87.9,100.0
+53,C30,Severe pain,Clinical,27,27,100.0,87.5,100.0
+74,C32,How it is going,Clinical,27,15,55.6,37.3,72.4
+73,N27,Telephone conversation,Non-Clinical,27,12,44.4,27.6,62.7
+87,C36,Psychologist and social work,Clinical,27,10,37.0,21.5,55.8
+110,N26,Appointment invitations and confirmations,Non-Clinical,27,5,18.5,8.2,36.7
+120,C85,Vedolizumab infusions,Clinical,26,26,100.0,87.1,100.0
+80,C40,"Diarrhea, stomach flu and vomiting",Clinical,26,26,100.0,87.1,100.0
+79,C47,Mucus and blood in stool,Clinical,26,26,100.0,87.1,100.0
+123,G15,Thanks for message/feedback,Non-Clinical,25,1,4.0,0.7,19.5
+63,N22,Asking a question,Non-Clinical,25,3,12.0,4.2,30.0
+126,N34,Home test app: download and phones,Non-Clinical,25,0,0.0,0.0,13.3
+72,C45,Research or screening participation,Clinical,25,15,60.0,40.7,76.6
+89,N29,Letters sent or received,Non-Clinical,25,4,16.0,6.4,34.7
+69,C56,Colonoscopy,Clinical,24,21,87.5,69.0,95.7
+92,C49,Skin complaints,Clinical,24,23,95.8,79.8,99.3
+82,G13,Thanks for quick response,Non-Clinical,24,0,0.0,0.0,13.8
+118,G17,"Acknowledgement (okay, noted)",Non-Clinical,23,2,8.7,2.4,26.8
+137,N28,Follow-up (check-up) appointments,Non-Clinical,23,8,34.8,18.8,55.1
+125,C88,"Stoma, surgery and second opinion",Clinical,22,22,100.0,85.1,100.0
+148,N38,Calprotectin stool sample,Non-Clinical,22,6,27.3,13.2,48.2
+76,C53,Suppositories,Clinical,21,20,95.2,77.3,99.2
+106,C76,Infliximab,Clinical,21,21,100.0,84.5,100.0
+114,C84,Calprotectin home test results,Clinical,20,10,50.0,29.9,70.1
+97,C65,Insurance and applications,Clinical,20,16,80.0,58.4,91.9
+100,C58,"Toilet, mucus and blood",Clinical,20,20,100.0,83.9,100.0
+95,C61,Worries and concerns,Clinical,20,16,80.0,58.4,91.9
+85,C51,"Throat, cough and ear",Clinical,20,20,100.0,83.9,100.0
+115,C77,Ulcerative colitis symptoms,Clinical,19,19,100.0,83.2,100.0
+88,N30,Questionnaires,Non-Clinical,19,6,31.6,15.4,54.0
+142,C75,Stress and psychological burden,Clinical,19,16,84.2,62.4,94.5
+91,G16,Thanks for quick response,Non-Clinical,19,0,0.0,0.0,16.8
+102,N36,QuantOnCal app (calprotectin home test),Non-Clinical,19,8,42.1,23.1,63.7
+78,C62,Thiosix and calcium prescription,Clinical,19,19,100.0,83.2,100.0
+139,C80,Attachments and photos,Clinical,19,8,42.1,23.1,63.7
+99,C72,Budesonide tapering,Clinical,19,19,100.0,83.2,100.0
+133,N32,Having heard news,Non-Clinical,18,3,16.7,5.8,39.2
+145,C69,Back pain,Clinical,18,18,100.0,82.4,100.0
+144,G18,Apologies,Non-Clinical,17,1,5.9,1.0,27.0
+119,C89,Ustekinumab (English),Clinical,16,15,93.8,71.7,98.9
+77,C50,Mucus and blood in stool,Clinical,16,16,100.0,80.6,100.0
+138,G14,Sign-off abbreviations,Non-Clinical,16,0,0.0,0.0,19.4
+81,C67,Dermatology referral,Clinical,15,12,80.0,54.8,93.0
+132,N31,Telephone contact to discuss,Non-Clinical,15,2,13.3,3.7,37.9
+124,C55,"Injections (Hyrimoz, Simponi, MTX)",Clinical,14,14,100.0,78.5,100.0
+108,C73,Eye problems,Clinical,14,14,100.0,78.5,100.0
+140,C92,Stelara (ustekinumab),Clinical,14,12,85.7,60.1,96.0
+116,C78,Budesonide/mesalazine foam and granules,Clinical,14,14,100.0,78.5,100.0
+94,C71,"Urinary tract, kidneys, gallbladder and liver",Clinical,14,13,92.9,68.5,98.7
+143,C87,Drinking and fluids,Clinical,12,12,100.0,75.7,100.0
+146,C86,Corticosteroid suppositories,Clinical,12,11,91.7,64.6,98.5
+150,N37,Things that went wrong (communication),Non-Clinical,12,1,8.3,1.5,35.4
+135,C91,Bowel preparation for endoscopy,Clinical,12,12,100.0,75.7,100.0
+130,G19,Sign-off and closing remarks,Non-Clinical,12,2,16.7,4.7,44.8
+136,C66,"Ointments, creams and drops",Clinical,11,10,90.9,62.3,98.4
+131,C90,Rheumatology,Clinical,11,9,81.8,52.3,94.9
+121,N35,Change of contact details,Non-Clinical,11,1,9.1,1.6,37.7
+141,G20,Good news,Non-Clinical,10,1,10.0,1.8,40.4
+109,C74,Drug levels (trough levels),Clinical,10,10,100.0,72.2,100.0
+113,C70,"Perianal complaints (fistula, pain)",Clinical,8,8,100.0,67.6,100.0
+129,C81,COVID-19 infection and testing,Clinical,7,7,100.0,64.6,100.0
+117,C83,"Dentist, mouth and teeth",Clinical,4,4,100.0,51.0,100.0
+147,C93,Hemorrhoids,Clinical,1,1,100.0,20.7,100.0

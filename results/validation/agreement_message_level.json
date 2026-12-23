@@ -14,13 +14,13 @@
   "bootstrap_unit": "message_id",
   "n_disagreements": 24,
   "disagreements_resolved_to": {
-    "Clinical": 15,
-    "Non-Clinical": 9
+    "Non-Clinical": 17,
+    "Clinical": 7
   },
   "n_unresolved": 0,
   "final_label_distribution": {
-    "Clinical": 128,
-    "Non-Clinical": 72
+    "Clinical": 120,
+    "Non-Clinical": 80
   },
   "agreement_table": {
     "Clinical": {

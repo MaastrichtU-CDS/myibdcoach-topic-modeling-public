@@ -1,0 +1,25 @@
+{
+  "missed_messages": {
+    "n_reference_clinical": 1383,
+    "n_missed": 122,
+    "pct_missed": 8.8,
+    "with_N1_topic_0": 41,
+    "with_N2_topic_1": 34,
+    "with_N1_or_N2": 67,
+    "with_N1_and_N2": 8
+  },
+  "merged_vs_original_reference_messages": {
+    "reference_Clinical": {
+      "to_Clinical": 9,
+      "to_Non_Clinical": 3,
+      "to_Clinical_with_topic_8": 9,
+      "to_Non_Clinical_with_topic_87": 3
+    },
+    "reference_Non-Clinical": {
+      "to_Clinical": 28,
+      "to_Non_Clinical": 11,
+      "to_Clinical_with_topic_8": 28,
+      "to_Non_Clinical_with_topic_87": 11
+    }
+  }
+}

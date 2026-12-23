@@ -9,6 +9,11 @@
   "topics_per_message_mean": 3.61,
   "topics_per_message_median": 3.0,
   "topics_per_message_max": 21,
+  "sentences_per_message_mean": 3.89,
+  "sentences_per_message_median": 3.0,
+  "sentences_per_message_max": 28,
+  "n_messages_only_greeting_or_signature": 902,
+  "pct_messages_only_greeting_or_signature": 7.1,
   "n_messages_exclusively_non_clinical": 4378,
   "pct_messages_exclusively_non_clinical": 34.5,
   "scenarios": {

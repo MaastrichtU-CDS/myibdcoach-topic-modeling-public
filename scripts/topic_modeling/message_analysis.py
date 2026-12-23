@@ -221,6 +221,9 @@ def main():
     sens.to_csv(os.path.join(args.output_dir, "workflow_sensitivity.csv"), index=False)
 
     n_nc = int((msg["message_label"] == NON_CLINICAL).sum())
+    per_msg = df.groupby("message_id")
+    n_sent = per_msg.size()
+    only_greet = per_msg["Greeting_or_Signature"].all()   # all sentences in greeting/signature topics
     summary = {
         "n_sentences": int(len(df)),
         "n_messages": int(len(msg)),
@@ -232,6 +235,11 @@ def main():
         "topics_per_message_mean": round(float(msg["n_unique_topics"].mean()), 2),
         "topics_per_message_median": float(msg["n_unique_topics"].median()),
         "topics_per_message_max": int(msg["n_unique_topics"].max()),
+        "sentences_per_message_mean": round(float(n_sent.mean()), 2),
+        "sentences_per_message_median": float(n_sent.median()),
+        "sentences_per_message_max": int(n_sent.max()),
+        "n_messages_only_greeting_or_signature": int(only_greet.sum()),
+        "pct_messages_only_greeting_or_signature": round(100 * float(only_greet.mean()), 1),
         "n_messages_exclusively_non_clinical": n_nc,
         "pct_messages_exclusively_non_clinical": round(100 * n_nc / len(msg), 1),
         "scenarios": {r["scenario"]: r["pct_exclusively_non_clinical"] for _, r in sens.iterrows()},

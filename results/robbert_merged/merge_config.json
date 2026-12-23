@@ -314,15 +314,15 @@
     "_comment": "Label / Greeting_or_Signature of merged topics whose member topics disagree. All other merged topics take the label their members share; Greeting_or_Signature = yes only if all members are flagged.",
     "vaccination_immunity_covid": {
       "Label": "Clinical",
-      "reason": "8 (home tests / self-tests, Non-Clinical) is mostly COVID self-tests; mixed group labeled Clinical (conservative)"
+      "reason": "Member topic 8 (home tests and self-tests, Non-Clinical) is mostly about COVID-19 self-tests; the merged topic is labeled Clinical, the more cautious choice."
     },
     "advice_and_options": {
       "Greeting_or_Signature": "no",
-      "reason": "only 118 (acknowledgement) is flagged"
+      "reason": "Only member topic 118 (acknowledgement) is a greeting or signature topic, so the merged topic is not flagged."
     },
     "telephone_contact": {
       "Label": "Non-Clinical",
-      "reason": "87 (psychologist and social work, Clinical) is largely about arranging telephone consults; the previous merged telephone topic with 87 was labeled Non-Clinical after clinician review. Confirmed in the clinician review (22 Dec 2026, no comments)."
+      "reason": "Member topic 87 (psychologist and social work, Clinical) is mostly about arranging telephone consultations; the merged topic is labeled Non-Clinical, which the reviewing clinician confirmed."
     }
   }
 }

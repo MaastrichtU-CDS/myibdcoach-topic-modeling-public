@@ -123,7 +123,6 @@ CLINICIAN_GROUP_LABELS = {
 }
 CLINICIAN_SINGLE = {56, 103, 105}
 GREY, INK, INK2 = "#9c9c9c", "#1f1f1f", "#5f5f5f"
-REVIEW_NOTE = "reviewed by a clinician"   # --config: "review_note"
 # Groups marked "check" in make_merge_plan.py
 CHECK_NOTES = {
     "general_signoffs": "far apart in the tree; is topic 32 (sign-off + phone/fax/referral) a sign-off?",
@@ -311,8 +310,8 @@ def draw_tree(info, hier, groups, tree_note=""):
                bbox_to_anchor=(0.005, 1 - 0.85 / fig_h), handletextpad=0.3, columnspacing=1.6)
     n_merged = sum(len(v) for v in groups.values())
     fig.suptitle(f"Merging of the {n} RobBERT topics into {n - n_merged + len(groups)}: "
-                 f"{n_merged} topics in {len(groups)} groups{tree_note}\n(color = theme, band = "
-                 f"one merged group, no band = single topic; {REVIEW_NOTE})", x=0.01,
+                 f"{n_merged} topics in {len(groups)} groups{tree_note}\n(color = theme; band = "
+                 f"one merged group; no band = single topic)", x=0.01,
                  ha="left",
                  va="top", y=1 - 0.15 / fig_h, fontsize=13, color=INK, fontweight="bold",
                  linespacing=1.3)
@@ -581,9 +580,7 @@ def write_overview(info, groups, args):
 def apply_config(path, topics_path):
     """Replace the theme / label settings of this script by those in a JSON config."""
     global THEMES, UNMERGED, GROUP_LABELS, CLINICIAN_GROUP_LABELS, CLINICIAN_SINGLE, CHECK_NOTES
-    global REVIEW_NOTE
     cfg = json.load(open(path))
-    REVIEW_NOTE = cfg.get("review_note", REVIEW_NOTE)
     THEMES = cfg["themes"]
     GROUP_LABELS = cfg.get("group_labels", {})
     CLINICIAN_GROUP_LABELS, CLINICIAN_SINGLE = {}, set()

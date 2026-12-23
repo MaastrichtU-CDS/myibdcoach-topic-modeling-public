@@ -94,6 +94,10 @@ slurm-*.out
 !/results/validation/validation_metrics.csv
 !/results/validation/validation_metrics_scenarios.csv
 !/results/validation/subset_195_*/validation_metrics.csv
+# Aggregate details of the validation reported in the text (validation_details.py)
+!/results/validation/robbert_reference_by_topic.csv
+!/results/validation/robbert_missed_messages_by_topic.csv
+!/results/validation/validation_details.json
 
 # Seed stability (Tables S2a/S2b; see results/seed_stability/README.md)
 !/results/seed_stability/README.md

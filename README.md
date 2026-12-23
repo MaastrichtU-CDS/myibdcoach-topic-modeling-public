@@ -52,8 +52,9 @@ secure environment into the same paths.
 | `data/annotations/sentence_annotations_agreement_no_text.xlsx` | Sentence labels of both annotators and the adjudication (7,180 sentences, as annotated) | `analyse` |
 | `data/annotations/new_reference_set.csv` | Sentence reference set after the revised preprocessing (7,029 sentences, ids + label) | `analyse` |
 | `data/annotations/reference_messages_old_to_current.csv` | Old → current message and sentence ids of the reference set | `analyse` |
-| `data/annotations/message_reference_current_ids.csv` | Message reference standard (2,321 messages, ids + label) | `analyse` |
-| `data/annotations/message_double_annotation_yfc_de.csv` | The 200 messages labelled by two clinicians, plus the final label | `analyse` |
+| `data/annotations/message_reference_current_ids.csv` | Message reference standard (2,321 messages, ids + label; the 24 resolved disagreements are applied by `apply_message_resolution.py`) | `analyse` |
+| `data/annotations/message_double_annotation_yfc_de.csv` | The 200 messages labelled by two clinicians (DE, YFC), plus the final label (`Final_Label`: their shared label, or the resolved label where they disagreed; set by `apply_message_resolution.py`) | `analyse` |
+| `data/annotations/annotation_disagreement_resolved_no_text.xlsx` | The 24 messages on which the two clinicians disagreed, with both labels and the label they agreed on after discussion (`Final decision`) | `analyse` |
 | `data/annotations/message_reference_yfc_subset.csv` | The 195 of those with both labels | `analyse` |
 | `embeddings/topic_modeling/robbert_sentences_for_topic_modeling.npy`, `qwen3_…npy` | Sentence embeddings (one row per unique sentence) | `seeds`, `figures`, `gridsearch`, `refit` |
 | `embeddings/topic_modeling/robbert_umap_2d_unique.npy` | Cached 2D layout of the data maps. Without it the layout is recomputed and will look slightly different. | `figures` |
@@ -173,15 +174,18 @@ These files were made or checked by people. The pipeline reads them; don't regen
 
 | In the paper | File | Script |
 |---|---|---|
-| Section 2.1/3.2: numbers of messages, sentences, topics; % Clinical | `results/*/message_analysis/summary.json` | `message_analysis.py` |
+| Section 2.1/3.2: numbers of messages, sentences, topics; % Clinical; sentences per message (maximum 28); messages with only greeting or signature topics | `results/*/message_analysis/summary.json` | `message_analysis.py` |
 | Table 1: selected configurations | `results/model_comparison/table1_selected_configurations.csv` | `model_selection_summary.py` |
 | Section 3.1: averages over all configurations | `results/model_comparison/metric_summary_all_configurations.csv` | `model_selection_summary.py` |
 | Section 3.1: seed stability | `results/model_comparison/seed_stability_summary.csv` | `seed_stability.py`, `model_selection_summary.py` |
 | Hyperparameter trends | `results/model_comparison/plots_*/*.png` | `plot_trends.py` |
 | Section 3.2: annotator agreement | `results/validation/agreement_sentence_level_reference_set.json` (7,029 sentences), `agreement_sentence_level.json` (7,180 as annotated), `agreement_message_level.json` (200 messages) | `agreement_reference_set.py`, `annotation_agreement.py` |
 | Table 2: validation (and the merged topics, Appendix E: model `robbert_merged`) | `results/validation/validation_metrics.csv` | `evaluate_triage.py` |
-| Section 3.2: the 195 double-annotated messages | `results/validation/subset_195_{final_label,yfc}/validation_metrics.csv` | `evaluate_triage.py` |
+| Extra check (not reported in the paper): validation on the 195 of the 200 double-annotated messages that map to current messages, against the final labels and against YFC's labels | `results/validation/subset_195_{final_label,yfc}/validation_metrics.csv` | `evaluate_triage.py` |
 | Section 3.3: largest topics (C1…, N1…) | `results/*/message_analysis/topic_ranking.csv` | `message_analysis.py` |
+| Section 3.3: share of reference sentences annotated *Clinical* per topic (e.g. N1, N2) | `results/validation/robbert_reference_by_topic.csv` | `validation_details.py` |
+| Section 3.2 / Discussion: missed *Clinical* messages and their topics | `results/validation/robbert_missed_messages_by_topic.csv`, `validation_details.json` (`missed_messages`) | `validation_details.py` |
+| Appendix E: reference messages whose prediction changes with the merged topics | `results/validation/validation_details.json` (`merged_vs_original_reference_messages`) | `validation_details.py` |
 | Figure 2: data map, the 151 RobBERT topics | `results/robbert/plots/robbert_before_merging_top_15_interpretation_topics_plot.png` | `visualize_docs.py` |
 | Appendix D: data map with Dutch top words | `results/robbert/plots/robbert_before_merging_top_15_dutch_top_words_topics_plot.png` | `visualize_docs.py --label-source dutch_top_words --short-labels ""` |
 | Appendix E: data map, merged topics | `results/robbert_merged/plots/robbert_after_merging_top_15_interpretation_topics_plot.png` | `visualize_docs.py --after-dir results/robbert_merged` |

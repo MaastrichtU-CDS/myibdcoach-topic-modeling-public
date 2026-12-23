@@ -1,0 +1,52 @@
+Topic,Code,Interpretation_Label,n_missed_messages,pct_of_missed
+0,N1,Blood test procedures and results,41,33.6
+1,N2,Submitting stool samples and blood tests,34,27.9
+66,G1,Greetings,28,23.0
+48,G2,Greetings and date of birth,20,16.4
+32,G3,Sender contact details and fax lines,14,11.5
+3,N3,Mail sent or received,10,8.2
+21,N14,Forms,10,8.2
+8,N8,Home tests / self-tests,9,7.4
+9,N5,Checking a problem or arrangement,9,7.4
+16,N11,Inquiry about results,9,7.4
+54,N24,Inquiry about results,8,6.6
+20,G4,Greetings and thanks,8,6.6
+58,N25,"Lab forms (CRP, calprotectin)",7,5.7
+7,N4,Appointment scheduling,6,4.9
+35,G7,"Acknowledgement (fine, clear)",6,4.9
+37,G5,Thanks,5,4.1
+89,N29,Letters sent or received,5,4.1
+38,N9,Telephone contact,5,4.1
+45,N12,Waiting and hoping,5,4.1
+144,G18,Apologies,5,4.1
+25,N13,What can be done about this,5,4.1
+36,N21,Periodic check (IBD coach),4,3.3
+98,G9,Message thanks and apologies,4,3.3
+50,G6,Hoping to hear back,4,3.3
+44,N6,Planning: date and time reachable,3,2.5
+102,N36,QuantOnCal app (calprotectin home test),3,2.5
+75,G10,Thanks for response,3,2.5
+73,N27,Telephone conversation,3,2.5
+29,N18,Travel and holidays,3,2.5
+123,G15,Thanks for message/feedback,3,2.5
+63,N22,Asking a question,2,1.6
+19,G8,Holiday wishes,2,1.6
+137,N28,Follow-up (check-up) appointments,2,1.6
+134,N16,Things that happened / were (not) solved,2,1.6
+18,N15,Outpatient appointments,2,1.6
+133,N32,Having heard news,2,1.6
+93,N17,Earlier conversations,2,1.6
+31,N7,Keeping informed,2,1.6
+101,G11,Thanks for response,2,1.6
+132,N31,Telephone contact to discuss,2,1.6
+138,G14,Sign-off abbreviations,1,0.8
+122,G12,Thanks for information,1,0.8
+57,N20,Telephone appointments,1,0.8
+118,G17,"Acknowledgement (okay, noted)",1,0.8
+110,N26,Appointment invitations and confirmations,1,0.8
+91,G16,Thanks for quick response,1,0.8
+88,N30,Questionnaires,1,0.8
+82,G13,Thanks for quick response,1,0.8
+61,N23,Advice,1,0.8
+27,N10,Called / missed call,1,0.8
+148,N38,Calprotectin stool sample,1,0.8
