@@ -309,7 +309,6 @@
     "pain": "59 (joint pain) included because the name covers joints; author listed 53 + 145",
     "telephone_contact": "87 (psychologist and social work, Clinical) merged with the telephone topics (author decision 22 Dec, whole branch); group labeled Non-Clinical"
   },
-  "review_note": "reviewed by a clinician",
   "merged_labels": {
     "_comment": "Label / Greeting_or_Signature of merged topics whose member topics disagree. All other merged topics take the label their members share; Greeting_or_Signature = yes only if all members are flagged.",
     "vaccination_immunity_covid": {

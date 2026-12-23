@@ -565,7 +565,6 @@ def write_overview(info, groups, args):
             "Type = 'Merged group': several original topics were combined (see Base_topic_words).",
             "Type = 'Single topic': not merged.",
             "",
-            "Merge groups, themes and descriptions were reviewed by a clinician on 4 Dec 2026.",
             "Description_source = 'clinician': description proposed by the clinician.",
             f"Theme '{NO_THEME}': single topics the clinician did not place in a theme.",
             "",
