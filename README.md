@@ -98,7 +98,7 @@ bash scripts/run_pipeline.sh reported
 | `analyse` | topic sizes and ranking, co-occurrence, workflow scenarios, annotator agreement, validation (Table 2), model comparison (Table 1) |
 | `seeds` | seed stability: 10 UMAP seeds per model (Table S2) |
 | `figures` | data maps of the 151 topics (Figure 2; Dutch top words: Appendix D) and of the merged topics (Appendix E), and the dendrogram (Figure S1) |
-| `tables` | `results/Supplementary_Tables_S1-S6.xlsx` |
+| `tables` | `results/Supplementary_Tables_S1-S5.xlsx` |
 
 ### Checking that the results are the same
 
@@ -107,7 +107,7 @@ The published results are committed, so after a run:
 ```bash
 git status --short results/         # files that changed
 git diff --stat results/
-SUBMITTED_TABLES=/path/to/submitted/Supplementary_Tables_S1-S6.xlsx bash scripts/run_pipeline.sh tables
+SUBMITTED_TABLES=/path/to/submitted/Supplementary_Tables_S1-S5.xlsx bash scripts/run_pipeline.sh tables
                                     # compares every sheet cell by cell with the submitted workbook
 ```
 
@@ -192,11 +192,10 @@ These files were made or checked by people. The pipeline reads them; don't regen
 | Figure S1: dendrogram with merge groups | `results/robbert_merged/merge_groups_dendrogram.png` | `plot_merge_groups.py --config results/robbert_merged/merge_config.json …` (see `figures` in `scripts/run_pipeline.sh`; writes to `results/robbert_merged/review/`, ignored by git) |
 | Table S1: grid search | `results/model_comparison/model_comparison_revision.csv` | `combine_checkpoint_results.py` |
 | Table S2a/b: seeds | `results/seed_stability/intel/*/*_metrics_per_seed.csv`, `*_pairwise_stability.csv` (Intel, 10 seeds); hardware check: `results/seed_stability/amd_seed42/*/*_metrics_per_seed.csv` (AMD, seed 42) | `seed_stability.py` |
-| Table S3a/b/c: all topics (RobBERT, merged RobBERT, Qwen3) | `results/{robbert,robbert_merged,qwen3}/*_final_topic_info_labeled.csv` | labels by hand; merged labels from the member topics and `merge_config.json` (`label_merged_topics.py`) |
+| Table S3a/b/c: all topics (RobBERT, merged RobBERT, Qwen3); S3b also gives the note on the label of merged topics whose member topics differ in label or flag | `results/{robbert,robbert_merged,qwen3}/*_final_topic_info_labeled.csv` | labels by hand; merged labels from the member topics and `merge_config.json` (`label_merged_topics.py`) |
 | Table S4a/b: workflow scenarios | `results/*/message_analysis/workflow_sensitivity.csv`, `results/validation/validation_metrics_scenarios.csv` | `message_analysis.py`, `evaluate_triage.py` |
 | Table S5: topic co-occurrence (the 151 topics) | `results/robbert/message_analysis/topic_cooccurrence_pairs.csv` | `message_analysis.py` |
-| Table S6: merged topics and their member topics | `results/robbert_merged/robbert_final_topic_info_labeled.csv`, `merge_config.json` | `build_supplementary_tables.py` |
-| All supplementary tables | `results/Supplementary_Tables_S1-S6.xlsx` | `build_supplementary_tables.py` |
+| All supplementary tables | `results/Supplementary_Tables_S1-S5.xlsx` | `build_supplementary_tables.py` |
 
 Not in this repository: Table 3 (example messages; patient text) and Figure 1 (flow
 diagram).

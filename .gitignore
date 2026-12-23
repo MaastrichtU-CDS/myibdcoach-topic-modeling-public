@@ -38,8 +38,8 @@ slurm-*.out
 /results/**
 !/results/**/
 
-# Supplementary Tables S1-S6 (build_supplementary_tables.py)
-!/results/Supplementary_Tables_S1-S6.xlsx
+# Supplementary Tables S1-S5 (build_supplementary_tables.py)
+!/results/Supplementary_Tables_S1-S5.xlsx
 
 # Model comparison (Table 1, Table S1, trend plots, seed summary)
 !/results/model_comparison/model_comparison_revision.csv
@@ -76,7 +76,7 @@ slurm-*.out
 # Data maps (Figure 2)
 !/results/*/plots/*_top_15_*_topics_plot.png
 
-# Topic merging of the model after outlier reassignment (Appendix E, Figure S1, Tables S3b/S6)
+# Topic merging of the model after outlier reassignment (Appendix E, Figure S1, Table S3b)
 !/results/robbert_merged/merge_config.json
 !/results/robbert_merged/robbert_merge_plan_manual.csv
 !/results/robbert_merged/robbert_merge_groups.json

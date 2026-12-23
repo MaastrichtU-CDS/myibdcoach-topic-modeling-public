@@ -13,7 +13,7 @@
 #   analyse     topic analysis, annotator agreement, validation, model comparison
 #   seeds       seed stability, 10 UMAP seeds per model                              [~1 h CPU]
 #   figures     data maps (Figure 2, Appendix D/E), dendrogram (Figure S1)           [~20 min]
-#   tables      Supplementary Tables S1-S6 (compared with SUBMITTED_TABLES if set)
+#   tables      Supplementary Tables S1-S5 (compared with SUBMITTED_TABLES if set)
 #
 # After a run, `git status` / `git diff --stat results/` shows which published results changed.
 set -euo pipefail

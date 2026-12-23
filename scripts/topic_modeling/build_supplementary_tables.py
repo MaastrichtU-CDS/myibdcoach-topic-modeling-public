@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Build the Supplementary Tables S1-S6 workbook from the result files.
+Build the Supplementary Tables S1-S5 workbook from the result files.
 
   S1           grid search (results/model_comparison/model_comparison_revision.csv)
   S2a/S2b      seed stability: 10 UMAP seeds on the processor type and threads of the primary
@@ -14,15 +14,14 @@ Build the Supplementary Tables S1-S6 workbook from the result files.
                results/robbert_merged/, the merge of the model after outlier
                reassignment); Code = the codes C1.., N1.. of the topic ranking
                (results/<model>/message_analysis/topic_ranking.csv), rows in that order, the
-               greeting and signature topics last
+               greeting and signature topics last; S3b also has the note on the label of
+               merged topics whose member topics differ in label or flag (Label_note)
   S4a/S4b      workflow scenarios (RobBERT, merged RobBERT, Qwen3): share of exclusively
                Non-Clinical messages and validation
                (results/*/message_analysis/workflow_sensitivity.csv,
                 results/validation/validation_metrics_scenarios.csv)
   S5           topic co-occurrence in messages, the 151 RobBERT topics
                (results/robbert/message_analysis/topic_cooccurrence_pairs.csv)
-  S6           the 80 merged topics and their member topics (from the merged labeled topic
-               file and results/robbert_merged/merge_config.json)
 
 Merged topic words: merging re-fits the c-TF-IDF words, which needs the sentence text
 (hierarchical_merging.py merge --model-version reduced, run in the secure environment). If only
@@ -36,7 +35,7 @@ rerun reproduces the published tables.
 
 Usage:
   python scripts/topic_modeling/build_supplementary_tables.py \
-      [--output results/Supplementary_Tables_S1-S6.xlsx] [--compare <submitted workbook>]
+      [--output results/Supplementary_Tables_S1-S5.xlsx] [--compare <submitted workbook>]
 """
 import argparse
 import glob
@@ -88,43 +87,12 @@ def topics_sheet(path, merged=False):
         out["Top_words_source"] = d["Words_source"].replace(
             {"interleaved from member topics": "member topics' words, interleaved (re-fit pending)",
              "base model": "unchanged topic"})
+    if merged and "Label_note" in d.columns:
+        out["Label_note"] = d["Label_note"]
     return out.reset_index(drop=True)
 
 
 MERGED = f"{R}/robbert_merged"   # merge of the model after outlier reassignment
-
-
-def merged_overview_sheet():
-    """S6: one row per merged topic with its member topics and their (exact) top words."""
-    import json
-    cfg = json.load(open(f"{MERGED}/merge_config.json"))
-    theme = {g: t for t, gs in cfg["themes"].items() for g in gs}
-    single_theme = {int(k): v for k, v in cfg.get("single_themes", {}).items()}
-    lab = pd.read_csv(f"{MERGED}/robbert_final_topic_info_labeled.csv").sort_values("Count", ascending=False)
-    base = pd.read_csv(f"{R}/robbert/robbert_final_topic_info_labeled.csv").set_index("Topic")
-    rows = []
-    for _, r in lab.iterrows():
-        members = [int(t) for t in str(r["Member_topics"]).split()]
-        group = r["Group"] if isinstance(r["Group"], str) and r["Group"] else None
-        rows.append({
-            "Merged_topic": r["Topic"],
-            "Theme": theme.get(group, "No theme") if group else single_theme.get(members[0], "No theme"),
-            "Topic_description": r["Interpretation_Label"],
-            "Label": r["Label"],
-            "Greeting_or_Signature": r["Greeting_or_Signature"],
-            "Type": "Merged group" if group else "Single topic",
-            "N_base_topics": len(members),
-            "Base_topics": ", ".join(map(str, members)),
-            "Sentences": r["Count"],
-            "Sentences_pct": r["Frequency (%)"],
-            "Messages": r["Messages"],
-            "Base_topic_descriptions": " | ".join(f"{t}: {base.loc[t, 'Interpretation_Label']}" for t in members),
-            "Base_topic_labels": " | ".join(f"{t}: {base.loc[t, 'Label']}" for t in members),
-            "Base_topic_words": " | ".join(f"{t}: {top_words(base.loc[t, 'Representation'], 4)}"
-                                           for t in members),
-            "Label_note": r.get("Label_note", "") if isinstance(r.get("Label_note", ""), str) else "",
-        })
-    return pd.DataFrame(rows)
 
 
 SEED_DIR = "seed_stability/intel"   # 10 seeds on the processor type and threads of the primary fit
@@ -178,7 +146,6 @@ def build():
         "model", key=lambda m: m.map(MODELS.index), kind="stable").reset_index(drop=True)
     sheets["S5 Co-occurrence"] = pd.read_csv(
         f"{R}/robbert/message_analysis/topic_cooccurrence_pairs.csv")
-    sheets["S6 Merged topics"] = merged_overview_sheet()
     return sheets
 
 
@@ -206,6 +173,7 @@ TOPIC_COLUMNS = [
     ("Sentences", "Sentences", "int"), ("Sentences_%", "Sentences (%)", "pct2"),
     ("Messages", "Messages", "int"), ("Top_words_NL", "Top 10 words (Dutch)", None),
     ("Top_words_source", "Source of the top words", None),
+    ("Label_note", "Note on the label", None),
 ]
 TOPIC_LEGEND = [
     "Code: C1, C2, … = Clinical topics and N1, N2, … = Non-Clinical topics, numbered by number of "
@@ -276,7 +244,9 @@ META = {
     "S3b Merged topics": dict(
         title="Table S3b. The 80 merged RobBERT topics (sensitivity analysis, Appendix E)",
         legend=TOPIC_LEGEND + ["Member topics: the RobBERT topics (Table S3a) that form the merged "
-                               "topic. Top 10 words re-fitted on the merged topics."],
+                               "topic. Top 10 words re-fitted on the merged topics.",
+                               "Note on the label: why a merged topic whose member topics differ in "
+                               "label or flag got its label or flag."],
         columns=TOPIC_COLUMNS),
     "S3c Qwen3 topics": dict(
         title="Table S3c. The 174 Qwen3 topics (after outlier reassignment)",
@@ -340,23 +310,6 @@ META = {
                  ("code_b", "Code B", None), ("topic_b", "Topic B", "int"),
                  ("interpretation_b", "Topic description B", None), ("label_b", "Label B", None),
                  ("n_messages", "Messages with both topics", "int")]),
-    "S6 Merged topics": dict(
-        title="Table S6. The 80 merged RobBERT topics and their member topics",
-        legend=["Theme: the theme in Figure S1. Type: merged group (two or more topics) or single "
-                "topic (unchanged).",
-                "Member topic words: the top 4 words of each member topic (Dutch).",
-                "Note on the label: why a merged topic whose member topics differ in label or flag "
-                "got its label or flag."],
-        columns=[("Merged_topic", "Merged topic", "int"), ("Theme", "Theme", None),
-                 ("Topic_description", "Topic description", None), ("Label", "Label", None),
-                 ("Greeting_or_Signature", "Greeting or signature topic", None),
-                 ("Type", "Type", None), ("N_base_topics", "Number of member topics", "int"),
-                 ("Base_topics", "Member topics", None), ("Sentences", "Sentences", "int"),
-                 ("Sentences_pct", "Sentences (%)", "pct2"), ("Messages", "Messages", "int"),
-                 ("Base_topic_descriptions", "Member topic descriptions", None),
-                 ("Base_topic_labels", "Member topic labels", None),
-                 ("Base_topic_words", "Member topic words", None),
-                 ("Label_note", "Note on the label", None)]),
 }
 
 
@@ -405,7 +358,7 @@ def write_workbook(sheets, path):
     wb = Workbook()
     toc = wb.active
     toc.title = "Contents"
-    toc["A1"] = "Supplementary Tables S1–S6"
+    toc["A1"] = "Supplementary Tables S1–S5"
     toc["A1"].font = Font(bold=True, size=12)
     toc.append([])
     toc.append(["Sheet", "Table"])
@@ -481,7 +434,7 @@ def compare(sheets, path):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    p.add_argument("--output", default=f"{R}/Supplementary_Tables_S1-S6.xlsx")
+    p.add_argument("--output", default=f"{R}/Supplementary_Tables_S1-S5.xlsx")
     p.add_argument("--compare", default=None, help="Existing workbook to compare with.")
     args = p.parse_args()
     sheets = build()
